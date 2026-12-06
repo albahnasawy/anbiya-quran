@@ -1,4 +1,4 @@
-const CACHE_NAME = "anbiya-quran-v8";
+const CACHE_NAME = "anbiya-quran-v9";
 const PRECACHE_URLS = [
   "/",
   "/ar",
@@ -41,9 +41,10 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Static assets & derived data: Cache-first with background refresh
+  // Static assets, QCF V2 fonts & derived data: Cache-first with background refresh
   if (
     url.pathname.startsWith("/_next/static/") ||
+    url.pathname.startsWith("/fonts/") ||
     url.pathname.startsWith("/data/") ||
     url.pathname.startsWith("/icons/") ||
     url.pathname.startsWith("/brand/") ||

@@ -250,7 +250,7 @@
     "scholarlyDisclaimerTitle": "4. Reference Scope Disclaimer",
     "scholarlyDisclaimerBody": "This encyclopedia organizes verses and rulings strictly from Quranic text for study and clarity; it is an educational reference rather than an individualized juristic fatwa service.",
     "openAssetsTitle": "5. Typography & Offline Technologies",
-    "openAssetsBody": "Quranic verses are rendered with the official Madinah Mushaf Uthmanic Script font (KFGQPC UthmanicHafs — Quran fonts provided by Quran Foundation / Quran.com), alongside Noto Naskh Arabic, Plus Jakarta Sans, and DG Kufi for offline PWA reading."
+    "openAssetsBody": "Quranic verses are rendered exclusively with the official Madinah Mushaf page glyph fonts (KFGQPC QCF V2 — Quran fonts provided by Quran Foundation / Quran.com), alongside Noto Naskh Arabic, Plus Jakarta Sans, Noto Nastaliq Urdu, and DG Kufi for offline PWA reading."
   },
   "audio": {
     "listen": "Listen",

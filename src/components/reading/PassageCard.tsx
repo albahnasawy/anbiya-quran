@@ -13,7 +13,8 @@ import {
   Volume2,
 } from "lucide-react";
 import { useApp } from "@/components/providers/AppProvider";
-import { toArabicIndicDigits, toQuranicAyahMarker } from "@/lib/arabic-normalize";
+import { QcfPassageVerses } from "@/components/reading/QcfVerseText";
+import { toArabicIndicDigits } from "@/lib/arabic-normalize";
 import { fetchPassageTranslations } from "@/lib/quran-api";
 import { isAllowedExternalUrl } from "@/lib/sanitize";
 import type { Messages } from "@/lib/i18n";
@@ -199,34 +200,13 @@ export function PassageCard({
         </div>
       </div>
 
-      {/* Verbatim Uthmani Quran Verses on solid high-contrast reading surface */}
-      <p lang="ar" dir="rtl" className="quran-text">
-        {passage.verses.map((v, idx) => {
-          const isReciting = activePlayingVerseKey === v.verseKey;
-          return (
-            <React.Fragment key={v.verseKey}>
-              <span
-                className={
-                  isReciting
-                    ? "rounded-md bg-[var(--accent-soft)] px-1 transition-colors"
-                    : undefined
-                }
-              >
-                {v.textQpcHafs ?? v.textUthmani}
-              </span>
-              <button
-                type="button"
-                onClick={() => openTafsir(passage, idx)}
-                title={`${messages.tafsir.button} — ${v.verseKey}`}
-                aria-label={`${messages.tafsir.button} ${v.ayahNumber}`}
-                className="ayah-rosette cursor-pointer rounded hover:bg-[var(--gold-soft)]"
-              >
-                {toQuranicAyahMarker(v.ayahNumber)}
-              </button>
-            </React.Fragment>
-          );
-        })}
-      </p>
+      {/* Verbatim Madinah Mushaf QCF V2 Quran Verses on solid high-contrast reading surface */}
+      <QcfPassageVerses
+        verses={passage.verses}
+        activePlayingVerseKey={activePlayingVerseKey}
+        tafsirButtonLabel={messages.tafsir.button}
+        onSelectVerseForTafsir={(idx) => openTafsir(passage, idx)}
+      />
 
       {/* Verified On-Demand Quran.com Translation (Non-Arabic Locales) */}
       {locale !== "ar" && translationOpen && (

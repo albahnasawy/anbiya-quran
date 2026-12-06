@@ -2,6 +2,11 @@ export type Locale = "ar" | "en" | "ur" | "id" | "tr" | "fr";
 export type TextDirection = "rtl" | "ltr";
 export type ThemeMode = "paper" | "sepia" | "night";
 
+export interface QcfV2Segment {
+  page: number;
+  code: string;
+}
+
 export interface QuranVerse {
   surahNumber: number;
   surahName: string;
@@ -9,6 +14,8 @@ export interface QuranVerse {
   verseKey: string;
   textUthmani: string;
   textQpcHafs?: string;
+  qcfV2Segments?: QcfV2Segment[];
+  qcfV2End?: QcfV2Segment;
 }
 
 export interface QuranPassage {
