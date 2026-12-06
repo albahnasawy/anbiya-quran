@@ -1,9 +1,18 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { fetchQuranFoundationContent } from "@/lib/quran-foundation-server";
-import { sanitizeHtml } from "@/lib/sanitize";
 
 const ALLOWED_EDITION_IDS = new Set([20, 234, 33, 77, 31]);
 const VERSE_KEY_RE = /^\d{1,3}:\d{1,3}$/;
+
+function sanitizeServerHtml(dirty: string): string {
+  if (!dirty) return "";
+  return dirty
+    .replace(/<(script|style|iframe|object|embed|form)\b[^>]*>[\s\S]*?<\/\1>/gi, "")
+    .replace(/<(script|style|iframe|object|embed|form)\b[^>]*\/?>/gi, "")
+    .replace(/\son[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, "")
+    .replace(/\sstyle\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, "")
+    .replace(/javascript:/gi, "");
+}
 
 export async function GET(request: NextRequest) {
   const { searchParams } = request.nextUrl;
@@ -27,7 +36,7 @@ export async function GET(request: NextRequest) {
 
     const rawText = data.verse?.translations?.[0]?.text ?? "";
     const withoutFootnotes = rawText.replace(/<sup\b[^>]*>.*?<\/sup>/gi, "");
-    const text = sanitizeHtml(withoutFootnotes).trim();
+    const text = sanitizeServerHtml(withoutFootnotes).trim();
 
     return NextResponse.json(
       {
