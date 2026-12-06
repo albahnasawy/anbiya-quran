@@ -13,7 +13,7 @@ import {
   Volume2,
 } from "lucide-react";
 import { useApp } from "@/components/providers/AppProvider";
-import { toArabicIndicDigits } from "@/lib/arabic-normalize";
+import { toArabicIndicDigits, toQuranicAyahMarker } from "@/lib/arabic-normalize";
 import { fetchPassageTranslations } from "@/lib/quran-api";
 import { isAllowedExternalUrl } from "@/lib/sanitize";
 import type { Messages } from "@/lib/i18n";
@@ -212,7 +212,7 @@ export function PassageCard({
                     : undefined
                 }
               >
-                {v.textUthmani}
+                {v.textQpcHafs ?? v.textUthmani}
               </span>
               <button
                 type="button"
@@ -221,7 +221,7 @@ export function PassageCard({
                 aria-label={`${messages.tafsir.button} ${v.ayahNumber}`}
                 className="ayah-rosette cursor-pointer rounded hover:bg-[var(--gold-soft)]"
               >
-                ﴿{toArabicIndicDigits(v.ayahNumber)}﴾
+                {toQuranicAyahMarker(v.ayahNumber)}
               </button>
             </React.Fragment>
           );

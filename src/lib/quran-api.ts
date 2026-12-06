@@ -128,10 +128,7 @@ export async function fetchTafsir(tafsirId: TafsirId, verseKey: string): Promise
     };
   }
 
-  const endpoint = `https://api.quran.com/api/v4/tafsirs/${tafsirId}/by_ayah/${encodeURIComponent(verseKey)}`;
-  if (!isAllowedExternalUrl(endpoint)) {
-    throw new Error("Disallowed API endpoint");
-  }
+  const endpoint = `/api/quran/tafsir?tafsirId=${encodeURIComponent(String(tafsirId))}&verseKey=${encodeURIComponent(verseKey)}`;
 
   const res = await fetch(endpoint, { headers: { Accept: "application/json" } });
   if (!res.ok) {
@@ -139,11 +136,12 @@ export async function fetchTafsir(tafsirId: TafsirId, verseKey: string): Promise
   }
 
   const payload = (await res.json()) as {
-    tafsir?: { text?: string; resource_name?: string };
+    html?: string;
+    resourceName?: string;
   };
 
-  const cleanHtml = sanitizeHtml(payload.tafsir?.text ?? "");
-  const resourceName = payload.tafsir?.resource_name ?? "";
+  const cleanHtml = sanitizeHtml(payload.html ?? "");
+  const resourceName = payload.resourceName ?? "";
   if (cleanHtml) {
     writeBoundedCache(cacheKey, TAFSIR_INDEX_KEY, MAX_TAFSIR_CACHE, {
       html: cleanHtml,
@@ -199,16 +197,13 @@ export async function fetchPassageTranslations(
     while (queue.length > 0) {
       const key = queue.shift();
       if (!key) break;
-      const endpoint = `https://api.quran.com/api/v4/verses/by_key/${encodeURIComponent(key)}?translations=${edition.id}`;
-      if (!isAllowedExternalUrl(endpoint)) continue;
+      const endpoint = `/api/quran/translation?editionId=${encodeURIComponent(String(edition.id))}&verseKey=${encodeURIComponent(key)}`;
       const res = await fetch(endpoint, { headers: { Accept: "application/json" } });
       if (!res.ok) continue;
       const payload = (await res.json()) as {
-        verse?: { translations?: Array<{ text?: string }> };
+        text?: string;
       };
-      const rawText = payload.verse?.translations?.[0]?.text ?? "";
-      const withoutFootnotes = rawText.replace(/<sup\b[^>]*>.*?<\/sup>/gi, "");
-      const clean = sanitizeHtml(withoutFootnotes).trim();
+      const clean = sanitizeHtml(payload.text ?? "").trim();
       if (clean) {
         verses[key] = clean;
         writeBoundedCache(`${TR_CACHE_PREFIX}${edition.id}:${key}`, TR_INDEX_KEY, MAX_TR_CACHE, {

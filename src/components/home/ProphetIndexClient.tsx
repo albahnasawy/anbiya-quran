@@ -294,11 +294,15 @@ export function ProphetIndexClient({
 
                     <div className="mt-3">
                       <h2
-                        className={`text-xl font-bold text-[var(--ink)] group-hover:text-[var(--accent)] ${
-                          isRtl ? "font-calligraphy text-2xl" : ""
+                        className={`font-bold text-[var(--ink)] group-hover:text-[var(--accent)] ${
+                          locale === "ar"
+                            ? "font-calligraphy text-xl sm:text-2xl"
+                            : locale === "ur"
+                              ? "text-xl leading-loose"
+                              : "text-xl"
                         }`}
                       >
-                        {localizedName}
+                        {locale === "ar" ? p.displayTitle : localizedName}
                       </h2>
                       {!isRtl && (
                         <p lang="ar" dir="rtl" className="font-calligraphy mt-0.5 text-base text-[var(--ink-muted)]">
@@ -385,7 +389,7 @@ export function ProphetIndexClient({
                           href={`/${locale}/prophets/${p.slug}`}
                           className="inline-flex items-center gap-2 font-bold text-[var(--ink)] hover:text-[var(--accent)]"
                         >
-                          <span>{localizedName}</span>
+                          <span>{locale === "ar" ? p.displayTitle : localizedName}</span>
                           {p.isUluAlAzm && (
                             <span className="rounded-full bg-[var(--gold-soft)] px-2 py-0.5 text-[10px] font-semibold text-[var(--gold)]">
                               {messages.home.uluAlAzmBadge}

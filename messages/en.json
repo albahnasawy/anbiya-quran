@@ -213,8 +213,8 @@
     "welcomeLink": "Language Gateway",
     "offlineReady": "Offline-Ready PWA",
     "rightsNotice": "© 2026 Prophets in the Quran Encyclopedia — Free open reference for public benefit.",
-    "quranTextNotice": "The Noble Quran is the Word of Allah and carries no commercial copyright. Uthmani text is sourced verbatim from Quran.com.",
-    "sourceQuran": "Quran.com (Uthmani Script)",
+    "quranTextNotice": "The Noble Quran is the Word of Allah and carries no commercial copyright. Quran data and fonts provided by Quran Foundation (Quran.com).",
+    "sourceQuran": "Quran Foundation / Quran.com (Uthmani Script)",
     "sourceIbnKathir": "Tafsir Ibn Kathir & Al-Muyassar",
     "sourceDarIfta": "Dar al-Ifta al-Misriyya",
     "creditPrefix": "Concept, Vision & Design by",
@@ -250,7 +250,7 @@
     "scholarlyDisclaimerTitle": "4. Reference Scope Disclaimer",
     "scholarlyDisclaimerBody": "This encyclopedia organizes verses and rulings strictly from Quranic text for study and clarity; it is an educational reference rather than an individualized juristic fatwa service.",
     "openAssetsTitle": "5. Typography & Offline Technologies",
-    "openAssetsBody": "Publicly licensed Quranic and editorial typefaces (including Amiri Quran, Noto Naskh Arabic, Plus Jakarta Sans, and DG Kufi) power offline PWA reading."
+    "openAssetsBody": "Quranic verses are rendered with the official Madinah Mushaf Uthmanic Script font (KFGQPC UthmanicHafs — Quran fonts provided by Quran Foundation / Quran.com), alongside Noto Naskh Arabic, Plus Jakarta Sans, and DG Kufi for offline PWA reading."
   },
   "audio": {
     "listen": "Listen",

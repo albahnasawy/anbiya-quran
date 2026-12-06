@@ -69,11 +69,11 @@ export function Navbar({ locale, messages }: NavbarProps) {
   return (
     <header className="no-print sticky top-3 z-40 mx-auto w-full max-w-7xl px-3 sm:px-6">
       <LiquidGlassBar radius={22} blur={16} scale={-22}>
-        <div className="flex w-full min-w-0 items-center justify-between gap-2 px-3 py-2 sm:px-5 sm:py-2.5">
+        <div className="flex w-full min-w-0 items-center justify-between gap-2 px-3 py-2 sm:px-4 sm:py-2.5">
           {/* Brand -> returns to Welcome Splash gateway */}
           <Link
             href="/"
-            className="flex min-w-0 items-center gap-2 text-[var(--ink)] transition-opacity hover:opacity-85 sm:gap-2.5"
+            className="flex shrink-0 items-center gap-2 text-[var(--ink)] transition-opacity hover:opacity-85 sm:gap-2.5"
             aria-label={messages.brand.name}
           >
             <BrandLogo size="sm" />
@@ -85,8 +85,8 @@ export function Navbar({ locale, messages }: NavbarProps) {
               />
             ) : (
               <span
-                className={`truncate text-sm font-bold tracking-tight sm:text-lg ${
-                  locale === "ur" ? "font-calligraphy" : ""
+                className={`max-w-[160px] truncate text-sm font-bold tracking-tight sm:max-w-[200px] sm:text-base xl:hidden ${
+                  locale === "ur" ? "leading-loose" : ""
                 }`}
               >
                 {messages.brand.name}
@@ -95,7 +95,10 @@ export function Navbar({ locale, messages }: NavbarProps) {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Main navigation">
+          <nav
+            className="hidden min-w-0 flex-1 items-center justify-center gap-0.5 xl:flex"
+            aria-label="Main navigation"
+          >
             {navItems.map((item) => {
               const active = isActive(item.href, item.exact);
               const Icon = item.icon;
@@ -103,7 +106,7 @@ export function Navbar({ locale, messages }: NavbarProps) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`inline-flex items-center gap-1 whitespace-nowrap rounded-xl px-2.5 py-1.5 text-[13px] font-medium transition-colors ${
+                  className={`inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-xl px-2 py-1.5 text-xs font-medium transition-colors 2xl:px-2.5 2xl:text-[13px] ${
                     active
                       ? "bg-[var(--accent)] text-[var(--accent-ink)]"
                       : "text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)]/70 hover:text-[var(--ink)]"
@@ -121,10 +124,10 @@ export function Navbar({ locale, messages }: NavbarProps) {
             <button
               type="button"
               onClick={() => setSearchOpen(true)}
-              className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-xl border border-[var(--border)] bg-[var(--surface)]/80 px-2.5 py-1.5 text-xs font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--ink)] sm:px-3"
+              className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl border border-[var(--border)] bg-[var(--surface)]/80 px-2.5 py-1.5 text-xs font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--ink)]"
               aria-label={messages.nav.search}
             >
-              <Search className="h-3.5 w-3.5 text-[var(--accent)]" />
+              <Search className="h-3.5 w-3.5 shrink-0 text-[var(--accent)]" />
               <span className="hidden sm:inline">{messages.nav.search}</span>
               <kbd className="hidden rounded border border-[var(--border)] px-1 text-[10px] opacity-75 2xl:inline">
                 {messages.nav.searchShortcut}
@@ -133,7 +136,7 @@ export function Navbar({ locale, messages }: NavbarProps) {
 
             {/* Theme switcher */}
             <div
-              className="hidden items-center rounded-xl border border-[var(--border)] bg-[var(--surface)]/75 p-0.5 sm:inline-flex"
+              className="hidden shrink-0 items-center rounded-xl border border-[var(--border)] bg-[var(--surface)]/75 p-0.5 sm:inline-flex"
               role="group"
               aria-label={messages.themes.label}
             >
@@ -161,7 +164,7 @@ export function Navbar({ locale, messages }: NavbarProps) {
             </div>
 
             {/* Language switcher */}
-            <div className="relative flex items-center">
+            <div className="relative flex shrink-0 items-center">
               <Globe className="pointer-events-none absolute start-2.5 h-3.5 w-3.5 text-[var(--accent)]" />
               <select
                 aria-label="Language"
@@ -170,7 +173,7 @@ export function Navbar({ locale, messages }: NavbarProps) {
                   const target = e.target.value as Locale;
                   window.location.href = buildLocaleHref(target);
                 }}
-                className="w-[82px] cursor-pointer appearance-none truncate rounded-xl border border-[var(--border)] bg-[var(--surface)]/80 py-1.5 ps-7 pe-2 text-xs font-medium text-[var(--ink)] outline-none transition-colors hover:border-[var(--accent)] sm:w-auto sm:pe-2.5"
+                className="w-[92px] cursor-pointer appearance-none truncate rounded-xl border border-[var(--border)] bg-[var(--surface)]/80 py-1.5 ps-7 pe-2.5 text-xs font-medium text-[var(--ink)] outline-none transition-colors hover:border-[var(--accent)] sm:w-auto sm:min-w-[96px] sm:pe-3"
               >
                 {LOCALES.map((loc) => (
                   <option key={loc} value={loc}>

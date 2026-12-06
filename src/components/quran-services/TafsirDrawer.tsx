@@ -4,7 +4,7 @@ import React, { useEffect, useState } from "react";
 import { BookOpenText, CheckCircle2, Loader2, WifiOff, X } from "lucide-react";
 import { useApp } from "@/components/providers/AppProvider";
 import { TAFSIR_SOURCES, fetchTafsir, type TafsirId } from "@/lib/quran-api";
-import { toArabicIndicDigits } from "@/lib/arabic-normalize";
+import { toArabicIndicDigits, toQuranicAyahMarker } from "@/lib/arabic-normalize";
 import type { Messages } from "@/lib/i18n";
 import type { Locale } from "@/types/corpus";
 
@@ -139,8 +139,8 @@ export function TafsirDrawer({
           {/* Selected Ayah on Solid High-Contrast Reading Surface */}
           <div className="rounded-2xl border border-[var(--border)] bg-[var(--bg-subtle)]/55 p-4">
             <p lang="ar" dir="rtl" className="quran-text">
-              {activeVerse.textUthmani}
-              <span className="ayah-rosette">﴿{toArabicIndicDigits(activeVerse.ayahNumber)}﴾</span>
+              {activeVerse.textQpcHafs ?? activeVerse.textUthmani}
+              <span className="ayah-rosette">{toQuranicAyahMarker(activeVerse.ayahNumber)}</span>
             </p>
           </div>
 

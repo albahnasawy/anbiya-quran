@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import {
-  Amiri_Quran,
   IBM_Plex_Sans_Arabic,
   Noto_Naskh_Arabic,
   Noto_Nastaliq_Urdu,
@@ -16,9 +15,10 @@ const dgKufi = localFont({
   display: "swap",
 });
 
-const amiriQuran = Amiri_Quran({
+const uthmanicHafs = localFont({
+  src: "../fonts/UthmanicHafs1Ver18.woff2",
   weight: "400",
-  subsets: ["arabic", "latin"],
+  style: "normal",
   variable: "--font-quran",
   display: "swap",
 });
@@ -84,7 +84,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const fontClasses = [
-    amiriQuran.variable,
+    uthmanicHafs.variable,
     dgKufi.variable,
     notoNaskh.variable,
     reemKufi.variable,

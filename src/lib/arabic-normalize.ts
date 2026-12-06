@@ -25,3 +25,17 @@ export function toWesternArabicDigits(value: number | string): string {
 export function toArabicIndicDigits(value: number | string): string {
   return toWesternArabicDigits(value);
 }
+
+const EASTERN_ARABIC_DIGITS = ["٠", "١", "٢", "٣", "٤", "٥", "٦", "٧", "٨", "٩"] as const;
+
+/**
+ * Converts a verse number into Eastern Arabic-Indic digits (٠١٢٣٤٥٦٧٨٩).
+ * When rendered with Quran Foundation's UthmanicHafs1Ver18 font, its OpenType
+ * ligatures automatically draw the authentic Madinah Mushaf ornate ayah rosette.
+ */
+export function toQuranicAyahMarker(ayahNumber: number | string): string {
+  return toWesternArabicDigits(ayahNumber).replace(
+    /[0-9]/g,
+    (d) => EASTERN_ARABIC_DIGITS[Number(d)] ?? d
+  );
+}

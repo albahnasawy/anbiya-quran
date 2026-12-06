@@ -5,6 +5,8 @@ const ALLOWED_EXTERNAL_HOSTS = new Set([
   "quran.com",
   "www.quran.com",
   "api.quran.com",
+  "apis.quran.foundation",
+  "apis-prelive.quran.foundation",
   "verses.quran.foundation",
   "audio.qurancdn.com",
   "everyayah.com",

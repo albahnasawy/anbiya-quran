@@ -96,6 +96,17 @@ body {
   letter-spacing: 0;
 }
 
+/* Urdu must use authentic Nastaliq (Noto Nastaliq Urdu), never Arabic Kufi */
+[lang="ur"] .font-calligraphy:not([lang="ar"]),
+.font-calligraphy[lang="ur"] {
+  font-family: var(--font-urdu), var(--font-naskh), serif;
+  font-weight: 700 !important;
+  font-synthesis: auto;
+  line-height: 2.15 !important;
+  word-spacing: 0.04em;
+  letter-spacing: 0;
+}
+
 .font-kufi {
   font-family: var(--font-kufi), var(--font-arabic), sans-serif;
 }
@@ -114,11 +125,13 @@ body {
   }
 }
 
-/* Quranic Uthmani Verse Surface — ALWAYS solid high contrast, NEVER glass */
+/* Quranic Uthmani Verse Surface — Official KFGQPC UthmanicHafs (Quran.com), ALWAYS solid high contrast */
 .quran-text {
-  font-family: var(--font-quran), "Amiri Quran", serif;
-  font-size: calc(1.52rem * var(--quran-font-scale, 1));
-  line-height: 2.45;
+  font-family: var(--font-quran), "UthmanicHafs", "Traditional Arabic", serif;
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: calc(1.62rem * var(--quran-font-scale, 1));
+  line-height: 2.35;
   letter-spacing: 0;
   word-spacing: 0.04em;
   color: var(--ink);
@@ -129,8 +142,8 @@ body {
 
 @media (max-width: 640px) {
   .quran-text {
-    font-size: calc(1.32rem * var(--quran-font-scale, 1));
-    line-height: 2.3;
+    font-size: calc(1.4rem * var(--quran-font-scale, 1));
+    line-height: 2.25;
   }
 }
 
@@ -138,11 +151,15 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-inline: 0.35rem;
+  margin-inline: 0.28rem;
+  padding-inline: 0.1rem;
   color: var(--gold);
-  font-family: var(--font-quran), serif;
-  font-size: 0.86em;
-  font-weight: 600;
+  font-family: var(--font-quran), "UthmanicHafs", serif;
+  font-size: 1em;
+  font-weight: 400;
+  font-synthesis: none;
+  line-height: 1;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
   user-select: none;
 }
 

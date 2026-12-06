@@ -8,6 +8,7 @@ export interface QuranVerse {
   ayahNumber: number;
   verseKey: string;
   textUthmani: string;
+  textQpcHafs?: string;
 }
 
 export interface QuranPassage {
