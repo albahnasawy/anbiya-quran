@@ -1,0 +1,133 @@
+{
+  "slug": "al-yasa",
+  "trackId": "chronological",
+  "prophetNameAr": "اليسع",
+  "title": "قصة نبي الله اليسع بالترتيب الزمني",
+  "subtitle": "2 مرحلة، 6 آية",
+  "intro": "قصة نبي الله اليسع كما وردت في القرآن: موضعان فقط، فالملف قصير.",
+  "sourceId": "lt3902vdr7ro",
+  "sourceUrl": "https://files.instinct.com/lt3902vdr7ro",
+  "declaredStats": {
+    "rows": [
+      {
+        "label": "المراحل",
+        "value": "2 مرحلة بالترتيب"
+      },
+      {
+        "label": "الآيات",
+        "value": "6 آية في موضعان"
+      },
+      {
+        "label": "الترتيب",
+        "value": "تسلسل الأحداث"
+      },
+      {
+        "label": "المصدر",
+        "value": "Quran.com"
+      }
+    ],
+    "stagesCount": 2,
+    "versesCount": 6,
+    "passagesCount": 2
+  },
+  "methodologyHeading": "كيف رتبت المراحل",
+  "methodologyText": "الترتيب هنا اجتهاد للعرض، وليس ترتيباً قرآنياً؛ ترتيب المصحف هو الأصل. بُني الترتيب على ما تدل عليه الآيات نفسها: صيغ التعقيب في النص مثل «ثم» و«فلما»، وتطابق القصة الواحدة في السور المختلفة. وحيث لا يحدد النص الترتيب، وُضعت المرحلة في موضعها من سياق القصة. الآيات التي لا تحكي واقعة بل تذكر نبي الله اليسع أو تثني عليه جُمعت في آخر القسم. ذكره في القرآن في موضعين فقط، فالملف قصير بحسب ما ورد، دون زيادة على ما ورد في النص القرآني.",
+  "timeline": [
+    {
+      "order": 1,
+      "title": "اصطفاؤه مع الأخيار",
+      "verseCountLabel": "5 آيات",
+      "verseCount": 5
+    },
+    {
+      "order": 2,
+      "title": "ذكر نبي الله اليسع",
+      "verseCountLabel": "آية واحدة",
+      "verseCount": null
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage-1",
+      "order": 1,
+      "rawTitle": "1. اصطفاؤه مع الأخيار",
+      "title": "اصطفاؤه مع الأخيار",
+      "versesCount": 5,
+      "passages": [
+        {
+          "id": "al-yasa-stage-1-p1",
+          "surahNumber": 38,
+          "surahName": "ص",
+          "ayahRangeLabel": "من الآية 45 إلى 49",
+          "ayahStart": 45,
+          "ayahEnd": 49,
+          "verses": [
+            {
+              "surahNumber": 38,
+              "surahName": "ص",
+              "ayahNumber": 45,
+              "verseKey": "38:45",
+              "textUthmani": "وَٱذْكُرْ عِبَـٰدَنَآ إِبْرَٰهِيمَ وَإِسْحَـٰقَ وَيَعْقُوبَ أُو۟لِى ٱلْأَيْدِى وَٱلْأَبْصَـٰرِ"
+            },
+            {
+              "surahNumber": 38,
+              "surahName": "ص",
+              "ayahNumber": 46,
+              "verseKey": "38:46",
+              "textUthmani": "إِنَّآ أَخْلَصْنَـٰهُم بِخَالِصَةٍ ذِكْرَى ٱلدَّارِ"
+            },
+            {
+              "surahNumber": 38,
+              "surahName": "ص",
+              "ayahNumber": 47,
+              "verseKey": "38:47",
+              "textUthmani": "وَإِنَّهُمْ عِندَنَا لَمِنَ ٱلْمُصْطَفَيْنَ ٱلْأَخْيَارِ"
+            },
+            {
+              "surahNumber": 38,
+              "surahName": "ص",
+              "ayahNumber": 48,
+              "verseKey": "38:48",
+              "textUthmani": "وَٱذْكُرْ إِسْمَـٰعِيلَ وَٱلْيَسَعَ وَذَا ٱلْكِفْلِ ۖ وَكُلٌّ مِّنَ ٱلْأَخْيَارِ"
+            },
+            {
+              "surahNumber": 38,
+              "surahName": "ص",
+              "ayahNumber": 49,
+              "verseKey": "38:49",
+              "textUthmani": "هَـٰذَا ذِكْرٌ ۚ وَإِنَّ لِلْمُتَّقِينَ لَحُسْنَ مَـَٔابٍ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "order": 2,
+      "rawTitle": "2. ذكر نبي الله اليسع",
+      "title": "ذكر نبي الله اليسع",
+      "versesCount": 1,
+      "passages": [
+        {
+          "id": "al-yasa-stage-2-p1",
+          "surahNumber": 6,
+          "surahName": "الأنعام",
+          "ayahRangeLabel": "الآية 86",
+          "ayahStart": 86,
+          "ayahEnd": 86,
+          "verses": [
+            {
+              "surahNumber": 6,
+              "surahName": "الأنعام",
+              "ayahNumber": 86,
+              "verseKey": "6:86",
+              "textUthmani": "وَإِسْمَـٰعِيلَ وَٱلْيَسَعَ وَيُونُسَ وَلُوطًا ۚ وَكُلًّا فَضَّلْنَا عَلَى ٱلْعَـٰلَمِينَ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "closingNote": "جُمع النص من واجهة Quran.com بالرسم العثماني في 5 ديسمبر 2026. النص لم يتغير، والترتيب الزمني ترتيب اجتهادي للعرض.",
+  "companionTracks": []
+}

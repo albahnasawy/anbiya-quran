@@ -1,0 +1,383 @@
+"use client";
+
+import React, { useMemo, useState } from "react";
+import Link from "next/link";
+import { GitBranch, ListFilter, Network, Search } from "lucide-react";
+import { normalizeArabic, toArabicIndicDigits } from "@/lib/arabic-normalize";
+import type { Messages } from "@/lib/i18n";
+import type { AnalyticsData, Locale, RelationshipsData } from "@/types/corpus";
+import { useApp } from "@/components/providers/AppProvider";
+import { PassageCard } from "@/components/reading/PassageCard";
+
+interface RelationshipsClientProps {
+  locale: Locale;
+  messages: Messages;
+  data: RelationshipsData;
+  graph: AnalyticsData["relationshipGraph"];
+}
+
+export function RelationshipsClient({
+  locale,
+  messages,
+  data,
+  graph,
+}: RelationshipsClientProps) {
+  const { hydrated, isBookmarked, toggleBookmark } = useApp();
+  const [viewMode, setViewMode] = useState<"graph" | "list">("graph");
+  const [selectedSlug, setSelectedSlug] = useState<string>("");
+  const [basisFilter, setBasisFilter] = useState<"all" | "quran" | "tafsir">("all");
+  const [query, setQuery] = useState("");
+
+  const formatNum = (n: number) => n.toLocaleString("en-US");
+
+  // Position 25 nodes in a balanced 5x5 chronological grid
+  const positionedNodes = useMemo(() => {
+    const sorted = [...graph.nodes].sort((a, b) => a.chronologicalOrder - b.chronologicalOrder);
+    return sorted.map((node, idx) => {
+      const row = Math.floor(idx / 5);
+      const col = idx % 5;
+      const x = 95 + col * 177;
+      const y = 55 + row * 82;
+      return { ...node, x, y };
+    });
+  }, [graph.nodes]);
+
+  const nodeById = useMemo(
+    () => new Map(positionedNodes.map((n) => [n.id, n])),
+    [positionedNodes]
+  );
+
+  const connectedToSelected = useMemo(() => {
+    if (!selectedSlug) return new Set<string>();
+    const set = new Set<string>([selectedSlug]);
+    for (const edge of graph.edges) {
+      if (basisFilter !== "all" && edge.basis !== basisFilter) continue;
+      if (edge.source === selectedSlug) set.add(edge.target);
+      if (edge.target === selectedSlug) set.add(edge.source);
+    }
+    return set;
+  }, [graph.edges, selectedSlug, basisFilter]);
+
+  const filteredSections = useMemo(() => {
+    const normQ = normalizeArabic(query);
+    return data.sections
+      .map((sec) => {
+        const entries = sec.entries.filter((entry) => {
+          if (selectedSlug && !entry.linkedProphets.includes(selectedSlug)) return false;
+          if (basisFilter !== "all" && entry.basis !== basisFilter) return false;
+          if (normQ) {
+            const hay = normalizeArabic(
+              `${entry.title} ${entry.summary} ${sec.title} ${entry.passages
+                .flatMap((p) => p.verses.map((v) => v.textUthmani))
+                .join(" ")}`
+            );
+            if (!hay.includes(normQ)) return false;
+          }
+          return true;
+        });
+        return { ...sec, entries };
+      })
+      .filter((sec) => sec.entries.length > 0);
+  }, [data.sections, selectedSlug, basisFilter, query]);
+
+  return (
+    <div className="space-y-8">
+      {/* Header */}
+      <section className="editorial-card rounded-3xl p-6 sm:p-8">
+        <div className="flex flex-wrap items-start justify-between gap-4">
+          <div className="max-w-3xl space-y-2">
+            <span className="font-kufi inline-flex items-center gap-2 rounded-full bg-[var(--accent-soft)] px-3 py-1 text-xs font-semibold text-[var(--accent)]">
+              <GitBranch className="h-3.5 w-3.5" />
+              {messages.nav.relationships}
+            </span>
+            <h1 className="font-calligraphy text-3xl font-bold text-[var(--ink)] sm:text-4xl">
+              {data.title}
+            </h1>
+            <p className="arabic-prose text-[var(--ink-muted)]" lang="ar" dir="rtl">
+              {data.intro}
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-2">
+            <span className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2 text-xs font-bold text-[var(--accent)]">
+              {formatNum(data.declaredStats.sectionsCount)} أقسام •{" "}
+              {formatNum(data.declaredStats.entriesCount)} بنداً •{" "}
+              {formatNum(data.declaredStats.versesCount)} آية
+            </span>
+          </div>
+        </div>
+
+        {/* Mode & Filters */}
+        <div className="mt-6 flex flex-col gap-3 border-t border-[var(--border)] pt-4 lg:flex-row lg:items-center lg:justify-between">
+          <div className="inline-flex w-fit rounded-xl border border-[var(--border)] bg-[var(--bg)] p-1">
+            <button
+              type="button"
+              onClick={() => setViewMode("graph")}
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold ${
+                viewMode === "graph"
+                  ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                  : "text-[var(--ink-muted)] hover:text-[var(--ink)]"
+              }`}
+            >
+              <Network className="h-3.5 w-3.5" />
+              <span>{messages.phase4.viewGraph}</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setViewMode("list")}
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold ${
+                viewMode === "list"
+                  ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                  : "text-[var(--ink-muted)] hover:text-[var(--ink)]"
+              }`}
+            >
+              <ListFilter className="h-3.5 w-3.5" />
+              <span>{messages.phase4.viewList}</span>
+            </button>
+          </div>
+
+          <div className="flex flex-1 flex-wrap items-center gap-2 lg:justify-end">
+            <div className="relative min-w-[210px] flex-1 sm:max-w-xs">
+              <Search className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--ink-muted)]" />
+              <input
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder={messages.phase4.searchPlaceholder}
+                className="w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] py-1.5 ps-9 pe-3 text-xs text-[var(--ink)] focus:border-[var(--accent)] focus:outline-none sm:text-sm"
+              />
+            </div>
+
+            <select
+              value={selectedSlug}
+              onChange={(e) => setSelectedSlug(e.target.value)}
+              className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2 text-xs font-medium text-[var(--ink)]"
+            >
+              <option value="">{messages.phase4.allProphets}</option>
+              {graph.nodes.map((n) => (
+                <option key={n.id} value={n.id}>
+                  {messages.prophets[n.id as keyof typeof messages.prophets] || n.nameAr}
+                </option>
+              ))}
+            </select>
+
+            <div className="inline-flex rounded-xl border border-[var(--border)] bg-[var(--bg)] p-0.5 text-xs">
+              {(
+                [
+                  { id: "all", label: messages.phase4.allBasis },
+                  { id: "quran", label: messages.phase4.basisQuran },
+                  { id: "tafsir", label: messages.phase4.basisTafsir },
+                ] as const
+              ).map((b) => (
+                <button
+                  key={b.id}
+                  type="button"
+                  onClick={() => setBasisFilter(b.id)}
+                  className={`rounded-lg px-2.5 py-1.5 font-medium ${
+                    basisFilter === b.id
+                      ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                      : "text-[var(--ink-muted)] hover:text-[var(--ink)]"
+                  }`}
+                >
+                  {b.label}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Interactive Lineage Graph */}
+      {viewMode === "graph" && (
+        <section className="editorial-card rounded-3xl p-4 sm:p-6">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--ink-muted)]">
+            <span>{messages.phase4.selectProphetPrompt}</span>
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="inline-flex items-center gap-1.5">
+                <span className="h-0.5 w-5 bg-[var(--accent)]" />
+                {messages.phase4.basisQuran}
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span className="h-0.5 w-5 border-t-2 border-dashed border-[var(--gold)]" />
+                {messages.phase4.basisTafsir}
+              </span>
+              {selectedSlug && (
+                <button
+                  type="button"
+                  onClick={() => setSelectedSlug("")}
+                  className="rounded-lg bg-[var(--accent-soft)] px-2.5 py-1 font-semibold text-[var(--accent)]"
+                >
+                  {messages.phase4.clearFilter}
+                </button>
+              )}
+            </div>
+          </div>
+
+          <div className="overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-2">
+            <svg viewBox="0 0 900 440" className="min-w-[700px] w-full">
+              {/* Edges */}
+              {graph.edges.map((edge) => {
+                if (basisFilter !== "all" && edge.basis !== basisFilter) return null;
+                const sNode = nodeById.get(edge.source);
+                const tNode = nodeById.get(edge.target);
+                if (!sNode || !tNode) return null;
+
+                const isHighlighted =
+                  selectedSlug &&
+                  (edge.source === selectedSlug || edge.target === selectedSlug);
+                const opacity = selectedSlug ? (isHighlighted ? 0.85 : 0.06) : 0.22;
+
+                const midX = (sNode.x + tNode.x) / 2;
+                const midY = (sNode.y + tNode.y) / 2 - 22;
+
+                return (
+                  <path
+                    key={edge.id}
+                    d={`M ${sNode.x} ${sNode.y} Q ${midX} ${midY} ${tNode.x} ${tNode.y}`}
+                    fill="none"
+                    stroke={edge.basis === "tafsir" ? "var(--gold)" : "var(--accent)"}
+                    strokeWidth={isHighlighted ? 2 : 1.15}
+                    strokeDasharray={edge.basis === "tafsir" ? "5 4" : undefined}
+                    opacity={opacity}
+                  />
+                );
+              })}
+
+              {/* Prophet Nodes */}
+              {positionedNodes.map((node) => {
+                const isSelected = selectedSlug === node.id;
+                const isConnected = !selectedSlug || connectedToSelected.has(node.id);
+                const label =
+                  messages.prophets[node.id as keyof typeof messages.prophets] || node.nameAr;
+
+                return (
+                  <g
+                    key={node.id}
+                    onClick={() => setSelectedSlug(isSelected ? "" : node.id)}
+                    style={{
+                      cursor: "pointer",
+                      opacity: isConnected ? 1 : 0.28,
+                      transition: "opacity 160ms ease",
+                    }}
+                  >
+                    <rect
+                      x={node.x - 56}
+                      y={node.y - 20}
+                      width="112"
+                      height="40"
+                      rx="14"
+                      fill={
+                        isSelected
+                          ? "var(--accent)"
+                          : node.isUluAlAzm
+                            ? "var(--gold-soft)"
+                            : "var(--surface)"
+                      }
+                      stroke={
+                        isSelected
+                          ? "var(--accent)"
+                          : node.isUluAlAzm
+                            ? "var(--gold)"
+                            : "var(--border)"
+                      }
+                      strokeWidth={isSelected ? 2 : 1.25}
+                    />
+                    <text
+                      x={node.x}
+                      y={node.y + 4}
+                      textAnchor="middle"
+                      fontSize="12.5"
+                      fontWeight="700"
+                      fill={isSelected ? "var(--accent-ink)" : "var(--ink)"}
+                    >
+                      {label}
+                    </text>
+                  </g>
+                );
+              })}
+            </svg>
+          </div>
+        </section>
+      )}
+
+      {/* Filtered Sections & Evidence Cards */}
+      <section className="space-y-8">
+        {filteredSections.map((sec) => (
+          <div key={sec.id} className="space-y-4">
+            <h2
+              lang="ar"
+              dir="rtl"
+              className="border-b border-[var(--border)] pb-2 text-xl font-bold text-[var(--ink)]"
+            >
+              <span className="text-[var(--accent)]">{toArabicIndicDigits(sec.order)}. </span>
+              {sec.title}
+            </h2>
+
+            <div className="space-y-4">
+              {sec.entries.map((entry) => (
+                <article
+                  key={entry.id}
+                  id={entry.id}
+                  className="editorial-card scroll-mt-24 space-y-4 rounded-2xl p-6"
+                >
+                  <div lang="ar" dir="rtl" className="space-y-2">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <h3 className="text-xl font-bold text-[var(--ink)]">{entry.title}</h3>
+                      <span
+                        className={`rounded-full px-3 py-1 text-xs font-semibold ${
+                          entry.basis === "tafsir"
+                            ? "bg-[var(--gold-soft)] text-[var(--gold)]"
+                            : "bg-[var(--accent-soft)] text-[var(--accent)]"
+                        }`}
+                      >
+                        {entry.basisLabel}
+                      </span>
+                    </div>
+                    <p className="arabic-prose text-[var(--ink-muted)]">{entry.summary}</p>
+                    {entry.tafsirCitation && (
+                      <p className="text-xs font-semibold text-[var(--gold)]">
+                        {entry.tafsirCitation}
+                      </p>
+                    )}
+                    <div className="flex flex-wrap gap-1.5 pt-1">
+                      {entry.linkedProphets.map((slug) => (
+                        <Link
+                          key={slug}
+                          href={`/${locale}/prophets/${slug}`}
+                          className="rounded-lg bg-[var(--bg-subtle)] px-2.5 py-1 text-xs font-medium text-[var(--ink)] hover:bg-[var(--accent-soft)] hover:text-[var(--accent)]"
+                        >
+                          {messages.prophets[slug as keyof typeof messages.prophets] || slug}
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="space-y-3">
+                    {entry.passages.map((ps) => (
+                      <PassageCard
+                        key={ps.id}
+                        passage={ps}
+                        locale={locale}
+                        messages={messages}
+                        bookmarked={hydrated && isBookmarked(`passage:${ps.id}`)}
+                        onToggleBookmark={() =>
+                          toggleBookmark({
+                            id: `passage:${ps.id}`,
+                            kind: "relationship",
+                            title: entry.title,
+                            subtitle: `سورة ${ps.surahName} (${ps.ayahRangeLabel})`,
+                            href: `/relationships#${entry.id}`,
+                          })
+                        }
+                      />
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        ))}
+      </section>
+    </div>
+  );
+}

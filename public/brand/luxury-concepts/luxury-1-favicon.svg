@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="f1Bg" cx="45%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#165D3F"/>
+      <stop offset="100%" stop-color="#072418"/>
+    </radialGradient>
+    <linearGradient id="f1Gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9E9BE"/>
+      <stop offset="55%" stop-color="#D4AE6A"/>
+      <stop offset="100%" stop-color="#A67A34"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#f1Bg)"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="13" fill="none" stroke="url(#f1Gold)" stroke-width="2" stroke-opacity="0.7"/>
+  <rect x="15" y="15" width="34" height="34" rx="3" fill="none" stroke="url(#f1Gold)" stroke-width="5"/>
+  <rect x="15" y="15" width="34" height="34" rx="3" transform="rotate(45 32 32)" fill="none" stroke="url(#f1Gold)" stroke-width="5"/>
+  <circle cx="32" cy="32" r="10.5" fill="#072418" stroke="url(#f1Gold)" stroke-width="2.5"/>
+  <path d="M 32.00 24.50 L 33.15 29.23 L 37.30 26.70 L 34.77 30.85 L 39.50 32.00 L 34.77 33.15 L 37.30 37.30 L 33.15 34.77 L 32.00 39.50 L 30.85 34.77 L 26.70 37.30 L 29.23 33.15 L 24.50 32.00 L 29.23 30.85 L 26.70 26.70 L 30.85 29.23 Z" fill="#FFF1CA"/>
+</svg>

@@ -1,0 +1,168 @@
+import React from "react";
+import Link from "next/link";
+import { BookOpenCheck, ExternalLink, ShieldCheck } from "lucide-react";
+import { InstallPwaControl } from "@/components/pwa/InstallPwaControl";
+import { BrandLogo, BrandWordmark } from "@/components/ui/BrandLogo";
+import type { Messages } from "@/lib/i18n";
+import type { Locale } from "@/types/corpus";
+
+export function Footer({ locale, messages }: { locale: Locale; messages: Messages }) {
+  const isArabicLike = locale === "ar" || locale === "ur";
+
+  return (
+    <footer className="no-print mt-16 border-t border-[var(--border)] bg-[var(--bg-subtle)]/55">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+          {/* Column 1: Brand & Offline Badge */}
+          <div className="space-y-3">
+            <Link
+              href={`/${locale}`}
+              className="inline-flex items-center gap-3 text-[var(--ink)] transition-opacity hover:opacity-85"
+              aria-label={messages.brand.name}
+            >
+              <BrandLogo size="md" />
+              {locale === "ar" ? (
+                <BrandWordmark variant="auto" className="h-12 w-auto" decorative />
+              ) : (
+                <span
+                  className={`text-lg font-bold ${isArabicLike ? "font-calligraphy" : ""}`}
+                >
+                  {messages.brand.name}
+                </span>
+              )}
+            </Link>
+            <p className="text-xs leading-relaxed text-[var(--ink-muted)]">
+              {messages.brand.tagline}
+            </p>
+            <div className="pt-1">
+              <InstallPwaControl locale={locale} messages={messages} variant="compact" />
+            </div>
+          </div>
+
+          {/* Column 2: Encyclopedia Navigation */}
+          <div className="space-y-3">
+            <h2 className="text-xs font-bold tracking-wide text-[var(--ink)] uppercase">
+              {messages.footer.navigationHeading}
+            </h2>
+            <ul className="space-y-2 text-xs text-[var(--ink-muted)]">
+              <li>
+                <Link href={`/${locale}`} className="hover:text-[var(--accent)]">
+                  {messages.nav.home}
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${locale}/relationships`} className="hover:text-[var(--accent)]">
+                  {messages.nav.relationships}
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${locale}/legislations`} className="hover:text-[var(--accent)]">
+                  {messages.nav.legislations}
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${locale}/explorer`} className="hover:text-[var(--accent)]">
+                  {messages.nav.explorer}
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${locale}/compare`} className="hover:text-[var(--accent)]">
+                  {messages.nav.compare}
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${locale}/library`} className="hover:text-[var(--accent)]">
+                  {messages.nav.library}
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 3: Legal & Governance */}
+          <div className="space-y-3">
+            <h2 className="text-xs font-bold tracking-wide text-[var(--ink)] uppercase">
+              {messages.footer.legalHeading}
+            </h2>
+            <ul className="space-y-2 text-xs text-[var(--ink-muted)]">
+              <li>
+                <Link
+                  href={`/${locale}/about`}
+                  className="inline-flex items-center gap-1.5 hover:text-[var(--accent)]"
+                >
+                  <BookOpenCheck className="h-3.5 w-3.5 text-[var(--accent)]" />
+                  <span>{messages.nav.about}</span>
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={`/${locale}/privacy`}
+                  className="inline-flex items-center gap-1.5 hover:text-[var(--accent)]"
+                >
+                  <ShieldCheck className="h-3.5 w-3.5 text-[var(--accent)]" />
+                  <span>{messages.footer.privacyLink}</span>
+                </Link>
+              </li>
+              <li>
+                <Link href={`/${locale}/terms`} className="hover:text-[var(--accent)]">
+                  {messages.footer.termsLink}
+                </Link>
+              </li>
+              <li>
+                <Link href="/" className="hover:text-[var(--accent)]">
+                  {messages.footer.welcomeLink}
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 4: Verified Sources & Quranic Sanctity Notice */}
+          <div className="space-y-3">
+            <h2 className="text-xs font-bold tracking-wide text-[var(--ink)] uppercase">
+              {messages.footer.sourcesHeading}
+            </h2>
+            <ul className="space-y-2 text-xs text-[var(--ink-muted)]">
+              <li>
+                <a
+                  href="https://quran.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 font-medium text-[var(--ink)] hover:text-[var(--accent)]"
+                >
+                  <span>{messages.footer.sourceQuran}</span>
+                  <ExternalLink className="h-3 w-3" />
+                </a>
+              </li>
+              <li>{messages.footer.sourceIbnKathir}</li>
+              <li>{messages.footer.sourceDarIfta}</li>
+            </ul>
+            <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)]/75 p-2.5 text-[11px] leading-relaxed text-[var(--ink-muted)]">
+              {messages.footer.quranTextNotice}
+            </p>
+          </div>
+        </div>
+
+        {/* Bottom Rights Signature Bar */}
+        <div className="mt-10 flex flex-col gap-3 border-t border-[var(--border)] pt-6 text-xs text-[var(--ink-muted)] sm:pe-14">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <p className="font-medium text-[var(--ink)]">{messages.footer.rightsNotice}</p>
+            <p>{messages.brand.sourcesShort}</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11.5px]">
+            <span>{messages.footer.creditPrefix}</span>
+            <a
+              href="https://rightadvisorgroup.com/studio"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 font-semibold text-[var(--accent)] hover:underline"
+            >
+              <span>{messages.footer.creditName}</span>
+              <span className="text-[var(--ink-muted)]">·</span>
+              <span>{messages.footer.studioLabel}</span>
+              <ExternalLink className="h-3 w-3 shrink-0" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="emeraldVelvet1" cx="46%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#176042"/>
+      <stop offset="52%" stop-color="#0D412C"/>
+      <stop offset="100%" stop-color="#051B12"/>
+    </radialGradient>
+    <linearGradient id="satinWash1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="goldBrushed1" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#F9E9BE"/>
+      <stop offset="28%" stop-color="#DFBA74"/>
+      <stop offset="55%" stop-color="#B88B40"/>
+      <stop offset="78%" stop-color="#E6C782"/>
+      <stop offset="100%" stop-color="#9B6F2A"/>
+    </linearGradient>
+    <linearGradient id="goldHighlight1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2CC"/>
+      <stop offset="100%" stop-color="#CFA55B"/>
+    </linearGradient>
+    <radialGradient id="medallionBg1" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#125137"/>
+      <stop offset="100%" stop-color="#062217"/>
+    </radialGradient>
+    <!-- Interlaced Rub el Hizb weave mask (square 2 passes over square 1 at specific corners) -->
+    <mask id="rubWeaveMask1">
+      <rect width="512" height="512" fill="white"/>
+      <!-- Cut gaps in square 1 where rotated square 2 crosses OVER -->
+      <rect x="242" y="132" width="28" height="28" fill="black" transform="rotate(45 256 146)"/>
+      <rect x="242" y="352" width="28" height="28" fill="black" transform="rotate(45 256 366)"/>
+      <rect x="132" y="242" width="28" height="28" fill="black" transform="rotate(45 146 256)"/>
+      <rect x="352" y="242" width="28" height="28" fill="black" transform="rotate(45 366 256)"/>
+    </mask>
+  </defs>
+
+  <!-- Squircle velvet body -->
+  <rect width="512" height="512" rx="112" fill="url(#emeraldVelvet1)"/>
+  <rect width="512" height="512" rx="112" fill="url(#satinWash1)"/>
+
+  <!-- Double antique gold bezel -->
+  <rect x="16" y="16" width="480" height="480" rx="98" fill="none" stroke="url(#goldBrushed1)" stroke-width="3" stroke-opacity="0.72"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="#D4AE6A" stroke-width="1.2" stroke-opacity="0.32"/>
+
+  <!-- 16-petal scalloped Quranic Shamsa halo -->
+  <path d="M 256.00 70.00 Q 273.89 74.36 285.65 106.92 Q 308.98 81.34 327.18 84.16 Q 342.04 95.03 340.45 129.62 Q 371.79 114.91 387.52 124.48 Q 397.09 140.21 382.38 171.55 Q 416.97 169.96 427.84 184.82 Q 430.66 203.02 405.08 226.35 Q 437.64 238.11 442.00 256.00 Q 437.64 273.89 405.08 285.65 Q 430.66 308.98 427.84 327.18 Q 416.97 342.04 382.38 340.45 Q 397.09 371.79 387.52 387.52 Q 371.79 397.09 340.45 382.38 Q 342.04 416.97 327.18 427.84 Q 308.98 430.66 285.65 405.08 Q 273.89 437.64 256.00 442.00 Q 238.11 437.64 226.35 405.08 Q 203.02 430.66 184.82 427.84 Q 169.96 416.97 171.55 382.38 Q 140.21 397.09 124.48 387.52 Q 114.91 371.79 129.62 340.45 Q 95.03 342.04 84.16 327.18 Q 81.34 308.98 106.92 285.65 Q 74.36 273.89 70.00 256.00 Q 74.36 238.11 106.92 226.35 Q 81.34 203.02 84.16 184.82 Q 95.03 169.96 129.62 171.55 Q 114.91 140.21 124.48 124.48 Q 140.21 114.91 171.55 129.62 Q 169.96 95.03 184.82 84.16 Q 203.02 81.34 226.35 106.92 Q 238.11 74.36 256.00 70.00 Z" fill="#092E1F" fill-opacity="0.65" stroke="url(#goldBrushed1)" stroke-width="2.2" stroke-opacity="0.75"/>
+  <path d="M 256.00 92.00 Q 272.30 90.48 284.09 114.77 Q 304.28 96.84 318.76 104.48 Q 334.40 109.32 336.00 136.27 Q 361.51 127.43 371.97 140.03 Q 384.57 150.49 375.73 176.00 Q 402.68 177.60 407.52 193.24 Q 415.16 207.72 397.23 227.91 Q 421.52 239.70 420.00 256.00 Q 421.52 272.30 397.23 284.09 Q 415.16 304.28 407.52 318.76 Q 402.68 334.40 375.73 336.00 Q 384.57 361.51 371.97 371.97 Q 361.51 384.57 336.00 375.73 Q 334.40 402.68 318.76 407.52 Q 304.28 415.16 284.09 397.23 Q 272.30 421.52 256.00 420.00 Q 239.70 421.52 227.91 397.23 Q 207.72 415.16 193.24 407.52 Q 177.60 402.68 176.00 375.73 Q 150.49 384.57 140.03 371.97 Q 127.43 361.51 136.27 336.00 Q 109.32 334.40 104.48 318.76 Q 96.84 304.28 114.77 284.09 Q 90.48 272.30 92.00 256.00 Q 90.48 239.70 114.77 227.91 Q 96.84 207.72 104.48 193.24 Q 109.32 177.60 136.27 176.00 Q 127.43 150.49 140.03 140.03 Q 150.49 127.43 176.00 136.27 Q 177.60 109.32 193.24 104.48 Q 207.72 96.84 227.91 114.77 Q 239.70 90.48 256.00 92.00 Z" fill="none" stroke="#F9E9BE" stroke-width="1" stroke-opacity="0.28"/>
+  <circle cx="256.00" cy="58.00" r="4.2" fill="url(#goldBrushed1)"/>
+    <circle cx="396.01" cy="115.99" r="4.2" fill="url(#goldBrushed1)"/>
+    <circle cx="454.00" cy="256.00" r="4.2" fill="url(#goldBrushed1)"/>
+    <circle cx="396.01" cy="396.01" r="4.2" fill="url(#goldBrushed1)"/>
+    <circle cx="256.00" cy="454.00" r="4.2" fill="url(#goldBrushed1)"/>
+    <circle cx="115.99" cy="396.01" r="4.2" fill="url(#goldBrushed1)"/>
+    <circle cx="58.00" cy="256.00" r="4.2" fill="url(#goldBrushed1)"/>
+    <circle cx="115.99" cy="115.99" r="4.2" fill="url(#goldBrushed1)"/>
+
+  <!-- Interlaced Rub el Hizb Octagram -->
+  <g stroke="url(#goldBrushed1)" stroke-width="10" fill="none" stroke-linejoin="round">
+    <rect x="148" y="148" width="216" height="216" rx="14" mask="url(#rubWeaveMask1)"/>
+    <rect x="148" y="148" width="216" height="216" rx="14" transform="rotate(45 256 256)"/>
+  </g>
+  <!-- Crisp inner hairline on octagram -->
+  <g stroke="#FFF1CA" stroke-width="1.2" stroke-opacity="0.35" fill="none" stroke-linejoin="round">
+    <rect x="155" y="155" width="202" height="202" rx="10" transform="rotate(45 256 256)"/>
+  </g>
+
+  <!-- Central Medallion -->
+  <circle cx="256" cy="256" r="88" fill="url(#medallionBg1)" stroke="url(#goldBrushed1)" stroke-width="4.5"/>
+  <circle cx="256" cy="256" r="80" fill="none" stroke="#F9E9BE" stroke-width="1" stroke-opacity="0.3"/>
+
+  <!-- Radiant 8-point Star of Noor above the Mushaf -->
+  <path d="M 256.00 191.00 L 258.37 202.27 L 268.02 195.98 L 261.73 205.63 L 273.00 208.00 L 261.73 210.37 L 268.02 220.02 L 258.37 213.73 L 256.00 225.00 L 253.63 213.73 L 243.98 220.02 L 250.27 210.37 L 239.00 208.00 L 250.27 205.63 L 243.98 195.98 L 253.63 202.27 Z" fill="url(#goldHighlight1)"/>
+
+  <!-- Sculpted Brushed-Gold Open Mushaf -->
+  <g transform="translate(256, 272)">
+    <!-- Lower book cover/base curve -->
+    <path d="M -54 22 Q -27 13 0 25 Q 27 13 54 22 L 50 28 Q 25 20 0 30 Q -25 20 -50 28 Z" fill="#9B6F2A" opacity="0.88"/>
+    <!-- Left open page -->
+    <path d="M -2 -18 C -16 -27, -36 -25, -52 -16 L -52 17 C -36 8, -16 9, -2 20 Z" fill="url(#goldBrushed1)" stroke="#FFF2CC" stroke-width="1.1" stroke-opacity="0.55"/>
+    <!-- Right open page -->
+    <path d="M 2 -18 C 16 -27, 36 -25, 52 -16 L 52 17 C 36 8, 16 9, 2 20 Z" fill="url(#goldBrushed1)" stroke="#FFF2CC" stroke-width="1.1" stroke-opacity="0.55"/>
+    <!-- Center spine shadow -->
+    <line x1="0" y1="-17" x2="0" y2="21" stroke="#062217" stroke-width="2.6"/>
+    <!-- Subtle manuscript lines on pages -->
+    <path d="M -42 -8 Q -25 -14 -10 -8 M -42 0 Q -25 -6 -10 0 M -42 8 Q -25 2 -10 8" stroke="#07271A" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55" fill="none"/>
+    <path d="M 10 -8 Q 25 -14 42 -8 M 10 0 Q 25 -6 42 0 M 10 8 Q 25 2 42 8" stroke="#07271A" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55" fill="none"/>
+  </g>
+</svg>

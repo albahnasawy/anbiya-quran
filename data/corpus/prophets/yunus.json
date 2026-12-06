@@ -1,0 +1,307 @@
+{
+  "slug": "yunus",
+  "trackId": "chronological",
+  "prophetNameAr": "يونس",
+  "title": "قصة نبي الله يونس بالترتيب الزمني",
+  "subtitle": "4 مرحلة، 18 آية",
+  "intro": "قصة نبي الله يونس مرتبة على تسلسل أحداثها لا على ترتيب المصحف: من خروجه مغاضباً إلى الحوت ثم النبذ بالعراء والإيمان.",
+  "sourceId": "gyoar3fc7zz7",
+  "sourceUrl": "https://files.instinct.com/gyoar3fc7zz7",
+  "declaredStats": {
+    "rows": [
+      {
+        "label": "المراحل",
+        "value": "4 مرحلة بالترتيب"
+      },
+      {
+        "label": "الآيات",
+        "value": "18 آية في 8 مواضع"
+      },
+      {
+        "label": "الترتيب",
+        "value": "تسلسل الأحداث"
+      },
+      {
+        "label": "المصدر",
+        "value": "Quran.com"
+      }
+    ],
+    "stagesCount": 4,
+    "versesCount": 18,
+    "passagesCount": 8
+  },
+  "methodologyHeading": "كيف رتبت المراحل",
+  "methodologyText": "الترتيب هنا اجتهاد للعرض، وليس ترتيباً قرآنياً؛ ترتيب المصحف هو الأصل. بُني الترتيب على ما تدل عليه الآيات نفسها: صيغ التعقيب في النص مثل «ثم» و«فلما»، وتطابق القصة الواحدة في السور المختلفة. وحيث لا يحدد النص الترتيب، وُضعت المرحلة في موضعها من سياق القصة. الآيات التي لا تحكي واقعة بل تذكر نبي الله يونس أو تثني عليه جُمعت في آخر القسم. لقبه في القرآن «ذو النون» و«صاحب الحوت»، فأُدرجت الآيات التي بهذين اللقبين مع الآيات باسمه.",
+  "timeline": [
+    {
+      "order": 1,
+      "title": "خروجه مغاضباً وركوبه الفلك",
+      "verseCountLabel": "3 آيات",
+      "verseCount": 3
+    },
+    {
+      "order": 2,
+      "title": "الحوت والنداء في الظلمات",
+      "verseCountLabel": "8 آيات",
+      "verseCount": 8
+    },
+    {
+      "order": 3,
+      "title": "النبذ بالعراء وإرساله إلى مئة ألف",
+      "verseCountLabel": "5 آيات",
+      "verseCount": 5
+    },
+    {
+      "order": 4,
+      "title": "ذكر نبي الله يونس في أنبياء آخرين",
+      "verseCountLabel": "آيتان",
+      "verseCount": null
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage-1",
+      "order": 1,
+      "rawTitle": "1. خروجه مغاضباً وركوبه الفلك",
+      "title": "خروجه مغاضباً وركوبه الفلك",
+      "versesCount": 3,
+      "passages": [
+        {
+          "id": "yunus-stage-1-p1",
+          "surahNumber": 37,
+          "surahName": "الصافات",
+          "ayahRangeLabel": "من الآية 139 إلى 141",
+          "ayahStart": 139,
+          "ayahEnd": 141,
+          "verses": [
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 139,
+              "verseKey": "37:139",
+              "textUthmani": "وَإِنَّ يُونُسَ لَمِنَ ٱلْمُرْسَلِينَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 140,
+              "verseKey": "37:140",
+              "textUthmani": "إِذْ أَبَقَ إِلَى ٱلْفُلْكِ ٱلْمَشْحُونِ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 141,
+              "verseKey": "37:141",
+              "textUthmani": "فَسَاهَمَ فَكَانَ مِنَ ٱلْمُدْحَضِينَ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "order": 2,
+      "rawTitle": "2. الحوت والنداء في الظلمات",
+      "title": "الحوت والنداء في الظلمات",
+      "versesCount": 8,
+      "passages": [
+        {
+          "id": "yunus-stage-2-p1",
+          "surahNumber": 21,
+          "surahName": "الأنبياء",
+          "ayahRangeLabel": "من الآية 87 إلى 88",
+          "ayahStart": 87,
+          "ayahEnd": 88,
+          "verses": [
+            {
+              "surahNumber": 21,
+              "surahName": "الأنبياء",
+              "ayahNumber": 87,
+              "verseKey": "21:87",
+              "textUthmani": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَـٰضِبًا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَـٰتِ أَن لَّآ إِلَـٰهَ إِلَّآ أَنتَ سُبْحَـٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّـٰلِمِينَ"
+            },
+            {
+              "surahNumber": 21,
+              "surahName": "الأنبياء",
+              "ayahNumber": 88,
+              "verseKey": "21:88",
+              "textUthmani": "فَٱسْتَجَبْنَا لَهُۥ وَنَجَّيْنَـٰهُ مِنَ ٱلْغَمِّ ۚ وَكَذَٰلِكَ نُـۨجِى ٱلْمُؤْمِنِينَ"
+            }
+          ]
+        },
+        {
+          "id": "yunus-stage-2-p2",
+          "surahNumber": 37,
+          "surahName": "الصافات",
+          "ayahRangeLabel": "من الآية 142 إلى 144",
+          "ayahStart": 142,
+          "ayahEnd": 144,
+          "verses": [
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 142,
+              "verseKey": "37:142",
+              "textUthmani": "فَٱلْتَقَمَهُ ٱلْحُوتُ وَهُوَ مُلِيمٌ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 143,
+              "verseKey": "37:143",
+              "textUthmani": "فَلَوْلَآ أَنَّهُۥ كَانَ مِنَ ٱلْمُسَبِّحِينَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 144,
+              "verseKey": "37:144",
+              "textUthmani": "لَلَبِثَ فِى بَطْنِهِۦٓ إِلَىٰ يَوْمِ يُبْعَثُونَ"
+            }
+          ]
+        },
+        {
+          "id": "yunus-stage-2-p3",
+          "surahNumber": 68,
+          "surahName": "القلم",
+          "ayahRangeLabel": "من الآية 48 إلى 50",
+          "ayahStart": 48,
+          "ayahEnd": 50,
+          "verses": [
+            {
+              "surahNumber": 68,
+              "surahName": "القلم",
+              "ayahNumber": 48,
+              "verseKey": "68:48",
+              "textUthmani": "فَٱصْبِرْ لِحُكْمِ رَبِّكَ وَلَا تَكُن كَصَاحِبِ ٱلْحُوتِ إِذْ نَادَىٰ وَهُوَ مَكْظُومٌ"
+            },
+            {
+              "surahNumber": 68,
+              "surahName": "القلم",
+              "ayahNumber": 49,
+              "verseKey": "68:49",
+              "textUthmani": "لَّوْلَآ أَن تَدَٰرَكَهُۥ نِعْمَةٌ مِّن رَّبِّهِۦ لَنُبِذَ بِٱلْعَرَآءِ وَهُوَ مَذْمُومٌ"
+            },
+            {
+              "surahNumber": 68,
+              "surahName": "القلم",
+              "ayahNumber": 50,
+              "verseKey": "68:50",
+              "textUthmani": "فَٱجْتَبَـٰهُ رَبُّهُۥ فَجَعَلَهُۥ مِنَ ٱلصَّـٰلِحِينَ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "order": 3,
+      "rawTitle": "3. النبذ بالعراء وإرساله إلى مئة ألف",
+      "title": "النبذ بالعراء وإرساله إلى مئة ألف",
+      "versesCount": 5,
+      "passages": [
+        {
+          "id": "yunus-stage-3-p1",
+          "surahNumber": 10,
+          "surahName": "يونس",
+          "ayahRangeLabel": "الآية 98",
+          "ayahStart": 98,
+          "ayahEnd": 98,
+          "verses": [
+            {
+              "surahNumber": 10,
+              "surahName": "يونس",
+              "ayahNumber": 98,
+              "verseKey": "10:98",
+              "textUthmani": "فَلَوْلَا كَانَتْ قَرْيَةٌ ءَامَنَتْ فَنَفَعَهَآ إِيمَـٰنُهَآ إِلَّا قَوْمَ يُونُسَ لَمَّآ ءَامَنُوا۟ كَشَفْنَا عَنْهُمْ عَذَابَ ٱلْخِزْىِ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَمَتَّعْنَـٰهُمْ إِلَىٰ حِينٍ"
+            }
+          ]
+        },
+        {
+          "id": "yunus-stage-3-p2",
+          "surahNumber": 37,
+          "surahName": "الصافات",
+          "ayahRangeLabel": "من الآية 145 إلى 148",
+          "ayahStart": 145,
+          "ayahEnd": 148,
+          "verses": [
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 145,
+              "verseKey": "37:145",
+              "textUthmani": "۞ فَنَبَذْنَـٰهُ بِٱلْعَرَآءِ وَهُوَ سَقِيمٌ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 146,
+              "verseKey": "37:146",
+              "textUthmani": "وَأَنۢبَتْنَا عَلَيْهِ شَجَرَةً مِّن يَقْطِينٍ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 147,
+              "verseKey": "37:147",
+              "textUthmani": "وَأَرْسَلْنَـٰهُ إِلَىٰ مِا۟ئَةِ أَلْفٍ أَوْ يَزِيدُونَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 148,
+              "verseKey": "37:148",
+              "textUthmani": "فَـَٔامَنُوا۟ فَمَتَّعْنَـٰهُمْ إِلَىٰ حِينٍ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-4",
+      "order": 4,
+      "rawTitle": "4. ذكر نبي الله يونس في أنبياء آخرين",
+      "title": "ذكر نبي الله يونس في أنبياء آخرين",
+      "versesCount": 2,
+      "passages": [
+        {
+          "id": "yunus-stage-4-p1",
+          "surahNumber": 4,
+          "surahName": "النساء",
+          "ayahRangeLabel": "الآية 163",
+          "ayahStart": 163,
+          "ayahEnd": 163,
+          "verses": [
+            {
+              "surahNumber": 4,
+              "surahName": "النساء",
+              "ayahNumber": 163,
+              "verseKey": "4:163",
+              "textUthmani": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍ وَٱلنَّبِيِّـۧنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَـٰرُونَ وَسُلَيْمَـٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًا"
+            }
+          ]
+        },
+        {
+          "id": "yunus-stage-4-p2",
+          "surahNumber": 6,
+          "surahName": "الأنعام",
+          "ayahRangeLabel": "الآية 86",
+          "ayahStart": 86,
+          "ayahEnd": 86,
+          "verses": [
+            {
+              "surahNumber": 6,
+              "surahName": "الأنعام",
+              "ayahNumber": 86,
+              "verseKey": "6:86",
+              "textUthmani": "وَإِسْمَـٰعِيلَ وَٱلْيَسَعَ وَيُونُسَ وَلُوطًا ۚ وَكُلًّا فَضَّلْنَا عَلَى ٱلْعَـٰلَمِينَ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "closingNote": "جُمع النص من واجهة Quran.com بالرسم العثماني في 5 ديسمبر 2026. النص لم يتغير، والترتيب الزمني ترتيب اجتهادي للعرض.",
+  "companionTracks": []
+}

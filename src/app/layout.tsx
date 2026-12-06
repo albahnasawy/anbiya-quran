@@ -1,0 +1,103 @@
+import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
+import {
+  Amiri_Quran,
+  IBM_Plex_Sans_Arabic,
+  Noto_Naskh_Arabic,
+  Noto_Nastaliq_Urdu,
+  Plus_Jakarta_Sans,
+  Reem_Kufi,
+} from "next/font/google";
+import "./globals.css";
+
+const dgKufi = localFont({
+  src: "../fonts/DG-Kufi.ttf",
+  variable: "--font-calligraphy",
+  display: "swap",
+});
+
+const amiriQuran = Amiri_Quran({
+  weight: "400",
+  subsets: ["arabic", "latin"],
+  variable: "--font-quran",
+  display: "swap",
+});
+
+const notoNaskh = Noto_Naskh_Arabic({
+  weight: ["400", "500", "600", "700"],
+  subsets: ["arabic", "latin"],
+  variable: "--font-naskh",
+  display: "swap",
+});
+
+const reemKufi = Reem_Kufi({
+  weight: ["500", "600", "700"],
+  subsets: ["arabic", "latin"],
+  variable: "--font-kufi",
+  display: "swap",
+});
+
+const ibmPlexArabic = IBM_Plex_Sans_Arabic({
+  weight: ["400", "500", "600", "700"],
+  subsets: ["arabic", "latin"],
+  variable: "--font-arabic",
+  display: "swap",
+});
+
+const plusJakarta = Plus_Jakarta_Sans({
+  weight: ["400", "500", "600", "700"],
+  subsets: ["latin"],
+  variable: "--font-latin",
+  display: "swap",
+});
+
+const notoUrdu = Noto_Nastaliq_Urdu({
+  weight: ["400", "700"],
+  subsets: ["arabic"],
+  variable: "--font-urdu",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: {
+    default: "الأنبياء في القرآن",
+    template: "%s | الأنبياء في القرآن",
+  },
+  description:
+    "موسوعة تفاعلية هادئة لقصص الأنبياء والرسل الـ 25 بالترتيب الزمني، والعلاقات والأنساب، والتشريعات الإلهية بالرسم العثماني.",
+  manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0F5132",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const fontClasses = [
+    amiriQuran.variable,
+    dgKufi.variable,
+    notoNaskh.variable,
+    reemKufi.variable,
+    ibmPlexArabic.variable,
+    plusJakarta.variable,
+    notoUrdu.variable,
+  ].join(" ");
+
+  return (
+    <html lang="ar" dir="rtl" data-theme="paper" className={fontClasses} suppressHydrationWarning>
+      <body className="antialiased selection:bg-[var(--accent-soft)] selection:text-[var(--accent)]">
+        {children}
+      </body>
+    </html>
+  );
+}

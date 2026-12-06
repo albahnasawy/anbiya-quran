@@ -1,0 +1,804 @@
+{
+  "slug": "harun",
+  "trackId": "chronological",
+  "prophetNameAr": "هارون",
+  "title": "قصة نبي الله هارون بالترتيب الزمني",
+  "subtitle": "6 مرحلة، 69 آية",
+  "intro": "قصة نبي الله هارون مرتبة على تسلسل أحداثها لا على ترتيب المصحف: من وزارته لنبي الله موسى، إلى فرعون والسحرة والعجل.",
+  "sourceId": "arbh6npwj16u",
+  "sourceUrl": "https://files.instinct.com/arbh6npwj16u",
+  "declaredStats": {
+    "rows": [
+      {
+        "label": "المراحل",
+        "value": "6 مرحلة بالترتيب"
+      },
+      {
+        "label": "الآيات",
+        "value": "69 آية في 19 موضعاً"
+      },
+      {
+        "label": "الترتيب",
+        "value": "تسلسل الأحداث"
+      },
+      {
+        "label": "المصدر",
+        "value": "Quran.com"
+      }
+    ],
+    "stagesCount": 6,
+    "versesCount": 69,
+    "passagesCount": 19
+  },
+  "methodologyHeading": "كيف رتبت المراحل",
+  "methodologyText": "الترتيب هنا اجتهاد للعرض، وليس ترتيباً قرآنياً؛ ترتيب المصحف هو الأصل. بُني الترتيب على ما تدل عليه الآيات نفسها: صيغ التعقيب في النص مثل «ثم» و«فلما»، وتطابق القصة الواحدة في السور المختلفة. وحيث لا يحدد النص الترتيب، وُضعت المرحلة في موضعها من سياق القصة. الآيات التي لا تحكي واقعة بل تذكر نبي الله هارون أو تثني عليه جُمعت في آخر القسم.",
+  "timeline": [
+    {
+      "order": 1,
+      "title": "طلب نبي الله موسى أن يكون نبي الله هارون وزيره",
+      "verseCountLabel": "21 آية",
+      "verseCount": 21
+    },
+    {
+      "order": 2,
+      "title": "الذهاب معاً إلى فرعون",
+      "verseCountLabel": "17 آية",
+      "verseCount": 17
+    },
+    {
+      "order": 3,
+      "title": "السحرة وإيمانهم",
+      "verseCountLabel": "7 آيات",
+      "verseCount": 7
+    },
+    {
+      "order": 4,
+      "title": "غياب نبي الله موسى والعجل",
+      "verseCountLabel": "10 آيات",
+      "verseCount": 10
+    },
+    {
+      "order": 5,
+      "title": "المنة عليهما",
+      "verseCountLabel": "11 آية",
+      "verseCount": 11
+    },
+    {
+      "order": 6,
+      "title": "ذكر نبي الله هارون في أنبياء آخرين",
+      "verseCountLabel": "3 آيات",
+      "verseCount": 3
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage-1",
+      "order": 1,
+      "rawTitle": "1. طلب نبي الله موسى أن يكون نبي الله هارون وزيره",
+      "title": "طلب نبي الله موسى أن يكون نبي الله هارون وزيره",
+      "versesCount": 21,
+      "passages": [
+        {
+          "id": "harun-stage-1-p1",
+          "surahNumber": 19,
+          "surahName": "مريم",
+          "ayahRangeLabel": "من الآية 51 إلى 53",
+          "ayahStart": 51,
+          "ayahEnd": 53,
+          "verses": [
+            {
+              "surahNumber": 19,
+              "surahName": "مريم",
+              "ayahNumber": 51,
+              "verseKey": "19:51",
+              "textUthmani": "وَٱذْكُرْ فِى ٱلْكِتَـٰبِ مُوسَىٰٓ ۚ إِنَّهُۥ كَانَ مُخْلَصًا وَكَانَ رَسُولًا نَّبِيًّا"
+            },
+            {
+              "surahNumber": 19,
+              "surahName": "مريم",
+              "ayahNumber": 52,
+              "verseKey": "19:52",
+              "textUthmani": "وَنَـٰدَيْنَـٰهُ مِن جَانِبِ ٱلطُّورِ ٱلْأَيْمَنِ وَقَرَّبْنَـٰهُ نَجِيًّا"
+            },
+            {
+              "surahNumber": 19,
+              "surahName": "مريم",
+              "ayahNumber": 53,
+              "verseKey": "19:53",
+              "textUthmani": "وَوَهَبْنَا لَهُۥ مِن رَّحْمَتِنَآ أَخَاهُ هَـٰرُونَ نَبِيًّا"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-1-p2",
+          "surahNumber": 20,
+          "surahName": "طه",
+          "ayahRangeLabel": "من الآية 25 إلى 36",
+          "ayahStart": 25,
+          "ayahEnd": 36,
+          "verses": [
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 25,
+              "verseKey": "20:25",
+              "textUthmani": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 26,
+              "verseKey": "20:26",
+              "textUthmani": "وَيَسِّرْ لِىٓ أَمْرِى"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 27,
+              "verseKey": "20:27",
+              "textUthmani": "وَٱحْلُلْ عُقْدَةً مِّن لِّسَانِى"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 28,
+              "verseKey": "20:28",
+              "textUthmani": "يَفْقَهُوا۟ قَوْلِى"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 29,
+              "verseKey": "20:29",
+              "textUthmani": "وَٱجْعَل لِّى وَزِيرًا مِّنْ أَهْلِى"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 30,
+              "verseKey": "20:30",
+              "textUthmani": "هَـٰرُونَ أَخِى"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 31,
+              "verseKey": "20:31",
+              "textUthmani": "ٱشْدُدْ بِهِۦٓ أَزْرِى"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 32,
+              "verseKey": "20:32",
+              "textUthmani": "وَأَشْرِكْهُ فِىٓ أَمْرِى"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 33,
+              "verseKey": "20:33",
+              "textUthmani": "كَىْ نُسَبِّحَكَ كَثِيرًا"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 34,
+              "verseKey": "20:34",
+              "textUthmani": "وَنَذْكُرَكَ كَثِيرًا"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 35,
+              "verseKey": "20:35",
+              "textUthmani": "إِنَّكَ كُنتَ بِنَا بَصِيرًا"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 36,
+              "verseKey": "20:36",
+              "textUthmani": "قَالَ قَدْ أُوتِيتَ سُؤْلَكَ يَـٰمُوسَىٰ"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-1-p3",
+          "surahNumber": 26,
+          "surahName": "الشعراء",
+          "ayahRangeLabel": "من الآية 12 إلى 15",
+          "ayahStart": 12,
+          "ayahEnd": 15,
+          "verses": [
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 12,
+              "verseKey": "26:12",
+              "textUthmani": "قَالَ رَبِّ إِنِّىٓ أَخَافُ أَن يُكَذِّبُونِ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 13,
+              "verseKey": "26:13",
+              "textUthmani": "وَيَضِيقُ صَدْرِى وَلَا يَنطَلِقُ لِسَانِى فَأَرْسِلْ إِلَىٰ هَـٰرُونَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 14,
+              "verseKey": "26:14",
+              "textUthmani": "وَلَهُمْ عَلَىَّ ذَنۢبٌ فَأَخَافُ أَن يَقْتُلُونِ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 15,
+              "verseKey": "26:15",
+              "textUthmani": "قَالَ كَلَّا ۖ فَٱذْهَبَا بِـَٔايَـٰتِنَآ ۖ إِنَّا مَعَكُم مُّسْتَمِعُونَ"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-1-p4",
+          "surahNumber": 28,
+          "surahName": "القصص",
+          "ayahRangeLabel": "من الآية 34 إلى 35",
+          "ayahStart": 34,
+          "ayahEnd": 35,
+          "verses": [
+            {
+              "surahNumber": 28,
+              "surahName": "القصص",
+              "ayahNumber": 34,
+              "verseKey": "28:34",
+              "textUthmani": "وَأَخِى هَـٰرُونُ هُوَ أَفْصَحُ مِنِّى لِسَانًا فَأَرْسِلْهُ مَعِىَ رِدْءًا يُصَدِّقُنِىٓ ۖ إِنِّىٓ أَخَافُ أَن يُكَذِّبُونِ"
+            },
+            {
+              "surahNumber": 28,
+              "surahName": "القصص",
+              "ayahNumber": 35,
+              "verseKey": "28:35",
+              "textUthmani": "قَالَ سَنَشُدُّ عَضُدَكَ بِأَخِيكَ وَنَجْعَلُ لَكُمَا سُلْطَـٰنًا فَلَا يَصِلُونَ إِلَيْكُمَا ۚ بِـَٔايَـٰتِنَآ أَنتُمَا وَمَنِ ٱتَّبَعَكُمَا ٱلْغَـٰلِبُونَ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "order": 2,
+      "rawTitle": "2. الذهاب معاً إلى فرعون",
+      "title": "الذهاب معاً إلى فرعون",
+      "versesCount": 17,
+      "passages": [
+        {
+          "id": "harun-stage-2-p1",
+          "surahNumber": 10,
+          "surahName": "يونس",
+          "ayahRangeLabel": "من الآية 75 إلى 77",
+          "ayahStart": 75,
+          "ayahEnd": 77,
+          "verses": [
+            {
+              "surahNumber": 10,
+              "surahName": "يونس",
+              "ayahNumber": 75,
+              "verseKey": "10:75",
+              "textUthmani": "ثُمَّ بَعَثْنَا مِنۢ بَعْدِهِم مُّوسَىٰ وَهَـٰرُونَ إِلَىٰ فِرْعَوْنَ وَمَلَإِي۟هِۦ بِـَٔايَـٰتِنَا فَٱسْتَكْبَرُوا۟ وَكَانُوا۟ قَوْمًا مُّجْرِمِينَ"
+            },
+            {
+              "surahNumber": 10,
+              "surahName": "يونس",
+              "ayahNumber": 76,
+              "verseKey": "10:76",
+              "textUthmani": "فَلَمَّا جَآءَهُمُ ٱلْحَقُّ مِنْ عِندِنَا قَالُوٓا۟ إِنَّ هَـٰذَا لَسِحْرٌ مُّبِينٌ"
+            },
+            {
+              "surahNumber": 10,
+              "surahName": "يونس",
+              "ayahNumber": 77,
+              "verseKey": "10:77",
+              "textUthmani": "قَالَ مُوسَىٰٓ أَتَقُولُونَ لِلْحَقِّ لَمَّا جَآءَكُمْ ۖ أَسِحْرٌ هَـٰذَا وَلَا يُفْلِحُ ٱلسَّـٰحِرُونَ"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-2-p2",
+          "surahNumber": 20,
+          "surahName": "طه",
+          "ayahRangeLabel": "من الآية 42 إلى 48",
+          "ayahStart": 42,
+          "ayahEnd": 48,
+          "verses": [
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 42,
+              "verseKey": "20:42",
+              "textUthmani": "ٱذْهَبْ أَنتَ وَأَخُوكَ بِـَٔايَـٰتِى وَلَا تَنِيَا فِى ذِكْرِى"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 43,
+              "verseKey": "20:43",
+              "textUthmani": "ٱذْهَبَآ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 44,
+              "verseKey": "20:44",
+              "textUthmani": "فَقُولَا لَهُۥ قَوْلًا لَّيِّنًا لَّعَلَّهُۥ يَتَذَكَّرُ أَوْ يَخْشَىٰ"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 45,
+              "verseKey": "20:45",
+              "textUthmani": "قَالَا رَبَّنَآ إِنَّنَا نَخَافُ أَن يَفْرُطَ عَلَيْنَآ أَوْ أَن يَطْغَىٰ"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 46,
+              "verseKey": "20:46",
+              "textUthmani": "قَالَ لَا تَخَافَآ ۖ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 47,
+              "verseKey": "20:47",
+              "textUthmani": "فَأْتِيَاهُ فَقُولَآ إِنَّا رَسُولَا رَبِّكَ فَأَرْسِلْ مَعَنَا بَنِىٓ إِسْرَٰٓءِيلَ وَلَا تُعَذِّبْهُمْ ۖ قَدْ جِئْنَـٰكَ بِـَٔايَةٍ مِّن رَّبِّكَ ۖ وَٱلسَّلَـٰمُ عَلَىٰ مَنِ ٱتَّبَعَ ٱلْهُدَىٰٓ"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 48,
+              "verseKey": "20:48",
+              "textUthmani": "إِنَّا قَدْ أُوحِىَ إِلَيْنَآ أَنَّ ٱلْعَذَابَ عَلَىٰ مَن كَذَّبَ وَتَوَلَّىٰ"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-2-p3",
+          "surahNumber": 23,
+          "surahName": "المؤمنون",
+          "ayahRangeLabel": "من الآية 45 إلى 49",
+          "ayahStart": 45,
+          "ayahEnd": 49,
+          "verses": [
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 45,
+              "verseKey": "23:45",
+              "textUthmani": "ثُمَّ أَرْسَلْنَا مُوسَىٰ وَأَخَاهُ هَـٰرُونَ بِـَٔايَـٰتِنَا وَسُلْطَـٰنٍ مُّبِينٍ"
+            },
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 46,
+              "verseKey": "23:46",
+              "textUthmani": "إِلَىٰ فِرْعَوْنَ وَمَلَإِي۟هِۦ فَٱسْتَكْبَرُوا۟ وَكَانُوا۟ قَوْمًا عَالِينَ"
+            },
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 47,
+              "verseKey": "23:47",
+              "textUthmani": "فَقَالُوٓا۟ أَنُؤْمِنُ لِبَشَرَيْنِ مِثْلِنَا وَقَوْمُهُمَا لَنَا عَـٰبِدُونَ"
+            },
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 48,
+              "verseKey": "23:48",
+              "textUthmani": "فَكَذَّبُوهُمَا فَكَانُوا۟ مِنَ ٱلْمُهْلَكِينَ"
+            },
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 49,
+              "verseKey": "23:49",
+              "textUthmani": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ لَعَلَّهُمْ يَهْتَدُونَ"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-2-p4",
+          "surahNumber": 25,
+          "surahName": "الفرقان",
+          "ayahRangeLabel": "من الآية 35 إلى 36",
+          "ayahStart": 35,
+          "ayahEnd": 36,
+          "verses": [
+            {
+              "surahNumber": 25,
+              "surahName": "الفرقان",
+              "ayahNumber": 35,
+              "verseKey": "25:35",
+              "textUthmani": "وَلَقَدْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَجَعَلْنَا مَعَهُۥٓ أَخَاهُ هَـٰرُونَ وَزِيرًا"
+            },
+            {
+              "surahNumber": 25,
+              "surahName": "الفرقان",
+              "ayahNumber": 36,
+              "verseKey": "25:36",
+              "textUthmani": "فَقُلْنَا ٱذْهَبَآ إِلَى ٱلْقَوْمِ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا فَدَمَّرْنَـٰهُمْ تَدْمِيرًا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "order": 3,
+      "rawTitle": "3. السحرة وإيمانهم",
+      "title": "السحرة وإيمانهم",
+      "versesCount": 7,
+      "passages": [
+        {
+          "id": "harun-stage-3-p1",
+          "surahNumber": 7,
+          "surahName": "الأعراف",
+          "ayahRangeLabel": "من الآية 120 إلى 122",
+          "ayahStart": 120,
+          "ayahEnd": 122,
+          "verses": [
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 120,
+              "verseKey": "7:120",
+              "textUthmani": "وَأُلْقِىَ ٱلسَّحَرَةُ سَـٰجِدِينَ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 121,
+              "verseKey": "7:121",
+              "textUthmani": "قَالُوٓا۟ ءَامَنَّا بِرَبِّ ٱلْعَـٰلَمِينَ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 122,
+              "verseKey": "7:122",
+              "textUthmani": "رَبِّ مُوسَىٰ وَهَـٰرُونَ"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-3-p2",
+          "surahNumber": 20,
+          "surahName": "طه",
+          "ayahRangeLabel": "الآية 70",
+          "ayahStart": 70,
+          "ayahEnd": 70,
+          "verses": [
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 70,
+              "verseKey": "20:70",
+              "textUthmani": "فَأُلْقِىَ ٱلسَّحَرَةُ سُجَّدًا قَالُوٓا۟ ءَامَنَّا بِرَبِّ هَـٰرُونَ وَمُوسَىٰ"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-3-p3",
+          "surahNumber": 26,
+          "surahName": "الشعراء",
+          "ayahRangeLabel": "من الآية 46 إلى 48",
+          "ayahStart": 46,
+          "ayahEnd": 48,
+          "verses": [
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 46,
+              "verseKey": "26:46",
+              "textUthmani": "فَأُلْقِىَ ٱلسَّحَرَةُ سَـٰجِدِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 47,
+              "verseKey": "26:47",
+              "textUthmani": "قَالُوٓا۟ ءَامَنَّا بِرَبِّ ٱلْعَـٰلَمِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 48,
+              "verseKey": "26:48",
+              "textUthmani": "رَبِّ مُوسَىٰ وَهَـٰرُونَ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-4",
+      "order": 4,
+      "rawTitle": "4. غياب نبي الله موسى والعجل",
+      "title": "غياب نبي الله موسى والعجل",
+      "versesCount": 10,
+      "passages": [
+        {
+          "id": "harun-stage-4-p1",
+          "surahNumber": 7,
+          "surahName": "الأعراف",
+          "ayahRangeLabel": "الآية 142",
+          "ayahStart": 142,
+          "ayahEnd": 142,
+          "verses": [
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 142,
+              "verseKey": "7:142",
+              "textUthmani": "۞ وَوَٰعَدْنَا مُوسَىٰ ثَلَـٰثِينَ لَيْلَةً وَأَتْمَمْنَـٰهَا بِعَشْرٍ فَتَمَّ مِيقَـٰتُ رَبِّهِۦٓ أَرْبَعِينَ لَيْلَةً ۚ وَقَالَ مُوسَىٰ لِأَخِيهِ هَـٰرُونَ ٱخْلُفْنِى فِى قَوْمِى وَأَصْلِحْ وَلَا تَتَّبِعْ سَبِيلَ ٱلْمُفْسِدِينَ"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-4-p2",
+          "surahNumber": 7,
+          "surahName": "الأعراف",
+          "ayahRangeLabel": "من الآية 148 إلى 151",
+          "ayahStart": 148,
+          "ayahEnd": 151,
+          "verses": [
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 148,
+              "verseKey": "7:148",
+              "textUthmani": "وَٱتَّخَذَ قَوْمُ مُوسَىٰ مِنۢ بَعْدِهِۦ مِنْ حُلِيِّهِمْ عِجْلًا جَسَدًا لَّهُۥ خُوَارٌ ۚ أَلَمْ يَرَوْا۟ أَنَّهُۥ لَا يُكَلِّمُهُمْ وَلَا يَهْدِيهِمْ سَبِيلًا ۘ ٱتَّخَذُوهُ وَكَانُوا۟ ظَـٰلِمِينَ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 149,
+              "verseKey": "7:149",
+              "textUthmani": "وَلَمَّا سُقِطَ فِىٓ أَيْدِيهِمْ وَرَأَوْا۟ أَنَّهُمْ قَدْ ضَلُّوا۟ قَالُوا۟ لَئِن لَّمْ يَرْحَمْنَا رَبُّنَا وَيَغْفِرْ لَنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 150,
+              "verseKey": "7:150",
+              "textUthmani": "وَلَمَّا رَجَعَ مُوسَىٰٓ إِلَىٰ قَوْمِهِۦ غَضْبَـٰنَ أَسِفًا قَالَ بِئْسَمَا خَلَفْتُمُونِى مِنۢ بَعْدِىٓ ۖ أَعَجِلْتُمْ أَمْرَ رَبِّكُمْ ۖ وَأَلْقَى ٱلْأَلْوَاحَ وَأَخَذَ بِرَأْسِ أَخِيهِ يَجُرُّهُۥٓ إِلَيْهِ ۚ قَالَ ٱبْنَ أُمَّ إِنَّ ٱلْقَوْمَ ٱسْتَضْعَفُونِى وَكَادُوا۟ يَقْتُلُونَنِى فَلَا تُشْمِتْ بِىَ ٱلْأَعْدَآءَ وَلَا تَجْعَلْنِى مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 151,
+              "verseKey": "7:151",
+              "textUthmani": "قَالَ رَبِّ ٱغْفِرْ لِى وَلِأَخِى وَأَدْخِلْنَا فِى رَحْمَتِكَ ۖ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-4-p3",
+          "surahNumber": 20,
+          "surahName": "طه",
+          "ayahRangeLabel": "من الآية 90 إلى 94",
+          "ayahStart": 90,
+          "ayahEnd": 94,
+          "verses": [
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 90,
+              "verseKey": "20:90",
+              "textUthmani": "وَلَقَدْ قَالَ لَهُمْ هَـٰرُونُ مِن قَبْلُ يَـٰقَوْمِ إِنَّمَا فُتِنتُم بِهِۦ ۖ وَإِنَّ رَبَّكُمُ ٱلرَّحْمَـٰنُ فَٱتَّبِعُونِى وَأَطِيعُوٓا۟ أَمْرِى"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 91,
+              "verseKey": "20:91",
+              "textUthmani": "قَالُوا۟ لَن نَّبْرَحَ عَلَيْهِ عَـٰكِفِينَ حَتَّىٰ يَرْجِعَ إِلَيْنَا مُوسَىٰ"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 92,
+              "verseKey": "20:92",
+              "textUthmani": "قَالَ يَـٰهَـٰرُونُ مَا مَنَعَكَ إِذْ رَأَيْتَهُمْ ضَلُّوٓا۟"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 93,
+              "verseKey": "20:93",
+              "textUthmani": "أَلَّا تَتَّبِعَنِ ۖ أَفَعَصَيْتَ أَمْرِى"
+            },
+            {
+              "surahNumber": 20,
+              "surahName": "طه",
+              "ayahNumber": 94,
+              "verseKey": "20:94",
+              "textUthmani": "قَالَ يَبْنَؤُمَّ لَا تَأْخُذْ بِلِحْيَتِى وَلَا بِرَأْسِىٓ ۖ إِنِّى خَشِيتُ أَن تَقُولَ فَرَّقْتَ بَيْنَ بَنِىٓ إِسْرَٰٓءِيلَ وَلَمْ تَرْقُبْ قَوْلِى"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-5",
+      "order": 5,
+      "rawTitle": "5. المنة عليهما",
+      "title": "المنة عليهما",
+      "versesCount": 11,
+      "passages": [
+        {
+          "id": "harun-stage-5-p1",
+          "surahNumber": 21,
+          "surahName": "الأنبياء",
+          "ayahRangeLabel": "من الآية 48 إلى 49",
+          "ayahStart": 48,
+          "ayahEnd": 49,
+          "verses": [
+            {
+              "surahNumber": 21,
+              "surahName": "الأنبياء",
+              "ayahNumber": 48,
+              "verseKey": "21:48",
+              "textUthmani": "وَلَقَدْ ءَاتَيْنَا مُوسَىٰ وَهَـٰرُونَ ٱلْفُرْقَانَ وَضِيَآءً وَذِكْرًا لِّلْمُتَّقِينَ"
+            },
+            {
+              "surahNumber": 21,
+              "surahName": "الأنبياء",
+              "ayahNumber": 49,
+              "verseKey": "21:49",
+              "textUthmani": "ٱلَّذِينَ يَخْشَوْنَ رَبَّهُم بِٱلْغَيْبِ وَهُم مِّنَ ٱلسَّاعَةِ مُشْفِقُونَ"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-5-p2",
+          "surahNumber": 37,
+          "surahName": "الصافات",
+          "ayahRangeLabel": "من الآية 114 إلى 122",
+          "ayahStart": 114,
+          "ayahEnd": 122,
+          "verses": [
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 114,
+              "verseKey": "37:114",
+              "textUthmani": "وَلَقَدْ مَنَنَّا عَلَىٰ مُوسَىٰ وَهَـٰرُونَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 115,
+              "verseKey": "37:115",
+              "textUthmani": "وَنَجَّيْنَـٰهُمَا وَقَوْمَهُمَا مِنَ ٱلْكَرْبِ ٱلْعَظِيمِ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 116,
+              "verseKey": "37:116",
+              "textUthmani": "وَنَصَرْنَـٰهُمْ فَكَانُوا۟ هُمُ ٱلْغَـٰلِبِينَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 117,
+              "verseKey": "37:117",
+              "textUthmani": "وَءَاتَيْنَـٰهُمَا ٱلْكِتَـٰبَ ٱلْمُسْتَبِينَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 118,
+              "verseKey": "37:118",
+              "textUthmani": "وَهَدَيْنَـٰهُمَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 119,
+              "verseKey": "37:119",
+              "textUthmani": "وَتَرَكْنَا عَلَيْهِمَا فِى ٱلْـَٔاخِرِينَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 120,
+              "verseKey": "37:120",
+              "textUthmani": "سَلَـٰمٌ عَلَىٰ مُوسَىٰ وَهَـٰرُونَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 121,
+              "verseKey": "37:121",
+              "textUthmani": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 122,
+              "verseKey": "37:122",
+              "textUthmani": "إِنَّهُمَا مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-6",
+      "order": 6,
+      "rawTitle": "6. ذكر نبي الله هارون في أنبياء آخرين",
+      "title": "ذكر نبي الله هارون في أنبياء آخرين",
+      "versesCount": 3,
+      "passages": [
+        {
+          "id": "harun-stage-6-p1",
+          "surahNumber": 2,
+          "surahName": "البقرة",
+          "ayahRangeLabel": "الآية 248",
+          "ayahStart": 248,
+          "ayahEnd": 248,
+          "verses": [
+            {
+              "surahNumber": 2,
+              "surahName": "البقرة",
+              "ayahNumber": 248,
+              "verseKey": "2:248",
+              "textUthmani": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ ءَايَةَ مُلْكِهِۦٓ أَن يَأْتِيَكُمُ ٱلتَّابُوتُ فِيهِ سَكِينَةٌ مِّن رَّبِّكُمْ وَبَقِيَّةٌ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَـٰرُونَ تَحْمِلُهُ ٱلْمَلَـٰٓئِكَةُ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-6-p2",
+          "surahNumber": 4,
+          "surahName": "النساء",
+          "ayahRangeLabel": "الآية 163",
+          "ayahStart": 163,
+          "ayahEnd": 163,
+          "verses": [
+            {
+              "surahNumber": 4,
+              "surahName": "النساء",
+              "ayahNumber": 163,
+              "verseKey": "4:163",
+              "textUthmani": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍ وَٱلنَّبِيِّـۧنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَـٰرُونَ وَسُلَيْمَـٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًا"
+            }
+          ]
+        },
+        {
+          "id": "harun-stage-6-p3",
+          "surahNumber": 6,
+          "surahName": "الأنعام",
+          "ayahRangeLabel": "الآية 84",
+          "ayahStart": 84,
+          "ayahEnd": 84,
+          "verses": [
+            {
+              "surahNumber": 6,
+              "surahName": "الأنعام",
+              "ayahNumber": 84,
+              "verseKey": "6:84",
+              "textUthmani": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "closingNote": "جُمع النص من واجهة Quran.com بالرسم العثماني في 5 ديسمبر 2026. النص لم يتغير، والترتيب الزمني ترتيب اجتهادي للعرض.",
+  "companionTracks": []
+}

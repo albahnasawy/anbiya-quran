@@ -1,0 +1,808 @@
+{
+  "slug": "salih",
+  "trackId": "chronological",
+  "prophetNameAr": "صالح",
+  "title": "قصة نبي الله صالح بالترتيب الزمني",
+  "subtitle": "5 مرحلة، 66 آية",
+  "intro": "قصة نبي الله صالح مرتبة على تسلسل أحداثها لا على ترتيب المصحف: من إرساله إلى ثمود، إلى الناقة وعقرها، ثم الصيحة.",
+  "sourceId": "8129ja6obl0t",
+  "sourceUrl": "https://files.instinct.com/8129ja6obl0t",
+  "declaredStats": {
+    "rows": [
+      {
+        "label": "المراحل",
+        "value": "5 مرحلة بالترتيب"
+      },
+      {
+        "label": "الآيات",
+        "value": "66 آية في 23 موضعاً"
+      },
+      {
+        "label": "الترتيب",
+        "value": "تسلسل الأحداث"
+      },
+      {
+        "label": "المصدر",
+        "value": "Quran.com"
+      }
+    ],
+    "stagesCount": 5,
+    "versesCount": 66,
+    "passagesCount": 23
+  },
+  "methodologyHeading": "كيف رتبت المراحل",
+  "methodologyText": "الترتيب هنا اجتهاد للعرض، وليس ترتيباً قرآنياً؛ ترتيب المصحف هو الأصل. بُني الترتيب على ما تدل عليه الآيات نفسها: صيغ التعقيب في النص مثل «ثم» و«فلما»، وتطابق القصة الواحدة في السور المختلفة. وحيث لا يحدد النص الترتيب، وُضعت المرحلة في موضعها من سياق القصة. الآيات التي لا تحكي واقعة بل تذكر نبي الله صالح أو تثني عليه جُمعت في آخر القسم.",
+  "timeline": [
+    {
+      "order": 1,
+      "title": "إرسال نبي الله صالح إلى ثمود ودعوته",
+      "verseCountLabel": "20 آية",
+      "verseCount": 20
+    },
+    {
+      "order": 2,
+      "title": "الناقة آية لهم وتحديهم له",
+      "verseCountLabel": "11 آية",
+      "verseCount": 11
+    },
+    {
+      "order": 3,
+      "title": "عقر الناقة ومكر التسعة",
+      "verseCountLabel": "15 آية",
+      "verseCount": 15
+    },
+    {
+      "order": 4,
+      "title": "الصيحة ونجاة المؤمنين",
+      "verseCountLabel": "19 آية",
+      "verseCount": 19
+    },
+    {
+      "order": 5,
+      "title": "ذكر نبي الله صالح وقومه",
+      "verseCountLabel": "آية واحدة",
+      "verseCount": null
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage-1",
+      "order": 1,
+      "rawTitle": "1. إرسال نبي الله صالح إلى ثمود ودعوته",
+      "title": "إرسال نبي الله صالح إلى ثمود ودعوته",
+      "versesCount": 20,
+      "passages": [
+        {
+          "id": "salih-stage-1-p1",
+          "surahNumber": 7,
+          "surahName": "الأعراف",
+          "ayahRangeLabel": "من الآية 73 إلى 75",
+          "ayahStart": 73,
+          "ayahEnd": 75,
+          "verses": [
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 73,
+              "verseKey": "7:73",
+              "textUthmani": "وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَـٰلِحًا ۗ قَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥ ۖ قَدْ جَآءَتْكُم بَيِّنَةٌ مِّن رَّبِّكُمْ ۖ هَـٰذِهِۦ نَاقَةُ ٱللَّهِ لَكُمْ ءَايَةً ۖ فَذَرُوهَا تَأْكُلْ فِىٓ أَرْضِ ٱللَّهِ ۖ وَلَا تَمَسُّوهَا بِسُوٓءٍ فَيَأْخُذَكُمْ عَذَابٌ أَلِيمٌ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 74,
+              "verseKey": "7:74",
+              "textUthmani": "وَٱذْكُرُوٓا۟ إِذْ جَعَلَكُمْ خُلَفَآءَ مِنۢ بَعْدِ عَادٍ وَبَوَّأَكُمْ فِى ٱلْأَرْضِ تَتَّخِذُونَ مِن سُهُولِهَا قُصُورًا وَتَنْحِتُونَ ٱلْجِبَالَ بُيُوتًا ۖ فَٱذْكُرُوٓا۟ ءَالَآءَ ٱللَّهِ وَلَا تَعْثَوْا۟ فِى ٱلْأَرْضِ مُفْسِدِينَ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 75,
+              "verseKey": "7:75",
+              "textUthmani": "قَالَ ٱلْمَلَأُ ٱلَّذِينَ ٱسْتَكْبَرُوا۟ مِن قَوْمِهِۦ لِلَّذِينَ ٱسْتُضْعِفُوا۟ لِمَنْ ءَامَنَ مِنْهُمْ أَتَعْلَمُونَ أَنَّ صَـٰلِحًا مُّرْسَلٌ مِّن رَّبِّهِۦ ۚ قَالُوٓا۟ إِنَّا بِمَآ أُرْسِلَ بِهِۦ مُؤْمِنُونَ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-1-p2",
+          "surahNumber": 11,
+          "surahName": "هود",
+          "ayahRangeLabel": "من الآية 61 إلى 63",
+          "ayahStart": 61,
+          "ayahEnd": 63,
+          "verses": [
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 61,
+              "verseKey": "11:61",
+              "textUthmani": "۞ وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَـٰلِحًا ۚ قَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥ ۖ هُوَ أَنشَأَكُم مِّنَ ٱلْأَرْضِ وَٱسْتَعْمَرَكُمْ فِيهَا فَٱسْتَغْفِرُوهُ ثُمَّ تُوبُوٓا۟ إِلَيْهِ ۚ إِنَّ رَبِّى قَرِيبٌ مُّجِيبٌ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 62,
+              "verseKey": "11:62",
+              "textUthmani": "قَالُوا۟ يَـٰصَـٰلِحُ قَدْ كُنتَ فِينَا مَرْجُوًّا قَبْلَ هَـٰذَآ ۖ أَتَنْهَىٰنَآ أَن نَّعْبُدَ مَا يَعْبُدُ ءَابَآؤُنَا وَإِنَّنَا لَفِى شَكٍّ مِّمَّا تَدْعُونَآ إِلَيْهِ مُرِيبٍ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 63,
+              "verseKey": "11:63",
+              "textUthmani": "قَالَ يَـٰقَوْمِ أَرَءَيْتُمْ إِن كُنتُ عَلَىٰ بَيِّنَةٍ مِّن رَّبِّى وَءَاتَىٰنِى مِنْهُ رَحْمَةً فَمَن يَنصُرُنِى مِنَ ٱللَّهِ إِنْ عَصَيْتُهُۥ ۖ فَمَا تَزِيدُونَنِى غَيْرَ تَخْسِيرٍ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-1-p3",
+          "surahNumber": 26,
+          "surahName": "الشعراء",
+          "ayahRangeLabel": "من الآية 141 إلى 152",
+          "ayahStart": 141,
+          "ayahEnd": 152,
+          "verses": [
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 141,
+              "verseKey": "26:141",
+              "textUthmani": "كَذَّبَتْ ثَمُودُ ٱلْمُرْسَلِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 142,
+              "verseKey": "26:142",
+              "textUthmani": "إِذْ قَالَ لَهُمْ أَخُوهُمْ صَـٰلِحٌ أَلَا تَتَّقُونَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 143,
+              "verseKey": "26:143",
+              "textUthmani": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 144,
+              "verseKey": "26:144",
+              "textUthmani": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 145,
+              "verseKey": "26:145",
+              "textUthmani": "وَمَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ ۖ إِنْ أَجْرِىَ إِلَّا عَلَىٰ رَبِّ ٱلْعَـٰلَمِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 146,
+              "verseKey": "26:146",
+              "textUthmani": "أَتُتْرَكُونَ فِى مَا هَـٰهُنَآ ءَامِنِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 147,
+              "verseKey": "26:147",
+              "textUthmani": "فِى جَنَّـٰتٍ وَعُيُونٍ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 148,
+              "verseKey": "26:148",
+              "textUthmani": "وَزُرُوعٍ وَنَخْلٍ طَلْعُهَا هَضِيمٌ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 149,
+              "verseKey": "26:149",
+              "textUthmani": "وَتَنْحِتُونَ مِنَ ٱلْجِبَالِ بُيُوتًا فَـٰرِهِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 150,
+              "verseKey": "26:150",
+              "textUthmani": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 151,
+              "verseKey": "26:151",
+              "textUthmani": "وَلَا تُطِيعُوٓا۟ أَمْرَ ٱلْمُسْرِفِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 152,
+              "verseKey": "26:152",
+              "textUthmani": "ٱلَّذِينَ يُفْسِدُونَ فِى ٱلْأَرْضِ وَلَا يُصْلِحُونَ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-1-p4",
+          "surahNumber": 27,
+          "surahName": "النمل",
+          "ayahRangeLabel": "من الآية 45 إلى 46",
+          "ayahStart": 45,
+          "ayahEnd": 46,
+          "verses": [
+            {
+              "surahNumber": 27,
+              "surahName": "النمل",
+              "ayahNumber": 45,
+              "verseKey": "27:45",
+              "textUthmani": "وَلَقَدْ أَرْسَلْنَآ إِلَىٰ ثَمُودَ أَخَاهُمْ صَـٰلِحًا أَنِ ٱعْبُدُوا۟ ٱللَّهَ فَإِذَا هُمْ فَرِيقَانِ يَخْتَصِمُونَ"
+            },
+            {
+              "surahNumber": 27,
+              "surahName": "النمل",
+              "ayahNumber": 46,
+              "verseKey": "27:46",
+              "textUthmani": "قَالَ يَـٰقَوْمِ لِمَ تَسْتَعْجِلُونَ بِٱلسَّيِّئَةِ قَبْلَ ٱلْحَسَنَةِ ۖ لَوْلَا تَسْتَغْفِرُونَ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "order": 2,
+      "rawTitle": "2. الناقة آية لهم وتحديهم له",
+      "title": "الناقة آية لهم وتحديهم له",
+      "versesCount": 11,
+      "passages": [
+        {
+          "id": "salih-stage-2-p1",
+          "surahNumber": 11,
+          "surahName": "هود",
+          "ayahRangeLabel": "الآية 64",
+          "ayahStart": 64,
+          "ayahEnd": 64,
+          "verses": [
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 64,
+              "verseKey": "11:64",
+              "textUthmani": "وَيَـٰقَوْمِ هَـٰذِهِۦ نَاقَةُ ٱللَّهِ لَكُمْ ءَايَةً فَذَرُوهَا تَأْكُلْ فِىٓ أَرْضِ ٱللَّهِ وَلَا تَمَسُّوهَا بِسُوٓءٍ فَيَأْخُذَكُمْ عَذَابٌ قَرِيبٌ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-2-p2",
+          "surahNumber": 26,
+          "surahName": "الشعراء",
+          "ayahRangeLabel": "من الآية 153 إلى 156",
+          "ayahStart": 153,
+          "ayahEnd": 156,
+          "verses": [
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 153,
+              "verseKey": "26:153",
+              "textUthmani": "قَالُوٓا۟ إِنَّمَآ أَنتَ مِنَ ٱلْمُسَحَّرِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 154,
+              "verseKey": "26:154",
+              "textUthmani": "مَآ أَنتَ إِلَّا بَشَرٌ مِّثْلُنَا فَأْتِ بِـَٔايَةٍ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 155,
+              "verseKey": "26:155",
+              "textUthmani": "قَالَ هَـٰذِهِۦ نَاقَةٌ لَّهَا شِرْبٌ وَلَكُمْ شِرْبُ يَوْمٍ مَّعْلُومٍ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 156,
+              "verseKey": "26:156",
+              "textUthmani": "وَلَا تَمَسُّوهَا بِسُوٓءٍ فَيَأْخُذَكُمْ عَذَابُ يَوْمٍ عَظِيمٍ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-2-p3",
+          "surahNumber": 54,
+          "surahName": "القمر",
+          "ayahRangeLabel": "من الآية 23 إلى 28",
+          "ayahStart": 23,
+          "ayahEnd": 28,
+          "verses": [
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 23,
+              "verseKey": "54:23",
+              "textUthmani": "كَذَّبَتْ ثَمُودُ بِٱلنُّذُرِ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 24,
+              "verseKey": "54:24",
+              "textUthmani": "فَقَالُوٓا۟ أَبَشَرًا مِّنَّا وَٰحِدًا نَّتَّبِعُهُۥٓ إِنَّآ إِذًا لَّفِى ضَلَـٰلٍ وَسُعُرٍ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 25,
+              "verseKey": "54:25",
+              "textUthmani": "أَءُلْقِىَ ٱلذِّكْرُ عَلَيْهِ مِنۢ بَيْنِنَا بَلْ هُوَ كَذَّابٌ أَشِرٌ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 26,
+              "verseKey": "54:26",
+              "textUthmani": "سَيَعْلَمُونَ غَدًا مَّنِ ٱلْكَذَّابُ ٱلْأَشِرُ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 27,
+              "verseKey": "54:27",
+              "textUthmani": "إِنَّا مُرْسِلُوا۟ ٱلنَّاقَةِ فِتْنَةً لَّهُمْ فَٱرْتَقِبْهُمْ وَٱصْطَبِرْ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 28,
+              "verseKey": "54:28",
+              "textUthmani": "وَنَبِّئْهُمْ أَنَّ ٱلْمَآءَ قِسْمَةٌۢ بَيْنَهُمْ ۖ كُلُّ شِرْبٍ مُّحْتَضَرٌ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "order": 3,
+      "rawTitle": "3. عقر الناقة ومكر التسعة",
+      "title": "عقر الناقة ومكر التسعة",
+      "versesCount": 15,
+      "passages": [
+        {
+          "id": "salih-stage-3-p1",
+          "surahNumber": 7,
+          "surahName": "الأعراف",
+          "ayahRangeLabel": "من الآية 76 إلى 77",
+          "ayahStart": 76,
+          "ayahEnd": 77,
+          "verses": [
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 76,
+              "verseKey": "7:76",
+              "textUthmani": "قَالَ ٱلَّذِينَ ٱسْتَكْبَرُوٓا۟ إِنَّا بِٱلَّذِىٓ ءَامَنتُم بِهِۦ كَـٰفِرُونَ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 77,
+              "verseKey": "7:77",
+              "textUthmani": "فَعَقَرُوا۟ ٱلنَّاقَةَ وَعَتَوْا۟ عَنْ أَمْرِ رَبِّهِمْ وَقَالُوا۟ يَـٰصَـٰلِحُ ٱئْتِنَا بِمَا تَعِدُنَآ إِن كُنتَ مِنَ ٱلْمُرْسَلِينَ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-3-p2",
+          "surahNumber": 11,
+          "surahName": "هود",
+          "ayahRangeLabel": "الآية 65",
+          "ayahStart": 65,
+          "ayahEnd": 65,
+          "verses": [
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 65,
+              "verseKey": "11:65",
+              "textUthmani": "فَعَقَرُوهَا فَقَالَ تَمَتَّعُوا۟ فِى دَارِكُمْ ثَلَـٰثَةَ أَيَّامٍ ۖ ذَٰلِكَ وَعْدٌ غَيْرُ مَكْذُوبٍ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-3-p3",
+          "surahNumber": 26,
+          "surahName": "الشعراء",
+          "ayahRangeLabel": "الآية 157",
+          "ayahStart": 157,
+          "ayahEnd": 157,
+          "verses": [
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 157,
+              "verseKey": "26:157",
+              "textUthmani": "فَعَقَرُوهَا فَأَصْبَحُوا۟ نَـٰدِمِينَ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-3-p4",
+          "surahNumber": 27,
+          "surahName": "النمل",
+          "ayahRangeLabel": "من الآية 47 إلى 51",
+          "ayahStart": 47,
+          "ayahEnd": 51,
+          "verses": [
+            {
+              "surahNumber": 27,
+              "surahName": "النمل",
+              "ayahNumber": 47,
+              "verseKey": "27:47",
+              "textUthmani": "قَالُوا۟ ٱطَّيَّرْنَا بِكَ وَبِمَن مَّعَكَ ۚ قَالَ طَـٰٓئِرُكُمْ عِندَ ٱللَّهِ ۖ بَلْ أَنتُمْ قَوْمٌ تُفْتَنُونَ"
+            },
+            {
+              "surahNumber": 27,
+              "surahName": "النمل",
+              "ayahNumber": 48,
+              "verseKey": "27:48",
+              "textUthmani": "وَكَانَ فِى ٱلْمَدِينَةِ تِسْعَةُ رَهْطٍ يُفْسِدُونَ فِى ٱلْأَرْضِ وَلَا يُصْلِحُونَ"
+            },
+            {
+              "surahNumber": 27,
+              "surahName": "النمل",
+              "ayahNumber": 49,
+              "verseKey": "27:49",
+              "textUthmani": "قَالُوا۟ تَقَاسَمُوا۟ بِٱللَّهِ لَنُبَيِّتَنَّهُۥ وَأَهْلَهُۥ ثُمَّ لَنَقُولَنَّ لِوَلِيِّهِۦ مَا شَهِدْنَا مَهْلِكَ أَهْلِهِۦ وَإِنَّا لَصَـٰدِقُونَ"
+            },
+            {
+              "surahNumber": 27,
+              "surahName": "النمل",
+              "ayahNumber": 50,
+              "verseKey": "27:50",
+              "textUthmani": "وَمَكَرُوا۟ مَكْرًا وَمَكَرْنَا مَكْرًا وَهُمْ لَا يَشْعُرُونَ"
+            },
+            {
+              "surahNumber": 27,
+              "surahName": "النمل",
+              "ayahNumber": 51,
+              "verseKey": "27:51",
+              "textUthmani": "فَٱنظُرْ كَيْفَ كَانَ عَـٰقِبَةُ مَكْرِهِمْ أَنَّا دَمَّرْنَـٰهُمْ وَقَوْمَهُمْ أَجْمَعِينَ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-3-p5",
+          "surahNumber": 54,
+          "surahName": "القمر",
+          "ayahRangeLabel": "الآية 29",
+          "ayahStart": 29,
+          "ayahEnd": 29,
+          "verses": [
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 29,
+              "verseKey": "54:29",
+              "textUthmani": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-3-p6",
+          "surahNumber": 91,
+          "surahName": "الشمس",
+          "ayahRangeLabel": "من الآية 11 إلى 15",
+          "ayahStart": 11,
+          "ayahEnd": 15,
+          "verses": [
+            {
+              "surahNumber": 91,
+              "surahName": "الشمس",
+              "ayahNumber": 11,
+              "verseKey": "91:11",
+              "textUthmani": "كَذَّبَتْ ثَمُودُ بِطَغْوَىٰهَآ"
+            },
+            {
+              "surahNumber": 91,
+              "surahName": "الشمس",
+              "ayahNumber": 12,
+              "verseKey": "91:12",
+              "textUthmani": "إِذِ ٱنۢبَعَثَ أَشْقَىٰهَا"
+            },
+            {
+              "surahNumber": 91,
+              "surahName": "الشمس",
+              "ayahNumber": 13,
+              "verseKey": "91:13",
+              "textUthmani": "فَقَالَ لَهُمْ رَسُولُ ٱللَّهِ نَاقَةَ ٱللَّهِ وَسُقْيَـٰهَا"
+            },
+            {
+              "surahNumber": 91,
+              "surahName": "الشمس",
+              "ayahNumber": 14,
+              "verseKey": "91:14",
+              "textUthmani": "فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُم بِذَنۢبِهِمْ فَسَوَّىٰهَا"
+            },
+            {
+              "surahNumber": 91,
+              "surahName": "الشمس",
+              "ayahNumber": 15,
+              "verseKey": "91:15",
+              "textUthmani": "وَلَا يَخَافُ عُقْبَـٰهَا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-4",
+      "order": 4,
+      "rawTitle": "4. الصيحة ونجاة المؤمنين",
+      "title": "الصيحة ونجاة المؤمنين",
+      "versesCount": 19,
+      "passages": [
+        {
+          "id": "salih-stage-4-p1",
+          "surahNumber": 7,
+          "surahName": "الأعراف",
+          "ayahRangeLabel": "من الآية 78 إلى 79",
+          "ayahStart": 78,
+          "ayahEnd": 79,
+          "verses": [
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 78,
+              "verseKey": "7:78",
+              "textUthmani": "فَأَخَذَتْهُمُ ٱلرَّجْفَةُ فَأَصْبَحُوا۟ فِى دَارِهِمْ جَـٰثِمِينَ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 79,
+              "verseKey": "7:79",
+              "textUthmani": "فَتَوَلَّىٰ عَنْهُمْ وَقَالَ يَـٰقَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسَالَةَ رَبِّى وَنَصَحْتُ لَكُمْ وَلَـٰكِن لَّا تُحِبُّونَ ٱلنَّـٰصِحِينَ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-4-p2",
+          "surahNumber": 11,
+          "surahName": "هود",
+          "ayahRangeLabel": "من الآية 66 إلى 68",
+          "ayahStart": 66,
+          "ayahEnd": 68,
+          "verses": [
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 66,
+              "verseKey": "11:66",
+              "textUthmani": "فَلَمَّا جَآءَ أَمْرُنَا نَجَّيْنَا صَـٰلِحًا وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ بِرَحْمَةٍ مِّنَّا وَمِنْ خِزْىِ يَوْمِئِذٍ ۗ إِنَّ رَبَّكَ هُوَ ٱلْقَوِىُّ ٱلْعَزِيزُ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 67,
+              "verseKey": "11:67",
+              "textUthmani": "وَأَخَذَ ٱلَّذِينَ ظَلَمُوا۟ ٱلصَّيْحَةُ فَأَصْبَحُوا۟ فِى دِيَـٰرِهِمْ جَـٰثِمِينَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 68,
+              "verseKey": "11:68",
+              "textUthmani": "كَأَن لَّمْ يَغْنَوْا۟ فِيهَآ ۗ أَلَآ إِنَّ ثَمُودَا۟ كَفَرُوا۟ رَبَّهُمْ ۗ أَلَا بُعْدًا لِّثَمُودَ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-4-p3",
+          "surahNumber": 26,
+          "surahName": "الشعراء",
+          "ayahRangeLabel": "من الآية 158 إلى 159",
+          "ayahStart": 158,
+          "ayahEnd": 159,
+          "verses": [
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 158,
+              "verseKey": "26:158",
+              "textUthmani": "فَأَخَذَهُمُ ٱلْعَذَابُ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 159,
+              "verseKey": "26:159",
+              "textUthmani": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-4-p4",
+          "surahNumber": 27,
+          "surahName": "النمل",
+          "ayahRangeLabel": "من الآية 52 إلى 53",
+          "ayahStart": 52,
+          "ayahEnd": 53,
+          "verses": [
+            {
+              "surahNumber": 27,
+              "surahName": "النمل",
+              "ayahNumber": 52,
+              "verseKey": "27:52",
+              "textUthmani": "فَتِلْكَ بُيُوتُهُمْ خَاوِيَةًۢ بِمَا ظَلَمُوٓا۟ ۗ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لِّقَوْمٍ يَعْلَمُونَ"
+            },
+            {
+              "surahNumber": 27,
+              "surahName": "النمل",
+              "ayahNumber": 53,
+              "verseKey": "27:53",
+              "textUthmani": "وَأَنجَيْنَا ٱلَّذِينَ ءَامَنُوا۟ وَكَانُوا۟ يَتَّقُونَ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-4-p5",
+          "surahNumber": 41,
+          "surahName": "فصلت",
+          "ayahRangeLabel": "من الآية 17 إلى 18",
+          "ayahStart": 17,
+          "ayahEnd": 18,
+          "verses": [
+            {
+              "surahNumber": 41,
+              "surahName": "فصلت",
+              "ayahNumber": 17,
+              "verseKey": "41:17",
+              "textUthmani": "وَأَمَّا ثَمُودُ فَهَدَيْنَـٰهُمْ فَٱسْتَحَبُّوا۟ ٱلْعَمَىٰ عَلَى ٱلْهُدَىٰ فَأَخَذَتْهُمْ صَـٰعِقَةُ ٱلْعَذَابِ ٱلْهُونِ بِمَا كَانُوا۟ يَكْسِبُونَ"
+            },
+            {
+              "surahNumber": 41,
+              "surahName": "فصلت",
+              "ayahNumber": 18,
+              "verseKey": "41:18",
+              "textUthmani": "وَنَجَّيْنَا ٱلَّذِينَ ءَامَنُوا۟ وَكَانُوا۟ يَتَّقُونَ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-4-p6",
+          "surahNumber": 51,
+          "surahName": "الذاريات",
+          "ayahRangeLabel": "من الآية 43 إلى 45",
+          "ayahStart": 43,
+          "ayahEnd": 45,
+          "verses": [
+            {
+              "surahNumber": 51,
+              "surahName": "الذاريات",
+              "ayahNumber": 43,
+              "verseKey": "51:43",
+              "textUthmani": "وَفِى ثَمُودَ إِذْ قِيلَ لَهُمْ تَمَتَّعُوا۟ حَتَّىٰ حِينٍ"
+            },
+            {
+              "surahNumber": 51,
+              "surahName": "الذاريات",
+              "ayahNumber": 44,
+              "verseKey": "51:44",
+              "textUthmani": "فَعَتَوْا۟ عَنْ أَمْرِ رَبِّهِمْ فَأَخَذَتْهُمُ ٱلصَّـٰعِقَةُ وَهُمْ يَنظُرُونَ"
+            },
+            {
+              "surahNumber": 51,
+              "surahName": "الذاريات",
+              "ayahNumber": 45,
+              "verseKey": "51:45",
+              "textUthmani": "فَمَا ٱسْتَطَـٰعُوا۟ مِن قِيَامٍ وَمَا كَانُوا۟ مُنتَصِرِينَ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-4-p7",
+          "surahNumber": 54,
+          "surahName": "القمر",
+          "ayahRangeLabel": "من الآية 30 إلى 31",
+          "ayahStart": 30,
+          "ayahEnd": 31,
+          "verses": [
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 30,
+              "verseKey": "54:30",
+              "textUthmani": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 31,
+              "verseKey": "54:31",
+              "textUthmani": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ صَيْحَةً وَٰحِدَةً فَكَانُوا۟ كَهَشِيمِ ٱلْمُحْتَظِرِ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-4-p8",
+          "surahNumber": 69,
+          "surahName": "الحاقة",
+          "ayahRangeLabel": "من الآية 4 إلى 5",
+          "ayahStart": 4,
+          "ayahEnd": 5,
+          "verses": [
+            {
+              "surahNumber": 69,
+              "surahName": "الحاقة",
+              "ayahNumber": 4,
+              "verseKey": "69:4",
+              "textUthmani": "كَذَّبَتْ ثَمُودُ وَعَادٌۢ بِٱلْقَارِعَةِ"
+            },
+            {
+              "surahNumber": 69,
+              "surahName": "الحاقة",
+              "ayahNumber": 5,
+              "verseKey": "69:5",
+              "textUthmani": "فَأَمَّا ثَمُودُ فَأُهْلِكُوا۟ بِٱلطَّاغِيَةِ"
+            }
+          ]
+        },
+        {
+          "id": "salih-stage-4-p9",
+          "surahNumber": 89,
+          "surahName": "الفجر",
+          "ayahRangeLabel": "الآية 9",
+          "ayahStart": 9,
+          "ayahEnd": 9,
+          "verses": [
+            {
+              "surahNumber": 89,
+              "surahName": "الفجر",
+              "ayahNumber": 9,
+              "verseKey": "89:9",
+              "textUthmani": "وَثَمُودَ ٱلَّذِينَ جَابُوا۟ ٱلصَّخْرَ بِٱلْوَادِ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-5",
+      "order": 5,
+      "rawTitle": "5. ذكر نبي الله صالح وقومه",
+      "title": "ذكر نبي الله صالح وقومه",
+      "versesCount": 1,
+      "passages": [
+        {
+          "id": "salih-stage-5-p1",
+          "surahNumber": 11,
+          "surahName": "هود",
+          "ayahRangeLabel": "الآية 89",
+          "ayahStart": 89,
+          "ayahEnd": 89,
+          "verses": [
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 89,
+              "verseKey": "11:89",
+              "textUthmani": "وَيَـٰقَوْمِ لَا يَجْرِمَنَّكُمْ شِقَاقِىٓ أَن يُصِيبَكُم مِّثْلُ مَآ أَصَابَ قَوْمَ نُوحٍ أَوْ قَوْمَ هُودٍ أَوْ قَوْمَ صَـٰلِحٍ ۚ وَمَا قَوْمُ لُوطٍ مِّنكُم بِبَعِيدٍ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "closingNote": "جُمع النص من واجهة Quran.com بالرسم العثماني في 5 ديسمبر 2026. النص لم يتغير، والترتيب الزمني ترتيب اجتهادي للعرض.",
+  "companionTracks": []
+}

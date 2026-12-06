@@ -1,0 +1,251 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="paper"] {
+  --bg: #f6f2eb;
+  --bg-subtle: #eee8dc;
+  --surface: #ffffff;
+  --surface-elevated: #fcfaf6;
+  --ink: #1f2421;
+  --ink-muted: #556059;
+  --border: #dfd6c7;
+  --accent: #0f5132;
+  --accent-soft: #e6f0eb;
+  --accent-ink: #ffffff;
+  --gold: #a98142;
+  --gold-soft: #f5ecdc;
+  --glass-tint: rgba(255, 253, 249, 0.72);
+  --glass-border: rgba(169, 129, 66, 0.28);
+  --glass-specular-top: rgba(255, 255, 255, 0.85);
+  --glass-specular-bottom: rgba(15, 81, 50, 0.08);
+  --shadow-card: 0 2px 14px rgba(31, 36, 33, 0.05);
+}
+
+[data-theme="sepia"] {
+  --bg: #efe6d5;
+  --bg-subtle: #e5d8c1;
+  --surface: #f7f0e2;
+  --surface-elevated: #fbf6ec;
+  --ink: #2c241b;
+  --ink-muted: #655748;
+  --border: #d5c5ab;
+  --accent: #145a3e;
+  --accent-soft: #e0ece3;
+  --accent-ink: #ffffff;
+  --gold: #9a7032;
+  --gold-soft: #eee0c5;
+  --glass-tint: rgba(247, 240, 226, 0.78);
+  --glass-border: rgba(154, 112, 50, 0.3);
+  --glass-specular-top: rgba(255, 252, 245, 0.78);
+  --glass-specular-bottom: rgba(44, 36, 27, 0.1);
+  --shadow-card: 0 2px 14px rgba(44, 36, 27, 0.06);
+}
+
+[data-theme="night"] {
+  --bg: #101614;
+  --bg-subtle: #151d1a;
+  --surface: #161f1c;
+  --surface-elevated: #1c2723;
+  --ink: #eae4d9;
+  --ink-muted: #a3b1a9;
+  --border: #273530;
+  --accent: #4fb896;
+  --accent-soft: #173027;
+  --accent-ink: #09130f;
+  --gold: #d4ae6a;
+  --gold-soft: #292316;
+  --glass-tint: rgba(22, 31, 28, 0.74);
+  --glass-border: rgba(212, 174, 106, 0.22);
+  --glass-specular-top: rgba(255, 255, 255, 0.16);
+  --glass-specular-bottom: rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.28);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-arabic), var(--font-latin), system-ui, -apple-system, sans-serif;
+  transition: background-color 200ms ease, color 200ms ease;
+  min-height: 100vh;
+}
+
+[lang="ur"] body,
+[lang="ur"] {
+  font-family: var(--font-urdu), var(--font-arabic), system-ui, sans-serif;
+}
+
+[lang="en"] body,
+[lang="id"] body,
+[lang="tr"] body,
+[lang="fr"] body {
+  font-family: var(--font-latin), var(--font-arabic), system-ui, sans-serif;
+}
+
+.font-calligraphy {
+  font-family: var(--font-calligraphy), var(--font-kufi), var(--font-quran), serif;
+  font-weight: 400 !important;
+  font-synthesis: none;
+  line-height: 1.85 !important;
+  word-spacing: 0.18em;
+  letter-spacing: 0;
+}
+
+.font-kufi {
+  font-family: var(--font-kufi), var(--font-arabic), sans-serif;
+}
+
+/* Elevated Arabic prose typography for topics, summaries, and explanations */
+.arabic-prose {
+  font-family: var(--font-arabic), system-ui, sans-serif;
+  font-size: 1.075rem;
+  line-height: 1.95;
+}
+
+@media (max-width: 640px) {
+  .arabic-prose {
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+}
+
+/* Quranic Uthmani Verse Surface — ALWAYS solid high contrast, NEVER glass */
+.quran-text {
+  font-family: var(--font-quran), "Amiri Quran", serif;
+  font-size: calc(1.52rem * var(--quran-font-scale, 1));
+  line-height: 2.45;
+  letter-spacing: 0;
+  word-spacing: 0.04em;
+  color: var(--ink);
+  direction: rtl;
+  text-align: right;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+}
+
+@media (max-width: 640px) {
+  .quran-text {
+    font-size: calc(1.32rem * var(--quran-font-scale, 1));
+    line-height: 2.3;
+  }
+}
+
+.ayah-rosette {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-inline: 0.35rem;
+  color: var(--gold);
+  font-family: var(--font-quran), serif;
+  font-size: 0.86em;
+  font-weight: 600;
+  user-select: none;
+}
+
+.editorial-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+/* Liquid Glass Fallback for reduced transparency & motion */
+@media (prefers-reduced-transparency: reduce) {
+  .liquid-glass-refract {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  .liquid-glass-tint {
+    background: var(--surface-elevated) !important;
+  }
+}
+
+@keyframes welcomeFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes welcomeLogoIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes welcomeOrbitSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-welcome-up {
+  animation: welcomeFadeUp 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-welcome-logo {
+  animation: welcomeLogoIn 750ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-welcome-orbit {
+  animation: welcomeOrbitSlow 48s linear infinite;
+}
+
+.brand-wordmark-auto {
+  fill: var(--accent);
+  transition: fill 200ms ease;
+}
+
+[data-theme="night"] .brand-wordmark-auto {
+  fill: var(--brand-gold-fill, var(--gold));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Clean Print Stylesheet */
+@media print {
+  header,
+  footer,
+  nav,
+  aside,
+  .no-print {
+    display: none !important;
+  }
+  body,
+  .editorial-card {
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    border-color: #cccccc !important;
+  }
+  .quran-text {
+    color: #000000 !important;
+    font-size: 16pt !important;
+    line-height: 2.2 !important;
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="f3Bg" cx="48%" cy="40%" r="72%">
+      <stop offset="0%" stop-color="#135338"/>
+      <stop offset="100%" stop-color="#051B12"/>
+    </radialGradient>
+    <linearGradient id="f3Gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0C4"/>
+      <stop offset="50%" stop-color="#DFBA74"/>
+      <stop offset="100%" stop-color="#9A6D29"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#f3Bg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="none" stroke="url(#f3Gold)" stroke-width="2" stroke-opacity="0.75"/>
+  <!-- 8-point Rub el Hizb silhouette matching the sculpted jewel -->
+  <rect x="14" y="14" width="36" height="36" rx="2" fill="none" stroke="url(#f3Gold)" stroke-width="5.5"/>
+  <rect x="14" y="14" width="36" height="36" rx="2" transform="rotate(45 32 32)" fill="none" stroke="url(#f3Gold)" stroke-width="5.5"/>
+  <!-- Minimal luminous open book silhouette inside -->
+  <path d="M 19 29 Q 25.5 26 31.5 29.5 L 31.5 41 Q 25.5 37.5 19 40 Z" fill="url(#f3Gold)"/>
+  <path d="M 45 29 Q 38.5 26 32.5 29.5 L 32.5 41 Q 38.5 37.5 45 40 Z" fill="url(#f3Gold)"/>
+  <circle cx="32" cy="21" r="3.2" fill="#FFF3CF"/>
+</svg>

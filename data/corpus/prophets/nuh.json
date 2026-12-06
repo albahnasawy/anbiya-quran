@@ -1,0 +1,1598 @@
+{
+  "slug": "nuh",
+  "trackId": "chronological",
+  "prophetNameAr": "نوح",
+  "title": "قصة نبي الله نوح بالترتيب الزمني",
+  "subtitle": "8 مرحلة، 131 آية",
+  "intro": "قصة نبي الله نوح مرتبة على تسلسل أحداثها لا على ترتيب المصحف: من إرساله إلى قومه، إلى السفينة والطوفان، إلى ما بعد النجاة.",
+  "sourceId": "2xyugadn1skf",
+  "sourceUrl": "https://files.instinct.com/2xyugadn1skf",
+  "declaredStats": {
+    "rows": [
+      {
+        "label": "المراحل",
+        "value": "8 مرحلة بالترتيب"
+      },
+      {
+        "label": "الآيات",
+        "value": "131 آية في 52 موضعاً"
+      },
+      {
+        "label": "الترتيب",
+        "value": "تسلسل الأحداث"
+      },
+      {
+        "label": "المصدر",
+        "value": "Quran.com"
+      }
+    ],
+    "stagesCount": 8,
+    "versesCount": 131,
+    "passagesCount": 52
+  },
+  "methodologyHeading": "كيف رتبت المراحل",
+  "methodologyText": "الترتيب هنا اجتهاد للعرض، وليس ترتيباً قرآنياً؛ ترتيب المصحف هو الأصل. بُني الترتيب على ما تدل عليه الآيات نفسها: صيغ التعقيب في النص مثل «ثم» و«فلما»، وتطابق القصة الواحدة في السور المختلفة. وحيث لا يحدد النص الترتيب، وُضعت المرحلة في موضعها من سياق القصة. الآيات التي لا تحكي واقعة بل تذكر نبي الله نوح أو تثني عليه جُمعت في آخر القسم. السورة التي تحمل اسمه داخل الملف كاملة لأنها كلها في دعوته.",
+  "timeline": [
+    {
+      "order": 1,
+      "title": "إرسال نبي الله نوح ودعوته قومه",
+      "verseCountLabel": "42 آية",
+      "verseCount": 42
+    },
+    {
+      "order": 2,
+      "title": "إعراض الملأ وجدالهم وتهديدهم له",
+      "verseCountLabel": "13 آية",
+      "verseCount": 13
+    },
+    {
+      "order": 3,
+      "title": "دعاؤه على قومه وطلبه النصر",
+      "verseCountLabel": "16 آية",
+      "verseCount": 16
+    },
+    {
+      "order": 4,
+      "title": "أمره بصنع السفينة وسخرية قومه",
+      "verseCountLabel": "5 آيات",
+      "verseCount": 5
+    },
+    {
+      "order": 5,
+      "title": "الطوفان ونجاة المؤمنين",
+      "verseCountLabel": "24 آية",
+      "verseCount": 24
+    },
+    {
+      "order": 6,
+      "title": "سؤاله عن ابنه والهبوط من السفينة",
+      "verseCountLabel": "5 آيات",
+      "verseCount": 5
+    },
+    {
+      "order": 7,
+      "title": "ذريته ومنزلته بعد النجاة",
+      "verseCountLabel": "5 آيات",
+      "verseCount": 5
+    },
+    {
+      "order": 8,
+      "title": "ذكر نبي الله نوح وفضله",
+      "verseCountLabel": "21 آية",
+      "verseCount": 21
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage-1",
+      "order": 1,
+      "rawTitle": "1. إرسال نبي الله نوح ودعوته قومه",
+      "title": "إرسال نبي الله نوح ودعوته قومه",
+      "versesCount": 42,
+      "passages": [
+        {
+          "id": "nuh-stage-1-p1",
+          "surahNumber": 7,
+          "surahName": "الأعراف",
+          "ayahRangeLabel": "من الآية 59 إلى 63",
+          "ayahStart": 59,
+          "ayahEnd": 63,
+          "verses": [
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 59,
+              "verseKey": "7:59",
+              "textUthmani": "لَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦ فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥٓ إِنِّىٓ أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ عَظِيمٍ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 60,
+              "verseKey": "7:60",
+              "textUthmani": "قَالَ ٱلْمَلَأُ مِن قَوْمِهِۦٓ إِنَّا لَنَرَىٰكَ فِى ضَلَـٰلٍ مُّبِينٍ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 61,
+              "verseKey": "7:61",
+              "textUthmani": "قَالَ يَـٰقَوْمِ لَيْسَ بِى ضَلَـٰلَةٌ وَلَـٰكِنِّى رَسُولٌ مِّن رَّبِّ ٱلْعَـٰلَمِينَ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 62,
+              "verseKey": "7:62",
+              "textUthmani": "أُبَلِّغُكُمْ رِسَـٰلَـٰتِ رَبِّى وَأَنصَحُ لَكُمْ وَأَعْلَمُ مِنَ ٱللَّهِ مَا لَا تَعْلَمُونَ"
+            },
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 63,
+              "verseKey": "7:63",
+              "textUthmani": "أَوَعَجِبْتُمْ أَن جَآءَكُمْ ذِكْرٌ مِّن رَّبِّكُمْ عَلَىٰ رَجُلٍ مِّنكُمْ لِيُنذِرَكُمْ وَلِتَتَّقُوا۟ وَلَعَلَّكُمْ تُرْحَمُونَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-1-p2",
+          "surahNumber": 10,
+          "surahName": "يونس",
+          "ayahRangeLabel": "من الآية 71 إلى 72",
+          "ayahStart": 71,
+          "ayahEnd": 72,
+          "verses": [
+            {
+              "surahNumber": 10,
+              "surahName": "يونس",
+              "ayahNumber": 71,
+              "verseKey": "10:71",
+              "textUthmani": "۞ وَٱتْلُ عَلَيْهِمْ نَبَأَ نُوحٍ إِذْ قَالَ لِقَوْمِهِۦ يَـٰقَوْمِ إِن كَانَ كَبُرَ عَلَيْكُم مَّقَامِى وَتَذْكِيرِى بِـَٔايَـٰتِ ٱللَّهِ فَعَلَى ٱللَّهِ تَوَكَّلْتُ فَأَجْمِعُوٓا۟ أَمْرَكُمْ وَشُرَكَآءَكُمْ ثُمَّ لَا يَكُنْ أَمْرُكُمْ عَلَيْكُمْ غُمَّةً ثُمَّ ٱقْضُوٓا۟ إِلَىَّ وَلَا تُنظِرُونِ"
+            },
+            {
+              "surahNumber": 10,
+              "surahName": "يونس",
+              "ayahNumber": 72,
+              "verseKey": "10:72",
+              "textUthmani": "فَإِن تَوَلَّيْتُمْ فَمَا سَأَلْتُكُم مِّنْ أَجْرٍ ۖ إِنْ أَجْرِىَ إِلَّا عَلَى ٱللَّهِ ۖ وَأُمِرْتُ أَنْ أَكُونَ مِنَ ٱلْمُسْلِمِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-1-p3",
+          "surahNumber": 11,
+          "surahName": "هود",
+          "ayahRangeLabel": "من الآية 25 إلى 31",
+          "ayahStart": 25,
+          "ayahEnd": 31,
+          "verses": [
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 25,
+              "verseKey": "11:25",
+              "textUthmani": "وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦٓ إِنِّى لَكُمْ نَذِيرٌ مُّبِينٌ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 26,
+              "verseKey": "11:26",
+              "textUthmani": "أَن لَّا تَعْبُدُوٓا۟ إِلَّا ٱللَّهَ ۖ إِنِّىٓ أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ أَلِيمٍ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 27,
+              "verseKey": "11:27",
+              "textUthmani": "فَقَالَ ٱلْمَلَأُ ٱلَّذِينَ كَفَرُوا۟ مِن قَوْمِهِۦ مَا نَرَىٰكَ إِلَّا بَشَرًا مِّثْلَنَا وَمَا نَرَىٰكَ ٱتَّبَعَكَ إِلَّا ٱلَّذِينَ هُمْ أَرَاذِلُنَا بَادِىَ ٱلرَّأْىِ وَمَا نَرَىٰ لَكُمْ عَلَيْنَا مِن فَضْلٍۭ بَلْ نَظُنُّكُمْ كَـٰذِبِينَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 28,
+              "verseKey": "11:28",
+              "textUthmani": "قَالَ يَـٰقَوْمِ أَرَءَيْتُمْ إِن كُنتُ عَلَىٰ بَيِّنَةٍ مِّن رَّبِّى وَءَاتَىٰنِى رَحْمَةً مِّنْ عِندِهِۦ فَعُمِّيَتْ عَلَيْكُمْ أَنُلْزِمُكُمُوهَا وَأَنتُمْ لَهَا كَـٰرِهُونَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 29,
+              "verseKey": "11:29",
+              "textUthmani": "وَيَـٰقَوْمِ لَآ أَسْـَٔلُكُمْ عَلَيْهِ مَالًا ۖ إِنْ أَجْرِىَ إِلَّا عَلَى ٱللَّهِ ۚ وَمَآ أَنَا۠ بِطَارِدِ ٱلَّذِينَ ءَامَنُوٓا۟ ۚ إِنَّهُم مُّلَـٰقُوا۟ رَبِّهِمْ وَلَـٰكِنِّىٓ أَرَىٰكُمْ قَوْمًا تَجْهَلُونَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 30,
+              "verseKey": "11:30",
+              "textUthmani": "وَيَـٰقَوْمِ مَن يَنصُرُنِى مِنَ ٱللَّهِ إِن طَرَدتُّهُمْ ۚ أَفَلَا تَذَكَّرُونَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 31,
+              "verseKey": "11:31",
+              "textUthmani": "وَلَآ أَقُولُ لَكُمْ عِندِى خَزَآئِنُ ٱللَّهِ وَلَآ أَعْلَمُ ٱلْغَيْبَ وَلَآ أَقُولُ إِنِّى مَلَكٌ وَلَآ أَقُولُ لِلَّذِينَ تَزْدَرِىٓ أَعْيُنُكُمْ لَن يُؤْتِيَهُمُ ٱللَّهُ خَيْرًا ۖ ٱللَّهُ أَعْلَمُ بِمَا فِىٓ أَنفُسِهِمْ ۖ إِنِّىٓ إِذًا لَّمِنَ ٱلظَّـٰلِمِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-1-p4",
+          "surahNumber": 23,
+          "surahName": "المؤمنون",
+          "ayahRangeLabel": "الآية 23",
+          "ayahStart": 23,
+          "ayahEnd": 23,
+          "verses": [
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 23,
+              "verseKey": "23:23",
+              "textUthmani": "وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦ فَقَالَ يَـٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَـٰهٍ غَيْرُهُۥٓ ۖ أَفَلَا تَتَّقُونَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-1-p5",
+          "surahNumber": 26,
+          "surahName": "الشعراء",
+          "ayahRangeLabel": "من الآية 105 إلى 110",
+          "ayahStart": 105,
+          "ayahEnd": 110,
+          "verses": [
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 105,
+              "verseKey": "26:105",
+              "textUthmani": "كَذَّبَتْ قَوْمُ نُوحٍ ٱلْمُرْسَلِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 106,
+              "verseKey": "26:106",
+              "textUthmani": "إِذْ قَالَ لَهُمْ أَخُوهُمْ نُوحٌ أَلَا تَتَّقُونَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 107,
+              "verseKey": "26:107",
+              "textUthmani": "إِنِّى لَكُمْ رَسُولٌ أَمِينٌ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 108,
+              "verseKey": "26:108",
+              "textUthmani": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 109,
+              "verseKey": "26:109",
+              "textUthmani": "وَمَآ أَسْـَٔلُكُمْ عَلَيْهِ مِنْ أَجْرٍ ۖ إِنْ أَجْرِىَ إِلَّا عَلَىٰ رَبِّ ٱلْعَـٰلَمِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 110,
+              "verseKey": "26:110",
+              "textUthmani": "فَٱتَّقُوا۟ ٱللَّهَ وَأَطِيعُونِ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-1-p6",
+          "surahNumber": 29,
+          "surahName": "العنكبوت",
+          "ayahRangeLabel": "الآية 14",
+          "ayahStart": 14,
+          "ayahEnd": 14,
+          "verses": [
+            {
+              "surahNumber": 29,
+              "surahName": "العنكبوت",
+              "ayahNumber": 14,
+              "verseKey": "29:14",
+              "textUthmani": "وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦ فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا فَأَخَذَهُمُ ٱلطُّوفَانُ وَهُمْ ظَـٰلِمُونَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-1-p7",
+          "surahNumber": 71,
+          "surahName": "نوح",
+          "ayahRangeLabel": "من الآية 1 إلى 20",
+          "ayahStart": 1,
+          "ayahEnd": 20,
+          "verses": [
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 1,
+              "verseKey": "71:1",
+              "textUthmani": "إِنَّآ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦٓ أَنْ أَنذِرْ قَوْمَكَ مِن قَبْلِ أَن يَأْتِيَهُمْ عَذَابٌ أَلِيمٌ"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 2,
+              "verseKey": "71:2",
+              "textUthmani": "قَالَ يَـٰقَوْمِ إِنِّى لَكُمْ نَذِيرٌ مُّبِينٌ"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 3,
+              "verseKey": "71:3",
+              "textUthmani": "أَنِ ٱعْبُدُوا۟ ٱللَّهَ وَٱتَّقُوهُ وَأَطِيعُونِ"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 4,
+              "verseKey": "71:4",
+              "textUthmani": "يَغْفِرْ لَكُم مِّن ذُنُوبِكُمْ وَيُؤَخِّرْكُمْ إِلَىٰٓ أَجَلٍ مُّسَمًّى ۚ إِنَّ أَجَلَ ٱللَّهِ إِذَا جَآءَ لَا يُؤَخَّرُ ۖ لَوْ كُنتُمْ تَعْلَمُونَ"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 5,
+              "verseKey": "71:5",
+              "textUthmani": "قَالَ رَبِّ إِنِّى دَعَوْتُ قَوْمِى لَيْلًا وَنَهَارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 6,
+              "verseKey": "71:6",
+              "textUthmani": "فَلَمْ يَزِدْهُمْ دُعَآءِىٓ إِلَّا فِرَارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 7,
+              "verseKey": "71:7",
+              "textUthmani": "وَإِنِّى كُلَّمَا دَعَوْتُهُمْ لِتَغْفِرَ لَهُمْ جَعَلُوٓا۟ أَصَـٰبِعَهُمْ فِىٓ ءَاذَانِهِمْ وَٱسْتَغْشَوْا۟ ثِيَابَهُمْ وَأَصَرُّوا۟ وَٱسْتَكْبَرُوا۟ ٱسْتِكْبَارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 8,
+              "verseKey": "71:8",
+              "textUthmani": "ثُمَّ إِنِّى دَعَوْتُهُمْ جِهَارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 9,
+              "verseKey": "71:9",
+              "textUthmani": "ثُمَّ إِنِّىٓ أَعْلَنتُ لَهُمْ وَأَسْرَرْتُ لَهُمْ إِسْرَارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 10,
+              "verseKey": "71:10",
+              "textUthmani": "فَقُلْتُ ٱسْتَغْفِرُوا۟ رَبَّكُمْ إِنَّهُۥ كَانَ غَفَّارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 11,
+              "verseKey": "71:11",
+              "textUthmani": "يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 12,
+              "verseKey": "71:12",
+              "textUthmani": "وَيُمْدِدْكُم بِأَمْوَٰلٍ وَبَنِينَ وَيَجْعَل لَّكُمْ جَنَّـٰتٍ وَيَجْعَل لَّكُمْ أَنْهَـٰرًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 13,
+              "verseKey": "71:13",
+              "textUthmani": "مَّا لَكُمْ لَا تَرْجُونَ لِلَّهِ وَقَارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 14,
+              "verseKey": "71:14",
+              "textUthmani": "وَقَدْ خَلَقَكُمْ أَطْوَارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 15,
+              "verseKey": "71:15",
+              "textUthmani": "أَلَمْ تَرَوْا۟ كَيْفَ خَلَقَ ٱللَّهُ سَبْعَ سَمَـٰوَٰتٍ طِبَاقًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 16,
+              "verseKey": "71:16",
+              "textUthmani": "وَجَعَلَ ٱلْقَمَرَ فِيهِنَّ نُورًا وَجَعَلَ ٱلشَّمْسَ سِرَاجًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 17,
+              "verseKey": "71:17",
+              "textUthmani": "وَٱللَّهُ أَنۢبَتَكُم مِّنَ ٱلْأَرْضِ نَبَاتًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 18,
+              "verseKey": "71:18",
+              "textUthmani": "ثُمَّ يُعِيدُكُمْ فِيهَا وَيُخْرِجُكُمْ إِخْرَاجًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 19,
+              "verseKey": "71:19",
+              "textUthmani": "وَٱللَّهُ جَعَلَ لَكُمُ ٱلْأَرْضَ بِسَاطًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 20,
+              "verseKey": "71:20",
+              "textUthmani": "لِّتَسْلُكُوا۟ مِنْهَا سُبُلًا فِجَاجًا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "order": 2,
+      "rawTitle": "2. إعراض الملأ وجدالهم وتهديدهم له",
+      "title": "إعراض الملأ وجدالهم وتهديدهم له",
+      "versesCount": 13,
+      "passages": [
+        {
+          "id": "nuh-stage-2-p1",
+          "surahNumber": 11,
+          "surahName": "هود",
+          "ayahRangeLabel": "من الآية 32 إلى 35",
+          "ayahStart": 32,
+          "ayahEnd": 35,
+          "verses": [
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 32,
+              "verseKey": "11:32",
+              "textUthmani": "قَالُوا۟ يَـٰنُوحُ قَدْ جَـٰدَلْتَنَا فَأَكْثَرْتَ جِدَٰلَنَا فَأْتِنَا بِمَا تَعِدُنَآ إِن كُنتَ مِنَ ٱلصَّـٰدِقِينَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 33,
+              "verseKey": "11:33",
+              "textUthmani": "قَالَ إِنَّمَا يَأْتِيكُم بِهِ ٱللَّهُ إِن شَآءَ وَمَآ أَنتُم بِمُعْجِزِينَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 34,
+              "verseKey": "11:34",
+              "textUthmani": "وَلَا يَنفَعُكُمْ نُصْحِىٓ إِنْ أَرَدتُّ أَنْ أَنصَحَ لَكُمْ إِن كَانَ ٱللَّهُ يُرِيدُ أَن يُغْوِيَكُمْ ۚ هُوَ رَبُّكُمْ وَإِلَيْهِ تُرْجَعُونَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 35,
+              "verseKey": "11:35",
+              "textUthmani": "أَمْ يَقُولُونَ ٱفْتَرَىٰهُ ۖ قُلْ إِنِ ٱفْتَرَيْتُهُۥ فَعَلَىَّ إِجْرَامِى وَأَنَا۠ بَرِىٓءٌ مِّمَّا تُجْرِمُونَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-2-p2",
+          "surahNumber": 23,
+          "surahName": "المؤمنون",
+          "ayahRangeLabel": "من الآية 24 إلى 25",
+          "ayahStart": 24,
+          "ayahEnd": 25,
+          "verses": [
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 24,
+              "verseKey": "23:24",
+              "textUthmani": "فَقَالَ ٱلْمَلَؤُا۟ ٱلَّذِينَ كَفَرُوا۟ مِن قَوْمِهِۦ مَا هَـٰذَآ إِلَّا بَشَرٌ مِّثْلُكُمْ يُرِيدُ أَن يَتَفَضَّلَ عَلَيْكُمْ وَلَوْ شَآءَ ٱللَّهُ لَأَنزَلَ مَلَـٰٓئِكَةً مَّا سَمِعْنَا بِهَـٰذَا فِىٓ ءَابَآئِنَا ٱلْأَوَّلِينَ"
+            },
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 25,
+              "verseKey": "23:25",
+              "textUthmani": "إِنْ هُوَ إِلَّا رَجُلٌۢ بِهِۦ جِنَّةٌ فَتَرَبَّصُوا۟ بِهِۦ حَتَّىٰ حِينٍ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-2-p3",
+          "surahNumber": 26,
+          "surahName": "الشعراء",
+          "ayahRangeLabel": "من الآية 111 إلى 116",
+          "ayahStart": 111,
+          "ayahEnd": 116,
+          "verses": [
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 111,
+              "verseKey": "26:111",
+              "textUthmani": "۞ قَالُوٓا۟ أَنُؤْمِنُ لَكَ وَٱتَّبَعَكَ ٱلْأَرْذَلُونَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 112,
+              "verseKey": "26:112",
+              "textUthmani": "قَالَ وَمَا عِلْمِى بِمَا كَانُوا۟ يَعْمَلُونَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 113,
+              "verseKey": "26:113",
+              "textUthmani": "إِنْ حِسَابُهُمْ إِلَّا عَلَىٰ رَبِّى ۖ لَوْ تَشْعُرُونَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 114,
+              "verseKey": "26:114",
+              "textUthmani": "وَمَآ أَنَا۠ بِطَارِدِ ٱلْمُؤْمِنِينَ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 115,
+              "verseKey": "26:115",
+              "textUthmani": "إِنْ أَنَا۠ إِلَّا نَذِيرٌ مُّبِينٌ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 116,
+              "verseKey": "26:116",
+              "textUthmani": "قَالُوا۟ لَئِن لَّمْ تَنتَهِ يَـٰنُوحُ لَتَكُونَنَّ مِنَ ٱلْمَرْجُومِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-2-p4",
+          "surahNumber": 54,
+          "surahName": "القمر",
+          "ayahRangeLabel": "الآية 9",
+          "ayahStart": 9,
+          "ayahEnd": 9,
+          "verses": [
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 9,
+              "verseKey": "54:9",
+              "textUthmani": "۞ كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ فَكَذَّبُوا۟ عَبْدَنَا وَقَالُوا۟ مَجْنُونٌ وَٱزْدُجِرَ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "order": 3,
+      "rawTitle": "3. دعاؤه على قومه وطلبه النصر",
+      "title": "دعاؤه على قومه وطلبه النصر",
+      "versesCount": 16,
+      "passages": [
+        {
+          "id": "nuh-stage-3-p1",
+          "surahNumber": 21,
+          "surahName": "الأنبياء",
+          "ayahRangeLabel": "من الآية 76 إلى 77",
+          "ayahStart": 76,
+          "ayahEnd": 77,
+          "verses": [
+            {
+              "surahNumber": 21,
+              "surahName": "الأنبياء",
+              "ayahNumber": 76,
+              "verseKey": "21:76",
+              "textUthmani": "وَنُوحًا إِذْ نَادَىٰ مِن قَبْلُ فَٱسْتَجَبْنَا لَهُۥ فَنَجَّيْنَـٰهُ وَأَهْلَهُۥ مِنَ ٱلْكَرْبِ ٱلْعَظِيمِ"
+            },
+            {
+              "surahNumber": 21,
+              "surahName": "الأنبياء",
+              "ayahNumber": 77,
+              "verseKey": "21:77",
+              "textUthmani": "وَنَصَرْنَـٰهُ مِنَ ٱلْقَوْمِ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَآ ۚ إِنَّهُمْ كَانُوا۟ قَوْمَ سَوْءٍ فَأَغْرَقْنَـٰهُمْ أَجْمَعِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-3-p2",
+          "surahNumber": 23,
+          "surahName": "المؤمنون",
+          "ayahRangeLabel": "الآية 26",
+          "ayahStart": 26,
+          "ayahEnd": 26,
+          "verses": [
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 26,
+              "verseKey": "23:26",
+              "textUthmani": "قَالَ رَبِّ ٱنصُرْنِى بِمَا كَذَّبُونِ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-3-p3",
+          "surahNumber": 26,
+          "surahName": "الشعراء",
+          "ayahRangeLabel": "من الآية 117 إلى 118",
+          "ayahStart": 117,
+          "ayahEnd": 118,
+          "verses": [
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 117,
+              "verseKey": "26:117",
+              "textUthmani": "قَالَ رَبِّ إِنَّ قَوْمِى كَذَّبُونِ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 118,
+              "verseKey": "26:118",
+              "textUthmani": "فَٱفْتَحْ بَيْنِى وَبَيْنَهُمْ فَتْحًا وَنَجِّنِى وَمَن مَّعِىَ مِنَ ٱلْمُؤْمِنِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-3-p4",
+          "surahNumber": 37,
+          "surahName": "الصافات",
+          "ayahRangeLabel": "من الآية 75 إلى 76",
+          "ayahStart": 75,
+          "ayahEnd": 76,
+          "verses": [
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 75,
+              "verseKey": "37:75",
+              "textUthmani": "وَلَقَدْ نَادَىٰنَا نُوحٌ فَلَنِعْمَ ٱلْمُجِيبُونَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 76,
+              "verseKey": "37:76",
+              "textUthmani": "وَنَجَّيْنَـٰهُ وَأَهْلَهُۥ مِنَ ٱلْكَرْبِ ٱلْعَظِيمِ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-3-p5",
+          "surahNumber": 54,
+          "surahName": "القمر",
+          "ayahRangeLabel": "الآية 10",
+          "ayahStart": 10,
+          "ayahEnd": 10,
+          "verses": [
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 10,
+              "verseKey": "54:10",
+              "textUthmani": "فَدَعَا رَبَّهُۥٓ أَنِّى مَغْلُوبٌ فَٱنتَصِرْ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-3-p6",
+          "surahNumber": 71,
+          "surahName": "نوح",
+          "ayahRangeLabel": "من الآية 21 إلى 28",
+          "ayahStart": 21,
+          "ayahEnd": 28,
+          "verses": [
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 21,
+              "verseKey": "71:21",
+              "textUthmani": "قَالَ نُوحٌ رَّبِّ إِنَّهُمْ عَصَوْنِى وَٱتَّبَعُوا۟ مَن لَّمْ يَزِدْهُ مَالُهُۥ وَوَلَدُهُۥٓ إِلَّا خَسَارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 22,
+              "verseKey": "71:22",
+              "textUthmani": "وَمَكَرُوا۟ مَكْرًا كُبَّارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 23,
+              "verseKey": "71:23",
+              "textUthmani": "وَقَالُوا۟ لَا تَذَرُنَّ ءَالِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّا وَلَا سُوَاعًا وَلَا يَغُوثَ وَيَعُوقَ وَنَسْرًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 24,
+              "verseKey": "71:24",
+              "textUthmani": "وَقَدْ أَضَلُّوا۟ كَثِيرًا ۖ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا ضَلَـٰلًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 25,
+              "verseKey": "71:25",
+              "textUthmani": "مِّمَّا خَطِيٓـَٔـٰتِهِمْ أُغْرِقُوا۟ فَأُدْخِلُوا۟ نَارًا فَلَمْ يَجِدُوا۟ لَهُم مِّن دُونِ ٱللَّهِ أَنصَارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 26,
+              "verseKey": "71:26",
+              "textUthmani": "وَقَالَ نُوحٌ رَّبِّ لَا تَذَرْ عَلَى ٱلْأَرْضِ مِنَ ٱلْكَـٰفِرِينَ دَيَّارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 27,
+              "verseKey": "71:27",
+              "textUthmani": "إِنَّكَ إِن تَذَرْهُمْ يُضِلُّوا۟ عِبَادَكَ وَلَا يَلِدُوٓا۟ إِلَّا فَاجِرًا كَفَّارًا"
+            },
+            {
+              "surahNumber": 71,
+              "surahName": "نوح",
+              "ayahNumber": 28,
+              "verseKey": "71:28",
+              "textUthmani": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-4",
+      "order": 4,
+      "rawTitle": "4. أمره بصنع السفينة وسخرية قومه",
+      "title": "أمره بصنع السفينة وسخرية قومه",
+      "versesCount": 5,
+      "passages": [
+        {
+          "id": "nuh-stage-4-p1",
+          "surahNumber": 11,
+          "surahName": "هود",
+          "ayahRangeLabel": "من الآية 36 إلى 39",
+          "ayahStart": 36,
+          "ayahEnd": 39,
+          "verses": [
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 36,
+              "verseKey": "11:36",
+              "textUthmani": "وَأُوحِىَ إِلَىٰ نُوحٍ أَنَّهُۥ لَن يُؤْمِنَ مِن قَوْمِكَ إِلَّا مَن قَدْ ءَامَنَ فَلَا تَبْتَئِسْ بِمَا كَانُوا۟ يَفْعَلُونَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 37,
+              "verseKey": "11:37",
+              "textUthmani": "وَٱصْنَعِ ٱلْفُلْكَ بِأَعْيُنِنَا وَوَحْيِنَا وَلَا تُخَـٰطِبْنِى فِى ٱلَّذِينَ ظَلَمُوٓا۟ ۚ إِنَّهُم مُّغْرَقُونَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 38,
+              "verseKey": "11:38",
+              "textUthmani": "وَيَصْنَعُ ٱلْفُلْكَ وَكُلَّمَا مَرَّ عَلَيْهِ مَلَأٌ مِّن قَوْمِهِۦ سَخِرُوا۟ مِنْهُ ۚ قَالَ إِن تَسْخَرُوا۟ مِنَّا فَإِنَّا نَسْخَرُ مِنكُمْ كَمَا تَسْخَرُونَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 39,
+              "verseKey": "11:39",
+              "textUthmani": "فَسَوْفَ تَعْلَمُونَ مَن يَأْتِيهِ عَذَابٌ يُخْزِيهِ وَيَحِلُّ عَلَيْهِ عَذَابٌ مُّقِيمٌ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-4-p2",
+          "surahNumber": 23,
+          "surahName": "المؤمنون",
+          "ayahRangeLabel": "الآية 27",
+          "ayahStart": 27,
+          "ayahEnd": 27,
+          "verses": [
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 27,
+              "verseKey": "23:27",
+              "textUthmani": "فَأَوْحَيْنَآ إِلَيْهِ أَنِ ٱصْنَعِ ٱلْفُلْكَ بِأَعْيُنِنَا وَوَحْيِنَا فَإِذَا جَآءَ أَمْرُنَا وَفَارَ ٱلتَّنُّورُ ۙ فَٱسْلُكْ فِيهَا مِن كُلٍّ زَوْجَيْنِ ٱثْنَيْنِ وَأَهْلَكَ إِلَّا مَن سَبَقَ عَلَيْهِ ٱلْقَوْلُ مِنْهُمْ ۖ وَلَا تُخَـٰطِبْنِى فِى ٱلَّذِينَ ظَلَمُوٓا۟ ۖ إِنَّهُم مُّغْرَقُونَ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-5",
+      "order": 5,
+      "rawTitle": "5. الطوفان ونجاة المؤمنين",
+      "title": "الطوفان ونجاة المؤمنين",
+      "versesCount": 24,
+      "passages": [
+        {
+          "id": "nuh-stage-5-p1",
+          "surahNumber": 7,
+          "surahName": "الأعراف",
+          "ayahRangeLabel": "الآية 64",
+          "ayahStart": 64,
+          "ayahEnd": 64,
+          "verses": [
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 64,
+              "verseKey": "7:64",
+              "textUthmani": "فَكَذَّبُوهُ فَأَنجَيْنَـٰهُ وَٱلَّذِينَ مَعَهُۥ فِى ٱلْفُلْكِ وَأَغْرَقْنَا ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَآ ۚ إِنَّهُمْ كَانُوا۟ قَوْمًا عَمِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-5-p2",
+          "surahNumber": 10,
+          "surahName": "يونس",
+          "ayahRangeLabel": "الآية 73",
+          "ayahStart": 73,
+          "ayahEnd": 73,
+          "verses": [
+            {
+              "surahNumber": 10,
+              "surahName": "يونس",
+              "ayahNumber": 73,
+              "verseKey": "10:73",
+              "textUthmani": "فَكَذَّبُوهُ فَنَجَّيْنَـٰهُ وَمَن مَّعَهُۥ فِى ٱلْفُلْكِ وَجَعَلْنَـٰهُمْ خَلَـٰٓئِفَ وَأَغْرَقْنَا ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَـٰتِنَا ۖ فَٱنظُرْ كَيْفَ كَانَ عَـٰقِبَةُ ٱلْمُنذَرِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-5-p3",
+          "surahNumber": 11,
+          "surahName": "هود",
+          "ayahRangeLabel": "من الآية 40 إلى 44",
+          "ayahStart": 40,
+          "ayahEnd": 44,
+          "verses": [
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 40,
+              "verseKey": "11:40",
+              "textUthmani": "حَتَّىٰٓ إِذَا جَآءَ أَمْرُنَا وَفَارَ ٱلتَّنُّورُ قُلْنَا ٱحْمِلْ فِيهَا مِن كُلٍّ زَوْجَيْنِ ٱثْنَيْنِ وَأَهْلَكَ إِلَّا مَن سَبَقَ عَلَيْهِ ٱلْقَوْلُ وَمَنْ ءَامَنَ ۚ وَمَآ ءَامَنَ مَعَهُۥٓ إِلَّا قَلِيلٌ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 41,
+              "verseKey": "11:41",
+              "textUthmani": "۞ وَقَالَ ٱرْكَبُوا۟ فِيهَا بِسْمِ ٱللَّهِ مَجْر۪ىٰهَا وَمُرْسَىٰهَآ ۚ إِنَّ رَبِّى لَغَفُورٌ رَّحِيمٌ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 42,
+              "verseKey": "11:42",
+              "textUthmani": "وَهِىَ تَجْرِى بِهِمْ فِى مَوْجٍ كَٱلْجِبَالِ وَنَادَىٰ نُوحٌ ٱبْنَهُۥ وَكَانَ فِى مَعْزِلٍ يَـٰبُنَىَّ ٱرْكَب مَّعَنَا وَلَا تَكُن مَّعَ ٱلْكَـٰفِرِينَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 43,
+              "verseKey": "11:43",
+              "textUthmani": "قَالَ سَـَٔاوِىٓ إِلَىٰ جَبَلٍ يَعْصِمُنِى مِنَ ٱلْمَآءِ ۚ قَالَ لَا عَاصِمَ ٱلْيَوْمَ مِنْ أَمْرِ ٱللَّهِ إِلَّا مَن رَّحِمَ ۚ وَحَالَ بَيْنَهُمَا ٱلْمَوْجُ فَكَانَ مِنَ ٱلْمُغْرَقِينَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 44,
+              "verseKey": "11:44",
+              "textUthmani": "وَقِيلَ يَـٰٓأَرْضُ ٱبْلَعِى مَآءَكِ وَيَـٰسَمَآءُ أَقْلِعِى وَغِيضَ ٱلْمَآءُ وَقُضِىَ ٱلْأَمْرُ وَٱسْتَوَتْ عَلَى ٱلْجُودِىِّ ۖ وَقِيلَ بُعْدًا لِّلْقَوْمِ ٱلظَّـٰلِمِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-5-p4",
+          "surahNumber": 23,
+          "surahName": "المؤمنون",
+          "ayahRangeLabel": "من الآية 28 إلى 30",
+          "ayahStart": 28,
+          "ayahEnd": 30,
+          "verses": [
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 28,
+              "verseKey": "23:28",
+              "textUthmani": "فَإِذَا ٱسْتَوَيْتَ أَنتَ وَمَن مَّعَكَ عَلَى ٱلْفُلْكِ فَقُلِ ٱلْحَمْدُ لِلَّهِ ٱلَّذِى نَجَّىٰنَا مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ"
+            },
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 29,
+              "verseKey": "23:29",
+              "textUthmani": "وَقُل رَّبِّ أَنزِلْنِى مُنزَلًا مُّبَارَكًا وَأَنتَ خَيْرُ ٱلْمُنزِلِينَ"
+            },
+            {
+              "surahNumber": 23,
+              "surahName": "المؤمنون",
+              "ayahNumber": 30,
+              "verseKey": "23:30",
+              "textUthmani": "إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ وَإِن كُنَّا لَمُبْتَلِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-5-p5",
+          "surahNumber": 25,
+          "surahName": "الفرقان",
+          "ayahRangeLabel": "الآية 37",
+          "ayahStart": 37,
+          "ayahEnd": 37,
+          "verses": [
+            {
+              "surahNumber": 25,
+              "surahName": "الفرقان",
+              "ayahNumber": 37,
+              "verseKey": "25:37",
+              "textUthmani": "وَقَوْمَ نُوحٍ لَّمَّا كَذَّبُوا۟ ٱلرُّسُلَ أَغْرَقْنَـٰهُمْ وَجَعَلْنَـٰهُمْ لِلنَّاسِ ءَايَةً ۖ وَأَعْتَدْنَا لِلظَّـٰلِمِينَ عَذَابًا أَلِيمًا"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-5-p6",
+          "surahNumber": 26,
+          "surahName": "الشعراء",
+          "ayahRangeLabel": "من الآية 119 إلى 120",
+          "ayahStart": 119,
+          "ayahEnd": 120,
+          "verses": [
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 119,
+              "verseKey": "26:119",
+              "textUthmani": "فَأَنجَيْنَـٰهُ وَمَن مَّعَهُۥ فِى ٱلْفُلْكِ ٱلْمَشْحُونِ"
+            },
+            {
+              "surahNumber": 26,
+              "surahName": "الشعراء",
+              "ayahNumber": 120,
+              "verseKey": "26:120",
+              "textUthmani": "ثُمَّ أَغْرَقْنَا بَعْدُ ٱلْبَاقِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-5-p7",
+          "surahNumber": 29,
+          "surahName": "العنكبوت",
+          "ayahRangeLabel": "الآية 15",
+          "ayahStart": 15,
+          "ayahEnd": 15,
+          "verses": [
+            {
+              "surahNumber": 29,
+              "surahName": "العنكبوت",
+              "ayahNumber": 15,
+              "verseKey": "29:15",
+              "textUthmani": "فَأَنجَيْنَـٰهُ وَأَصْحَـٰبَ ٱلسَّفِينَةِ وَجَعَلْنَـٰهَآ ءَايَةً لِّلْعَـٰلَمِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-5-p8",
+          "surahNumber": 37,
+          "surahName": "الصافات",
+          "ayahRangeLabel": "الآية 82",
+          "ayahStart": 82,
+          "ayahEnd": 82,
+          "verses": [
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 82,
+              "verseKey": "37:82",
+              "textUthmani": "ثُمَّ أَغْرَقْنَا ٱلْـَٔاخَرِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-5-p9",
+          "surahNumber": 54,
+          "surahName": "القمر",
+          "ayahRangeLabel": "من الآية 11 إلى 17",
+          "ayahStart": 11,
+          "ayahEnd": 17,
+          "verses": [
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 11,
+              "verseKey": "54:11",
+              "textUthmani": "فَفَتَحْنَآ أَبْوَٰبَ ٱلسَّمَآءِ بِمَآءٍ مُّنْهَمِرٍ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 12,
+              "verseKey": "54:12",
+              "textUthmani": "وَفَجَّرْنَا ٱلْأَرْضَ عُيُونًا فَٱلْتَقَى ٱلْمَآءُ عَلَىٰٓ أَمْرٍ قَدْ قُدِرَ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 13,
+              "verseKey": "54:13",
+              "textUthmani": "وَحَمَلْنَـٰهُ عَلَىٰ ذَاتِ أَلْوَٰحٍ وَدُسُرٍ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 14,
+              "verseKey": "54:14",
+              "textUthmani": "تَجْرِى بِأَعْيُنِنَا جَزَآءً لِّمَن كَانَ كُفِرَ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 15,
+              "verseKey": "54:15",
+              "textUthmani": "وَلَقَد تَّرَكْنَـٰهَآ ءَايَةً فَهَلْ مِن مُّدَّكِرٍ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 16,
+              "verseKey": "54:16",
+              "textUthmani": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ"
+            },
+            {
+              "surahNumber": 54,
+              "surahName": "القمر",
+              "ayahNumber": 17,
+              "verseKey": "54:17",
+              "textUthmani": "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-5-p10",
+          "surahNumber": 69,
+          "surahName": "الحاقة",
+          "ayahRangeLabel": "من الآية 11 إلى 12",
+          "ayahStart": 11,
+          "ayahEnd": 12,
+          "verses": [
+            {
+              "surahNumber": 69,
+              "surahName": "الحاقة",
+              "ayahNumber": 11,
+              "verseKey": "69:11",
+              "textUthmani": "إِنَّا لَمَّا طَغَا ٱلْمَآءُ حَمَلْنَـٰكُمْ فِى ٱلْجَارِيَةِ"
+            },
+            {
+              "surahNumber": 69,
+              "surahName": "الحاقة",
+              "ayahNumber": 12,
+              "verseKey": "69:12",
+              "textUthmani": "لِنَجْعَلَهَا لَكُمْ تَذْكِرَةً وَتَعِيَهَآ أُذُنٌ وَٰعِيَةٌ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-6",
+      "order": 6,
+      "rawTitle": "6. سؤاله عن ابنه والهبوط من السفينة",
+      "title": "سؤاله عن ابنه والهبوط من السفينة",
+      "versesCount": 5,
+      "passages": [
+        {
+          "id": "nuh-stage-6-p1",
+          "surahNumber": 11,
+          "surahName": "هود",
+          "ayahRangeLabel": "من الآية 45 إلى 49",
+          "ayahStart": 45,
+          "ayahEnd": 49,
+          "verses": [
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 45,
+              "verseKey": "11:45",
+              "textUthmani": "وَنَادَىٰ نُوحٌ رَّبَّهُۥ فَقَالَ رَبِّ إِنَّ ٱبْنِى مِنْ أَهْلِى وَإِنَّ وَعْدَكَ ٱلْحَقُّ وَأَنتَ أَحْكَمُ ٱلْحَـٰكِمِينَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 46,
+              "verseKey": "11:46",
+              "textUthmani": "قَالَ يَـٰنُوحُ إِنَّهُۥ لَيْسَ مِنْ أَهْلِكَ ۖ إِنَّهُۥ عَمَلٌ غَيْرُ صَـٰلِحٍ ۖ فَلَا تَسْـَٔلْنِ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۖ إِنِّىٓ أَعِظُكَ أَن تَكُونَ مِنَ ٱلْجَـٰهِلِينَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 47,
+              "verseKey": "11:47",
+              "textUthmani": "قَالَ رَبِّ إِنِّىٓ أَعُوذُ بِكَ أَنْ أَسْـَٔلَكَ مَا لَيْسَ لِى بِهِۦ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِى وَتَرْحَمْنِىٓ أَكُن مِّنَ ٱلْخَـٰسِرِينَ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 48,
+              "verseKey": "11:48",
+              "textUthmani": "قِيلَ يَـٰنُوحُ ٱهْبِطْ بِسَلَـٰمٍ مِّنَّا وَبَرَكَـٰتٍ عَلَيْكَ وَعَلَىٰٓ أُمَمٍ مِّمَّن مَّعَكَ ۚ وَأُمَمٌ سَنُمَتِّعُهُمْ ثُمَّ يَمَسُّهُم مِّنَّا عَذَابٌ أَلِيمٌ"
+            },
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 49,
+              "verseKey": "11:49",
+              "textUthmani": "تِلْكَ مِنْ أَنۢبَآءِ ٱلْغَيْبِ نُوحِيهَآ إِلَيْكَ ۖ مَا كُنتَ تَعْلَمُهَآ أَنتَ وَلَا قَوْمُكَ مِن قَبْلِ هَـٰذَا ۖ فَٱصْبِرْ ۖ إِنَّ ٱلْعَـٰقِبَةَ لِلْمُتَّقِينَ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-7",
+      "order": 7,
+      "rawTitle": "7. ذريته ومنزلته بعد النجاة",
+      "title": "ذريته ومنزلته بعد النجاة",
+      "versesCount": 5,
+      "passages": [
+        {
+          "id": "nuh-stage-7-p1",
+          "surahNumber": 37,
+          "surahName": "الصافات",
+          "ayahRangeLabel": "من الآية 77 إلى 81",
+          "ayahStart": 77,
+          "ayahEnd": 81,
+          "verses": [
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 77,
+              "verseKey": "37:77",
+              "textUthmani": "وَجَعَلْنَا ذُرِّيَّتَهُۥ هُمُ ٱلْبَاقِينَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 78,
+              "verseKey": "37:78",
+              "textUthmani": "وَتَرَكْنَا عَلَيْهِ فِى ٱلْـَٔاخِرِينَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 79,
+              "verseKey": "37:79",
+              "textUthmani": "سَلَـٰمٌ عَلَىٰ نُوحٍ فِى ٱلْعَـٰلَمِينَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 80,
+              "verseKey": "37:80",
+              "textUthmani": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ"
+            },
+            {
+              "surahNumber": 37,
+              "surahName": "الصافات",
+              "ayahNumber": 81,
+              "verseKey": "37:81",
+              "textUthmani": "إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-8",
+      "order": 8,
+      "rawTitle": "8. ذكر نبي الله نوح وفضله",
+      "title": "ذكر نبي الله نوح وفضله",
+      "versesCount": 21,
+      "passages": [
+        {
+          "id": "nuh-stage-8-p1",
+          "surahNumber": 3,
+          "surahName": "آل عمران",
+          "ayahRangeLabel": "الآية 33",
+          "ayahStart": 33,
+          "ayahEnd": 33,
+          "verses": [
+            {
+              "surahNumber": 3,
+              "surahName": "آل عمران",
+              "ayahNumber": 33,
+              "verseKey": "3:33",
+              "textUthmani": "۞ إِنَّ ٱللَّهَ ٱصْطَفَىٰٓ ءَادَمَ وَنُوحًا وَءَالَ إِبْرَٰهِيمَ وَءَالَ عِمْرَٰنَ عَلَى ٱلْعَـٰلَمِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p2",
+          "surahNumber": 4,
+          "surahName": "النساء",
+          "ayahRangeLabel": "الآية 163",
+          "ayahStart": 163,
+          "ayahEnd": 163,
+          "verses": [
+            {
+              "surahNumber": 4,
+              "surahName": "النساء",
+              "ayahNumber": 163,
+              "verseKey": "4:163",
+              "textUthmani": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍ وَٱلنَّبِيِّـۧنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَـٰرُونَ وَسُلَيْمَـٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًا"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p3",
+          "surahNumber": 6,
+          "surahName": "الأنعام",
+          "ayahRangeLabel": "الآية 84",
+          "ayahStart": 84,
+          "ayahEnd": 84,
+          "verses": [
+            {
+              "surahNumber": 6,
+              "surahName": "الأنعام",
+              "ayahNumber": 84,
+              "verseKey": "6:84",
+              "textUthmani": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p4",
+          "surahNumber": 7,
+          "surahName": "الأعراف",
+          "ayahRangeLabel": "الآية 69",
+          "ayahStart": 69,
+          "ayahEnd": 69,
+          "verses": [
+            {
+              "surahNumber": 7,
+              "surahName": "الأعراف",
+              "ayahNumber": 69,
+              "verseKey": "7:69",
+              "textUthmani": "أَوَعَجِبْتُمْ أَن جَآءَكُمْ ذِكْرٌ مِّن رَّبِّكُمْ عَلَىٰ رَجُلٍ مِّنكُمْ لِيُنذِرَكُمْ ۚ وَٱذْكُرُوٓا۟ إِذْ جَعَلَكُمْ خُلَفَآءَ مِنۢ بَعْدِ قَوْمِ نُوحٍ وَزَادَكُمْ فِى ٱلْخَلْقِ بَصْۜطَةً ۖ فَٱذْكُرُوٓا۟ ءَالَآءَ ٱللَّهِ لَعَلَّكُمْ تُفْلِحُونَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p5",
+          "surahNumber": 9,
+          "surahName": "التوبة",
+          "ayahRangeLabel": "الآية 70",
+          "ayahStart": 70,
+          "ayahEnd": 70,
+          "verses": [
+            {
+              "surahNumber": 9,
+              "surahName": "التوبة",
+              "ayahNumber": 70,
+              "verseKey": "9:70",
+              "textUthmani": "أَلَمْ يَأْتِهِمْ نَبَأُ ٱلَّذِينَ مِن قَبْلِهِمْ قَوْمِ نُوحٍ وَعَادٍ وَثَمُودَ وَقَوْمِ إِبْرَٰهِيمَ وَأَصْحَـٰبِ مَدْيَنَ وَٱلْمُؤْتَفِكَـٰتِ ۚ أَتَتْهُمْ رُسُلُهُم بِٱلْبَيِّنَـٰتِ ۖ فَمَا كَانَ ٱللَّهُ لِيَظْلِمَهُمْ وَلَـٰكِن كَانُوٓا۟ أَنفُسَهُمْ يَظْلِمُونَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p6",
+          "surahNumber": 11,
+          "surahName": "هود",
+          "ayahRangeLabel": "الآية 89",
+          "ayahStart": 89,
+          "ayahEnd": 89,
+          "verses": [
+            {
+              "surahNumber": 11,
+              "surahName": "هود",
+              "ayahNumber": 89,
+              "verseKey": "11:89",
+              "textUthmani": "وَيَـٰقَوْمِ لَا يَجْرِمَنَّكُمْ شِقَاقِىٓ أَن يُصِيبَكُم مِّثْلُ مَآ أَصَابَ قَوْمَ نُوحٍ أَوْ قَوْمَ هُودٍ أَوْ قَوْمَ صَـٰلِحٍ ۚ وَمَا قَوْمُ لُوطٍ مِّنكُم بِبَعِيدٍ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p7",
+          "surahNumber": 14,
+          "surahName": "إبراهيم",
+          "ayahRangeLabel": "الآية 9",
+          "ayahStart": 9,
+          "ayahEnd": 9,
+          "verses": [
+            {
+              "surahNumber": 14,
+              "surahName": "إبراهيم",
+              "ayahNumber": 9,
+              "verseKey": "14:9",
+              "textUthmani": "أَلَمْ يَأْتِكُمْ نَبَؤُا۟ ٱلَّذِينَ مِن قَبْلِكُمْ قَوْمِ نُوحٍ وَعَادٍ وَثَمُودَ ۛ وَٱلَّذِينَ مِنۢ بَعْدِهِمْ ۛ لَا يَعْلَمُهُمْ إِلَّا ٱللَّهُ ۚ جَآءَتْهُمْ رُسُلُهُم بِٱلْبَيِّنَـٰتِ فَرَدُّوٓا۟ أَيْدِيَهُمْ فِىٓ أَفْوَٰهِهِمْ وَقَالُوٓا۟ إِنَّا كَفَرْنَا بِمَآ أُرْسِلْتُم بِهِۦ وَإِنَّا لَفِى شَكٍّ مِّمَّا تَدْعُونَنَآ إِلَيْهِ مُرِيبٍ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p8",
+          "surahNumber": 17,
+          "surahName": "الإسراء",
+          "ayahRangeLabel": "الآية 3",
+          "ayahStart": 3,
+          "ayahEnd": 3,
+          "verses": [
+            {
+              "surahNumber": 17,
+              "surahName": "الإسراء",
+              "ayahNumber": 3,
+              "verseKey": "17:3",
+              "textUthmani": "ذُرِّيَّةَ مَنْ حَمَلْنَا مَعَ نُوحٍ ۚ إِنَّهُۥ كَانَ عَبْدًا شَكُورًا"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p9",
+          "surahNumber": 17,
+          "surahName": "الإسراء",
+          "ayahRangeLabel": "الآية 17",
+          "ayahStart": 17,
+          "ayahEnd": 17,
+          "verses": [
+            {
+              "surahNumber": 17,
+              "surahName": "الإسراء",
+              "ayahNumber": 17,
+              "verseKey": "17:17",
+              "textUthmani": "وَكَمْ أَهْلَكْنَا مِنَ ٱلْقُرُونِ مِنۢ بَعْدِ نُوحٍ ۗ وَكَفَىٰ بِرَبِّكَ بِذُنُوبِ عِبَادِهِۦ خَبِيرًۢا بَصِيرًا"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p10",
+          "surahNumber": 19,
+          "surahName": "مريم",
+          "ayahRangeLabel": "الآية 58",
+          "ayahStart": 58,
+          "ayahEnd": 58,
+          "verses": [
+            {
+              "surahNumber": 19,
+              "surahName": "مريم",
+              "ayahNumber": 58,
+              "verseKey": "19:58",
+              "textUthmani": "أُو۟لَـٰٓئِكَ ٱلَّذِينَ أَنْعَمَ ٱللَّهُ عَلَيْهِم مِّنَ ٱلنَّبِيِّـۧنَ مِن ذُرِّيَّةِ ءَادَمَ وَمِمَّنْ حَمَلْنَا مَعَ نُوحٍ وَمِن ذُرِّيَّةِ إِبْرَٰهِيمَ وَإِسْرَٰٓءِيلَ وَمِمَّنْ هَدَيْنَا وَٱجْتَبَيْنَآ ۚ إِذَا تُتْلَىٰ عَلَيْهِمْ ءَايَـٰتُ ٱلرَّحْمَـٰنِ خَرُّوا۟ سُجَّدًا وَبُكِيًّا ۩"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p11",
+          "surahNumber": 22,
+          "surahName": "الحج",
+          "ayahRangeLabel": "الآية 42",
+          "ayahStart": 42,
+          "ayahEnd": 42,
+          "verses": [
+            {
+              "surahNumber": 22,
+              "surahName": "الحج",
+              "ayahNumber": 42,
+              "verseKey": "22:42",
+              "textUthmani": "وَإِن يُكَذِّبُوكَ فَقَدْ كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ وَعَادٌ وَثَمُودُ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p12",
+          "surahNumber": 33,
+          "surahName": "الأحزاب",
+          "ayahRangeLabel": "الآية 7",
+          "ayahStart": 7,
+          "ayahEnd": 7,
+          "verses": [
+            {
+              "surahNumber": 33,
+              "surahName": "الأحزاب",
+              "ayahNumber": 7,
+              "verseKey": "33:7",
+              "textUthmani": "وَإِذْ أَخَذْنَا مِنَ ٱلنَّبِيِّـۧنَ مِيثَـٰقَهُمْ وَمِنكَ وَمِن نُّوحٍ وَإِبْرَٰهِيمَ وَمُوسَىٰ وَعِيسَى ٱبْنِ مَرْيَمَ ۖ وَأَخَذْنَا مِنْهُم مِّيثَـٰقًا غَلِيظًا"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p13",
+          "surahNumber": 38,
+          "surahName": "ص",
+          "ayahRangeLabel": "الآية 12",
+          "ayahStart": 12,
+          "ayahEnd": 12,
+          "verses": [
+            {
+              "surahNumber": 38,
+              "surahName": "ص",
+              "ayahNumber": 12,
+              "verseKey": "38:12",
+              "textUthmani": "كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ وَعَادٌ وَفِرْعَوْنُ ذُو ٱلْأَوْتَادِ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p14",
+          "surahNumber": 40,
+          "surahName": "غافر",
+          "ayahRangeLabel": "الآية 5",
+          "ayahStart": 5,
+          "ayahEnd": 5,
+          "verses": [
+            {
+              "surahNumber": 40,
+              "surahName": "غافر",
+              "ayahNumber": 5,
+              "verseKey": "40:5",
+              "textUthmani": "كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ وَٱلْأَحْزَابُ مِنۢ بَعْدِهِمْ ۖ وَهَمَّتْ كُلُّ أُمَّةٍۭ بِرَسُولِهِمْ لِيَأْخُذُوهُ ۖ وَجَـٰدَلُوا۟ بِٱلْبَـٰطِلِ لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ فَأَخَذْتُهُمْ ۖ فَكَيْفَ كَانَ عِقَابِ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p15",
+          "surahNumber": 40,
+          "surahName": "غافر",
+          "ayahRangeLabel": "الآية 31",
+          "ayahStart": 31,
+          "ayahEnd": 31,
+          "verses": [
+            {
+              "surahNumber": 40,
+              "surahName": "غافر",
+              "ayahNumber": 31,
+              "verseKey": "40:31",
+              "textUthmani": "مِثْلَ دَأْبِ قَوْمِ نُوحٍ وَعَادٍ وَثَمُودَ وَٱلَّذِينَ مِنۢ بَعْدِهِمْ ۚ وَمَا ٱللَّهُ يُرِيدُ ظُلْمًا لِّلْعِبَادِ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p16",
+          "surahNumber": 42,
+          "surahName": "الشورى",
+          "ayahRangeLabel": "الآية 13",
+          "ayahStart": 13,
+          "ayahEnd": 13,
+          "verses": [
+            {
+              "surahNumber": 42,
+              "surahName": "الشورى",
+              "ayahNumber": 13,
+              "verseKey": "42:13",
+              "textUthmani": "۞ شَرَعَ لَكُم مِّنَ ٱلدِّينِ مَا وَصَّىٰ بِهِۦ نُوحًا وَٱلَّذِىٓ أَوْحَيْنَآ إِلَيْكَ وَمَا وَصَّيْنَا بِهِۦٓ إِبْرَٰهِيمَ وَمُوسَىٰ وَعِيسَىٰٓ ۖ أَنْ أَقِيمُوا۟ ٱلدِّينَ وَلَا تَتَفَرَّقُوا۟ فِيهِ ۚ كَبُرَ عَلَى ٱلْمُشْرِكِينَ مَا تَدْعُوهُمْ إِلَيْهِ ۚ ٱللَّهُ يَجْتَبِىٓ إِلَيْهِ مَن يَشَآءُ وَيَهْدِىٓ إِلَيْهِ مَن يُنِيبُ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p17",
+          "surahNumber": 50,
+          "surahName": "ق",
+          "ayahRangeLabel": "الآية 12",
+          "ayahStart": 12,
+          "ayahEnd": 12,
+          "verses": [
+            {
+              "surahNumber": 50,
+              "surahName": "ق",
+              "ayahNumber": 12,
+              "verseKey": "50:12",
+              "textUthmani": "كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ وَأَصْحَـٰبُ ٱلرَّسِّ وَثَمُودُ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p18",
+          "surahNumber": 51,
+          "surahName": "الذاريات",
+          "ayahRangeLabel": "الآية 46",
+          "ayahStart": 46,
+          "ayahEnd": 46,
+          "verses": [
+            {
+              "surahNumber": 51,
+              "surahName": "الذاريات",
+              "ayahNumber": 46,
+              "verseKey": "51:46",
+              "textUthmani": "وَقَوْمَ نُوحٍ مِّن قَبْلُ ۖ إِنَّهُمْ كَانُوا۟ قَوْمًا فَـٰسِقِينَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p19",
+          "surahNumber": 53,
+          "surahName": "النجم",
+          "ayahRangeLabel": "الآية 52",
+          "ayahStart": 52,
+          "ayahEnd": 52,
+          "verses": [
+            {
+              "surahNumber": 53,
+              "surahName": "النجم",
+              "ayahNumber": 52,
+              "verseKey": "53:52",
+              "textUthmani": "وَقَوْمَ نُوحٍ مِّن قَبْلُ ۖ إِنَّهُمْ كَانُوا۟ هُمْ أَظْلَمَ وَأَطْغَىٰ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p20",
+          "surahNumber": 57,
+          "surahName": "الحديد",
+          "ayahRangeLabel": "الآية 26",
+          "ayahStart": 26,
+          "ayahEnd": 26,
+          "verses": [
+            {
+              "surahNumber": 57,
+              "surahName": "الحديد",
+              "ayahNumber": 26,
+              "verseKey": "57:26",
+              "textUthmani": "وَلَقَدْ أَرْسَلْنَا نُوحًا وَإِبْرَٰهِيمَ وَجَعَلْنَا فِى ذُرِّيَّتِهِمَا ٱلنُّبُوَّةَ وَٱلْكِتَـٰبَ ۖ فَمِنْهُم مُّهْتَدٍ ۖ وَكَثِيرٌ مِّنْهُمْ فَـٰسِقُونَ"
+            }
+          ]
+        },
+        {
+          "id": "nuh-stage-8-p21",
+          "surahNumber": 66,
+          "surahName": "التحريم",
+          "ayahRangeLabel": "الآية 10",
+          "ayahStart": 10,
+          "ayahEnd": 10,
+          "verses": [
+            {
+              "surahNumber": 66,
+              "surahName": "التحريم",
+              "ayahNumber": 10,
+              "verseKey": "66:10",
+              "textUthmani": "ضَرَبَ ٱللَّهُ مَثَلًا لِّلَّذِينَ كَفَرُوا۟ ٱمْرَأَتَ نُوحٍ وَٱمْرَأَتَ لُوطٍ ۖ كَانَتَا تَحْتَ عَبْدَيْنِ مِنْ عِبَادِنَا صَـٰلِحَيْنِ فَخَانَتَاهُمَا فَلَمْ يُغْنِيَا عَنْهُمَا مِنَ ٱللَّهِ شَيْـًٔا وَقِيلَ ٱدْخُلَا ٱلنَّارَ مَعَ ٱلدَّٰخِلِينَ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "closingNote": "جُمع النص من واجهة Quran.com بالرسم العثماني في 5 ديسمبر 2026. النص لم يتغير، والترتيب الزمني ترتيب اجتهادي للعرض.",
+  "companionTracks": []
+}

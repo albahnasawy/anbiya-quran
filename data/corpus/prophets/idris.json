@@ -1,0 +1,119 @@
+{
+  "slug": "idris",
+  "trackId": "chronological",
+  "prophetNameAr": "إدريس",
+  "title": "قصة نبي الله إدريس بالترتيب الزمني",
+  "subtitle": "2 مرحلة، 4 آية",
+  "intro": "قصة نبي الله إدريس كما وردت في القرآن: موضعان فقط، فالملف قصير.",
+  "sourceId": "6lheue4iycxv",
+  "sourceUrl": "https://files.instinct.com/6lheue4iycxv",
+  "declaredStats": {
+    "rows": [
+      {
+        "label": "المراحل",
+        "value": "2 مرحلة بالترتيب"
+      },
+      {
+        "label": "الآيات",
+        "value": "4 آية في موضعان"
+      },
+      {
+        "label": "الترتيب",
+        "value": "تسلسل الأحداث"
+      },
+      {
+        "label": "المصدر",
+        "value": "Quran.com"
+      }
+    ],
+    "stagesCount": 2,
+    "versesCount": 4,
+    "passagesCount": 2
+  },
+  "methodologyHeading": "كيف رتبت المراحل",
+  "methodologyText": "الترتيب هنا اجتهاد للعرض، وليس ترتيباً قرآنياً؛ ترتيب المصحف هو الأصل. بُني الترتيب على ما تدل عليه الآيات نفسها: صيغ التعقيب في النص مثل «ثم» و«فلما»، وتطابق القصة الواحدة في السور المختلفة. وحيث لا يحدد النص الترتيب، وُضعت المرحلة في موضعها من سياق القصة. الآيات التي لا تحكي واقعة بل تذكر نبي الله إدريس أو تثني عليه جُمعت في آخر القسم. ذكره في القرآن في موضعين فقط، فالملف قصير بحسب ما ورد، دون زيادة على ما ورد في النص القرآني.",
+  "timeline": [
+    {
+      "order": 1,
+      "title": "ثناء الله عليه ورفعه مكاناً عليا",
+      "verseCountLabel": "آيتان",
+      "verseCount": null
+    },
+    {
+      "order": 2,
+      "title": "ذكره مع الصابرين",
+      "verseCountLabel": "آيتان",
+      "verseCount": null
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage-1",
+      "order": 1,
+      "rawTitle": "1. ثناء الله عليه ورفعه مكاناً عليا",
+      "title": "ثناء الله عليه ورفعه مكاناً عليا",
+      "versesCount": 2,
+      "passages": [
+        {
+          "id": "idris-stage-1-p1",
+          "surahNumber": 19,
+          "surahName": "مريم",
+          "ayahRangeLabel": "من الآية 56 إلى 57",
+          "ayahStart": 56,
+          "ayahEnd": 57,
+          "verses": [
+            {
+              "surahNumber": 19,
+              "surahName": "مريم",
+              "ayahNumber": 56,
+              "verseKey": "19:56",
+              "textUthmani": "وَٱذْكُرْ فِى ٱلْكِتَـٰبِ إِدْرِيسَ ۚ إِنَّهُۥ كَانَ صِدِّيقًا نَّبِيًّا"
+            },
+            {
+              "surahNumber": 19,
+              "surahName": "مريم",
+              "ayahNumber": 57,
+              "verseKey": "19:57",
+              "textUthmani": "وَرَفَعْنَـٰهُ مَكَانًا عَلِيًّا"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "order": 2,
+      "rawTitle": "2. ذكره مع الصابرين",
+      "title": "ذكره مع الصابرين",
+      "versesCount": 2,
+      "passages": [
+        {
+          "id": "idris-stage-2-p1",
+          "surahNumber": 21,
+          "surahName": "الأنبياء",
+          "ayahRangeLabel": "من الآية 85 إلى 86",
+          "ayahStart": 85,
+          "ayahEnd": 86,
+          "verses": [
+            {
+              "surahNumber": 21,
+              "surahName": "الأنبياء",
+              "ayahNumber": 85,
+              "verseKey": "21:85",
+              "textUthmani": "وَإِسْمَـٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ ۖ كُلٌّ مِّنَ ٱلصَّـٰبِرِينَ"
+            },
+            {
+              "surahNumber": 21,
+              "surahName": "الأنبياء",
+              "ayahNumber": 86,
+              "verseKey": "21:86",
+              "textUthmani": "وَأَدْخَلْنَـٰهُمْ فِى رَحْمَتِنَآ ۖ إِنَّهُم مِّنَ ٱلصَّـٰلِحِينَ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "closingNote": "جُمع النص من واجهة Quran.com بالرسم العثماني في 5 ديسمبر 2026. النص لم يتغير، والترتيب الزمني ترتيب اجتهادي للعرض.",
+  "companionTracks": []
+}

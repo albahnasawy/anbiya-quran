@@ -1,0 +1,4529 @@
+{
+  "summary": {
+    "totalSourceFiles": 29,
+    "totalProphets": 25,
+    "uluAlAzmCount": 5,
+    "totalStoryStages": 162,
+    "totalStoryVerses": 1820,
+    "totalStoryPassages": 511,
+    "totalRelationshipSections": 8,
+    "totalRelationshipEntries": 42,
+    "totalRelationshipVerses": 180,
+    "totalLegislationSections": 17,
+    "totalLegislationEntries": 51,
+    "totalLegislationVerses": 405,
+    "surahsWithIndexMentions": 49,
+    "surahsWithStoryAppearances": 60
+  },
+  "prophetsStats": [
+    {
+      "slug": "adam",
+      "nameAr": "آدم",
+      "displayTitle": "نبي الله آدم",
+      "indexOrder": 1,
+      "chronologicalOrder": 1,
+      "isUluAlAzm": false,
+      "mentionCount": 25,
+      "indexSurahCount": 9,
+      "storyStagesCount": 7,
+      "storyVersesCount": 82,
+      "storyPassagesCount": 21,
+      "companionTracksCount": 0,
+      "relationshipsCount": 2,
+      "legislationsCount": 1,
+      "surahNumbers": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        18,
+        19,
+        20,
+        36
+      ]
+    },
+    {
+      "slug": "idris",
+      "nameAr": "إدريس",
+      "displayTitle": "نبي الله إدريس",
+      "indexOrder": 2,
+      "chronologicalOrder": 2,
+      "isUluAlAzm": false,
+      "mentionCount": 2,
+      "indexSurahCount": 2,
+      "storyStagesCount": 2,
+      "storyVersesCount": 4,
+      "storyPassagesCount": 2,
+      "companionTracksCount": 0,
+      "relationshipsCount": 2,
+      "legislationsCount": 0,
+      "surahNumbers": [
+        19,
+        21
+      ]
+    },
+    {
+      "slug": "nuh",
+      "nameAr": "نوح",
+      "displayTitle": "نبي الله نوح",
+      "indexOrder": 3,
+      "chronologicalOrder": 3,
+      "isUluAlAzm": true,
+      "mentionCount": 43,
+      "indexSurahCount": 28,
+      "storyStagesCount": 8,
+      "storyVersesCount": 131,
+      "storyPassagesCount": 52,
+      "companionTracksCount": 0,
+      "relationshipsCount": 9,
+      "legislationsCount": 3,
+      "surahNumbers": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        14,
+        17,
+        19,
+        21,
+        22,
+        23,
+        25,
+        26,
+        29,
+        33,
+        37,
+        38,
+        40,
+        42,
+        50,
+        51,
+        53,
+        54,
+        57,
+        66,
+        71
+      ]
+    },
+    {
+      "slug": "hud",
+      "nameAr": "هود",
+      "displayTitle": "نبي الله هود",
+      "indexOrder": 4,
+      "chronologicalOrder": 4,
+      "isUluAlAzm": false,
+      "mentionCount": 7,
+      "indexSurahCount": 3,
+      "storyStagesCount": 4,
+      "storyVersesCount": 66,
+      "storyPassagesCount": 21,
+      "companionTracksCount": 0,
+      "relationshipsCount": 1,
+      "legislationsCount": 2,
+      "surahNumbers": [
+        7,
+        11,
+        26
+      ]
+    },
+    {
+      "slug": "salih",
+      "nameAr": "صالح",
+      "displayTitle": "نبي الله صالح",
+      "indexOrder": 5,
+      "chronologicalOrder": 5,
+      "isUluAlAzm": false,
+      "mentionCount": 9,
+      "indexSurahCount": 4,
+      "storyStagesCount": 5,
+      "storyVersesCount": 66,
+      "storyPassagesCount": 23,
+      "companionTracksCount": 0,
+      "relationshipsCount": 1,
+      "legislationsCount": 2,
+      "surahNumbers": [
+        7,
+        11,
+        26,
+        27
+      ]
+    },
+    {
+      "slug": "ibrahim",
+      "nameAr": "إبراهيم",
+      "displayTitle": "نبي الله إبراهيم",
+      "indexOrder": 6,
+      "chronologicalOrder": 6,
+      "isUluAlAzm": true,
+      "mentionCount": 69,
+      "indexSurahCount": 25,
+      "storyStagesCount": 12,
+      "storyVersesCount": 222,
+      "storyPassagesCount": 52,
+      "companionTracksCount": 0,
+      "relationshipsCount": 21,
+      "legislationsCount": 2,
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        6,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        19,
+        21,
+        22,
+        26,
+        29,
+        33,
+        37,
+        38,
+        42,
+        43,
+        51,
+        53,
+        57,
+        60,
+        87
+      ]
+    },
+    {
+      "slug": "lut",
+      "nameAr": "لوط",
+      "displayTitle": "نبي الله لوط",
+      "indexOrder": 7,
+      "chronologicalOrder": 7,
+      "isUluAlAzm": false,
+      "mentionCount": 27,
+      "indexSurahCount": 14,
+      "storyStagesCount": 5,
+      "storyVersesCount": 95,
+      "storyPassagesCount": 31,
+      "companionTracksCount": 0,
+      "relationshipsCount": 6,
+      "legislationsCount": 1,
+      "surahNumbers": [
+        6,
+        7,
+        11,
+        15,
+        21,
+        22,
+        26,
+        27,
+        29,
+        37,
+        38,
+        50,
+        54,
+        66
+      ]
+    },
+    {
+      "slug": "ismail",
+      "nameAr": "إسماعيل",
+      "displayTitle": "نبي الله إسماعيل",
+      "indexOrder": 8,
+      "chronologicalOrder": 8,
+      "isUluAlAzm": false,
+      "mentionCount": 12,
+      "indexSurahCount": 8,
+      "storyStagesCount": 5,
+      "storyVersesCount": 24,
+      "storyPassagesCount": 11,
+      "companionTracksCount": 0,
+      "relationshipsCount": 7,
+      "legislationsCount": 1,
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        6,
+        14,
+        19,
+        21,
+        38
+      ]
+    },
+    {
+      "slug": "ishaq",
+      "nameAr": "إسحاق",
+      "displayTitle": "نبي الله إسحاق",
+      "indexOrder": 9,
+      "chronologicalOrder": 9,
+      "isUluAlAzm": false,
+      "mentionCount": 17,
+      "indexSurahCount": 12,
+      "storyStagesCount": 5,
+      "storyVersesCount": 36,
+      "storyPassagesCount": 17,
+      "companionTracksCount": 0,
+      "relationshipsCount": 7,
+      "legislationsCount": 0,
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        6,
+        11,
+        12,
+        14,
+        19,
+        21,
+        29,
+        37,
+        38
+      ]
+    },
+    {
+      "slug": "yaqub",
+      "nameAr": "يعقوب",
+      "displayTitle": "نبي الله يعقوب",
+      "indexOrder": 10,
+      "chronologicalOrder": 10,
+      "isUluAlAzm": false,
+      "mentionCount": 16,
+      "indexSurahCount": 10,
+      "storyStagesCount": 7,
+      "storyVersesCount": 54,
+      "storyPassagesCount": 18,
+      "companionTracksCount": 0,
+      "relationshipsCount": 8,
+      "legislationsCount": 2,
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        6,
+        11,
+        12,
+        19,
+        21,
+        29,
+        38
+      ]
+    },
+    {
+      "slug": "yusuf",
+      "nameAr": "يوسف",
+      "displayTitle": "نبي الله يوسف",
+      "indexOrder": 11,
+      "chronologicalOrder": 11,
+      "isUluAlAzm": false,
+      "mentionCount": 27,
+      "indexSurahCount": 3,
+      "storyStagesCount": 14,
+      "storyVersesCount": 113,
+      "storyPassagesCount": 15,
+      "companionTracksCount": 0,
+      "relationshipsCount": 4,
+      "legislationsCount": 1,
+      "surahNumbers": [
+        6,
+        12,
+        40
+      ]
+    },
+    {
+      "slug": "ayyub",
+      "nameAr": "أيوب",
+      "displayTitle": "نبي الله أيوب",
+      "indexOrder": 12,
+      "chronologicalOrder": 12,
+      "isUluAlAzm": false,
+      "mentionCount": 4,
+      "indexSurahCount": 4,
+      "storyStagesCount": 3,
+      "storyVersesCount": 8,
+      "storyPassagesCount": 6,
+      "companionTracksCount": 0,
+      "relationshipsCount": 3,
+      "legislationsCount": 1,
+      "surahNumbers": [
+        4,
+        6,
+        21,
+        38
+      ]
+    },
+    {
+      "slug": "shuayb",
+      "nameAr": "شعيب",
+      "displayTitle": "نبي الله شعيب",
+      "indexOrder": 13,
+      "chronologicalOrder": 13,
+      "isUluAlAzm": false,
+      "mentionCount": 11,
+      "indexSurahCount": 4,
+      "storyStagesCount": 3,
+      "storyVersesCount": 41,
+      "storyPassagesCount": 12,
+      "companionTracksCount": 0,
+      "relationshipsCount": 3,
+      "legislationsCount": 1,
+      "surahNumbers": [
+        7,
+        11,
+        26,
+        29
+      ]
+    },
+    {
+      "slug": "musa",
+      "nameAr": "موسى",
+      "displayTitle": "نبي الله موسى",
+      "indexOrder": 14,
+      "chronologicalOrder": 14,
+      "isUluAlAzm": true,
+      "mentionCount": 136,
+      "indexSurahCount": 34,
+      "storyStagesCount": 17,
+      "storyVersesCount": 461,
+      "storyPassagesCount": 94,
+      "companionTracksCount": 0,
+      "relationshipsCount": 14,
+      "legislationsCount": 7,
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        14,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        32,
+        33,
+        37,
+        40,
+        41,
+        42,
+        43,
+        46,
+        51,
+        53,
+        61,
+        79,
+        87
+      ]
+    },
+    {
+      "slug": "harun",
+      "nameAr": "هارون",
+      "displayTitle": "نبي الله هارون",
+      "indexOrder": 15,
+      "chronologicalOrder": 15,
+      "isUluAlAzm": false,
+      "mentionCount": 20,
+      "indexSurahCount": 13,
+      "storyStagesCount": 6,
+      "storyVersesCount": 69,
+      "storyPassagesCount": 19,
+      "companionTracksCount": 0,
+      "relationshipsCount": 5,
+      "legislationsCount": 0,
+      "surahNumbers": [
+        2,
+        4,
+        6,
+        7,
+        10,
+        19,
+        20,
+        21,
+        23,
+        25,
+        26,
+        28,
+        37
+      ]
+    },
+    {
+      "slug": "dhul-kifl",
+      "nameAr": "ذو الكفل",
+      "displayTitle": "نبي الله ذو الكفل",
+      "indexOrder": 21,
+      "chronologicalOrder": 16,
+      "isUluAlAzm": false,
+      "mentionCount": 2,
+      "indexSurahCount": 2,
+      "storyStagesCount": 2,
+      "storyVersesCount": 7,
+      "storyPassagesCount": 2,
+      "companionTracksCount": 0,
+      "relationshipsCount": 1,
+      "legislationsCount": 0,
+      "surahNumbers": [
+        21,
+        38
+      ]
+    },
+    {
+      "slug": "dawud",
+      "nameAr": "داود",
+      "displayTitle": "نبي الله داود",
+      "indexOrder": 16,
+      "chronologicalOrder": 17,
+      "isUluAlAzm": false,
+      "mentionCount": 16,
+      "indexSurahCount": 9,
+      "storyStagesCount": 7,
+      "storyVersesCount": 30,
+      "storyPassagesCount": 16,
+      "companionTracksCount": 0,
+      "relationshipsCount": 5,
+      "legislationsCount": 2,
+      "surahNumbers": [
+        2,
+        4,
+        5,
+        6,
+        17,
+        21,
+        27,
+        34,
+        38
+      ]
+    },
+    {
+      "slug": "sulayman",
+      "nameAr": "سليمان",
+      "displayTitle": "نبي الله سليمان",
+      "indexOrder": 17,
+      "chronologicalOrder": 18,
+      "isUluAlAzm": false,
+      "mentionCount": 17,
+      "indexSurahCount": 7,
+      "storyStagesCount": 7,
+      "storyVersesCount": 51,
+      "storyPassagesCount": 13,
+      "companionTracksCount": 0,
+      "relationshipsCount": 4,
+      "legislationsCount": 0,
+      "surahNumbers": [
+        2,
+        4,
+        6,
+        21,
+        27,
+        34,
+        38
+      ]
+    },
+    {
+      "slug": "ilyas",
+      "nameAr": "إلياس",
+      "displayTitle": "نبي الله إلياس",
+      "indexOrder": 18,
+      "chronologicalOrder": 19,
+      "isUluAlAzm": false,
+      "mentionCount": 2,
+      "indexSurahCount": 2,
+      "storyStagesCount": 2,
+      "storyVersesCount": 11,
+      "storyPassagesCount": 2,
+      "companionTracksCount": 0,
+      "relationshipsCount": 3,
+      "legislationsCount": 1,
+      "surahNumbers": [
+        6,
+        37
+      ]
+    },
+    {
+      "slug": "al-yasa",
+      "nameAr": "اليسع",
+      "displayTitle": "نبي الله اليسع",
+      "indexOrder": 19,
+      "chronologicalOrder": 20,
+      "isUluAlAzm": false,
+      "mentionCount": 2,
+      "indexSurahCount": 2,
+      "storyStagesCount": 2,
+      "storyVersesCount": 6,
+      "storyPassagesCount": 2,
+      "companionTracksCount": 0,
+      "relationshipsCount": 3,
+      "legislationsCount": 0,
+      "surahNumbers": [
+        6,
+        38
+      ]
+    },
+    {
+      "slug": "yunus",
+      "nameAr": "يونس",
+      "displayTitle": "نبي الله يونس",
+      "indexOrder": 20,
+      "chronologicalOrder": 21,
+      "isUluAlAzm": false,
+      "mentionCount": 4,
+      "indexSurahCount": 4,
+      "storyStagesCount": 4,
+      "storyVersesCount": 18,
+      "storyPassagesCount": 8,
+      "companionTracksCount": 0,
+      "relationshipsCount": 3,
+      "legislationsCount": 0,
+      "surahNumbers": [
+        4,
+        6,
+        10,
+        37
+      ]
+    },
+    {
+      "slug": "zakariya",
+      "nameAr": "زكريا",
+      "displayTitle": "نبي الله زكريا",
+      "indexOrder": 22,
+      "chronologicalOrder": 22,
+      "isUluAlAzm": false,
+      "mentionCount": 7,
+      "indexSurahCount": 4,
+      "storyStagesCount": 3,
+      "storyVersesCount": 18,
+      "storyPassagesCount": 7,
+      "companionTracksCount": 0,
+      "relationshipsCount": 4,
+      "legislationsCount": 0,
+      "surahNumbers": [
+        3,
+        6,
+        19,
+        21
+      ]
+    },
+    {
+      "slug": "yahya",
+      "nameAr": "يحيى",
+      "displayTitle": "نبي الله يحيى",
+      "indexOrder": 23,
+      "chronologicalOrder": 23,
+      "isUluAlAzm": false,
+      "mentionCount": 5,
+      "indexSurahCount": 4,
+      "storyStagesCount": 3,
+      "storyVersesCount": 10,
+      "storyPassagesCount": 5,
+      "companionTracksCount": 0,
+      "relationshipsCount": 3,
+      "legislationsCount": 1,
+      "surahNumbers": [
+        3,
+        6,
+        19,
+        21
+      ]
+    },
+    {
+      "slug": "isa",
+      "nameAr": "عيسى",
+      "displayTitle": "نبي الله عيسى",
+      "indexOrder": 24,
+      "chronologicalOrder": 24,
+      "isUluAlAzm": true,
+      "mentionCount": 25,
+      "indexSurahCount": 11,
+      "storyStagesCount": 9,
+      "storyVersesCount": 101,
+      "storyPassagesCount": 35,
+      "companionTracksCount": 0,
+      "relationshipsCount": 10,
+      "legislationsCount": 4,
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        19,
+        33,
+        42,
+        43,
+        57,
+        61
+      ]
+    },
+    {
+      "slug": "muhammad",
+      "nameAr": "محمد",
+      "displayTitle": "نبي الله محمد صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+      "indexOrder": 25,
+      "chronologicalOrder": 25,
+      "isUluAlAzm": true,
+      "mentionCount": 5,
+      "indexSurahCount": 5,
+      "storyStagesCount": 15,
+      "storyVersesCount": 82,
+      "storyPassagesCount": 22,
+      "companionTracksCount": 1,
+      "relationshipsCount": 6,
+      "legislationsCount": 20,
+      "surahNumbers": [
+        3,
+        33,
+        47,
+        48,
+        61
+      ]
+    }
+  ],
+  "topSurahsByProphets": [
+    {
+      "surahNumber": 6,
+      "nameAr": "الأنعام",
+      "revelationType": "makki",
+      "prophetsCount": 18,
+      "prophetSlugs": [
+        "nuh",
+        "ibrahim",
+        "lut",
+        "ismail",
+        "ishaq",
+        "yaqub",
+        "yusuf",
+        "ayyub",
+        "musa",
+        "harun",
+        "dawud",
+        "sulayman",
+        "ilyas",
+        "al-yasa",
+        "yunus",
+        "zakariya",
+        "yahya",
+        "isa"
+      ]
+    },
+    {
+      "surahNumber": 21,
+      "nameAr": "الأنبياء",
+      "revelationType": "makki",
+      "prophetsCount": 17,
+      "prophetSlugs": [
+        "idris",
+        "nuh",
+        "ibrahim",
+        "lut",
+        "ismail",
+        "ishaq",
+        "yaqub",
+        "ayyub",
+        "musa",
+        "harun",
+        "dawud",
+        "sulayman",
+        "dhul-kifl",
+        "zakariya",
+        "yahya",
+        "yunus",
+        "isa"
+      ]
+    },
+    {
+      "surahNumber": 2,
+      "nameAr": "البقرة",
+      "revelationType": "madani",
+      "prophetsCount": 12,
+      "prophetSlugs": [
+        "adam",
+        "ibrahim",
+        "ismail",
+        "ishaq",
+        "yaqub",
+        "musa",
+        "harun",
+        "dawud",
+        "sulayman",
+        "isa",
+        "hud",
+        "muhammad"
+      ]
+    },
+    {
+      "surahNumber": 4,
+      "nameAr": "النساء",
+      "revelationType": "madani",
+      "prophetsCount": 12,
+      "prophetSlugs": [
+        "nuh",
+        "ibrahim",
+        "ismail",
+        "ishaq",
+        "yaqub",
+        "ayyub",
+        "musa",
+        "harun",
+        "dawud",
+        "sulayman",
+        "yunus",
+        "isa"
+      ]
+    },
+    {
+      "surahNumber": 19,
+      "nameAr": "مريم",
+      "revelationType": "makki",
+      "prophetsCount": 12,
+      "prophetSlugs": [
+        "adam",
+        "idris",
+        "nuh",
+        "ibrahim",
+        "ismail",
+        "ishaq",
+        "yaqub",
+        "musa",
+        "harun",
+        "zakariya",
+        "yahya",
+        "isa"
+      ]
+    },
+    {
+      "surahNumber": 38,
+      "nameAr": "ص",
+      "revelationType": "makki",
+      "prophetsCount": 12,
+      "prophetSlugs": [
+        "nuh",
+        "ibrahim",
+        "lut",
+        "ismail",
+        "ishaq",
+        "yaqub",
+        "ayyub",
+        "dawud",
+        "sulayman",
+        "al-yasa",
+        "dhul-kifl",
+        "adam"
+      ]
+    },
+    {
+      "surahNumber": 3,
+      "nameAr": "آل عمران",
+      "revelationType": "madani",
+      "prophetsCount": 11,
+      "prophetSlugs": [
+        "adam",
+        "nuh",
+        "ibrahim",
+        "ismail",
+        "ishaq",
+        "yaqub",
+        "musa",
+        "zakariya",
+        "yahya",
+        "isa",
+        "muhammad"
+      ]
+    },
+    {
+      "surahNumber": 11,
+      "nameAr": "هود",
+      "revelationType": "makki",
+      "prophetsCount": 9,
+      "prophetSlugs": [
+        "nuh",
+        "hud",
+        "salih",
+        "ibrahim",
+        "lut",
+        "ishaq",
+        "yaqub",
+        "shuayb",
+        "musa"
+      ]
+    },
+    {
+      "surahNumber": 7,
+      "nameAr": "الأعراف",
+      "revelationType": "makki",
+      "prophetsCount": 8,
+      "prophetSlugs": [
+        "adam",
+        "nuh",
+        "hud",
+        "salih",
+        "lut",
+        "shuayb",
+        "musa",
+        "harun"
+      ]
+    },
+    {
+      "surahNumber": 26,
+      "nameAr": "الشعراء",
+      "revelationType": "makki",
+      "prophetsCount": 8,
+      "prophetSlugs": [
+        "nuh",
+        "hud",
+        "salih",
+        "ibrahim",
+        "lut",
+        "shuayb",
+        "musa",
+        "harun"
+      ]
+    },
+    {
+      "surahNumber": 37,
+      "nameAr": "الصافات",
+      "revelationType": "makki",
+      "prophetsCount": 8,
+      "prophetSlugs": [
+        "nuh",
+        "ibrahim",
+        "lut",
+        "ishaq",
+        "musa",
+        "harun",
+        "ilyas",
+        "yunus"
+      ]
+    },
+    {
+      "surahNumber": 29,
+      "nameAr": "العنكبوت",
+      "revelationType": "makki",
+      "prophetsCount": 7,
+      "prophetSlugs": [
+        "nuh",
+        "ibrahim",
+        "lut",
+        "ishaq",
+        "yaqub",
+        "shuayb",
+        "musa"
+      ]
+    },
+    {
+      "surahNumber": 51,
+      "nameAr": "الذاريات",
+      "revelationType": "makki",
+      "prophetsCount": 7,
+      "prophetSlugs": [
+        "nuh",
+        "ibrahim",
+        "musa",
+        "hud",
+        "salih",
+        "lut",
+        "ishaq"
+      ]
+    },
+    {
+      "surahNumber": 14,
+      "nameAr": "إبراهيم",
+      "revelationType": "makki",
+      "prophetsCount": 5,
+      "prophetSlugs": [
+        "nuh",
+        "ibrahim",
+        "ismail",
+        "ishaq",
+        "musa"
+      ]
+    },
+    {
+      "surahNumber": 15,
+      "nameAr": "الحجر",
+      "revelationType": "makki",
+      "prophetsCount": 5,
+      "prophetSlugs": [
+        "ibrahim",
+        "lut",
+        "adam",
+        "ishaq",
+        "shuayb"
+      ]
+    },
+    {
+      "surahNumber": 17,
+      "nameAr": "الإسراء",
+      "revelationType": "makki",
+      "prophetsCount": 5,
+      "prophetSlugs": [
+        "adam",
+        "nuh",
+        "musa",
+        "dawud",
+        "muhammad"
+      ]
+    },
+    {
+      "surahNumber": 27,
+      "nameAr": "النمل",
+      "revelationType": "makki",
+      "prophetsCount": 5,
+      "prophetSlugs": [
+        "salih",
+        "lut",
+        "musa",
+        "dawud",
+        "sulayman"
+      ]
+    },
+    {
+      "surahNumber": 33,
+      "nameAr": "الأحزاب",
+      "revelationType": "madani",
+      "prophetsCount": 5,
+      "prophetSlugs": [
+        "nuh",
+        "ibrahim",
+        "musa",
+        "isa",
+        "muhammad"
+      ]
+    },
+    {
+      "surahNumber": 5,
+      "nameAr": "المائدة",
+      "revelationType": "madani",
+      "prophetsCount": 4,
+      "prophetSlugs": [
+        "adam",
+        "musa",
+        "dawud",
+        "isa"
+      ]
+    },
+    {
+      "surahNumber": 9,
+      "nameAr": "التوبة",
+      "revelationType": "madani",
+      "prophetsCount": 4,
+      "prophetSlugs": [
+        "nuh",
+        "ibrahim",
+        "isa",
+        "muhammad"
+      ]
+    }
+  ],
+  "revelationBreakdown": {
+    "makkiSurahsWithProphets": 45,
+    "madaniSurahsWithProphets": 16
+  },
+  "relationshipGraph": {
+    "nodes": [
+      {
+        "id": "adam",
+        "nameAr": "آدم",
+        "chronologicalOrder": 1,
+        "isUluAlAzm": false,
+        "mentionCount": 25,
+        "storyVersesCount": 82
+      },
+      {
+        "id": "idris",
+        "nameAr": "إدريس",
+        "chronologicalOrder": 2,
+        "isUluAlAzm": false,
+        "mentionCount": 2,
+        "storyVersesCount": 4
+      },
+      {
+        "id": "nuh",
+        "nameAr": "نوح",
+        "chronologicalOrder": 3,
+        "isUluAlAzm": true,
+        "mentionCount": 43,
+        "storyVersesCount": 131
+      },
+      {
+        "id": "hud",
+        "nameAr": "هود",
+        "chronologicalOrder": 4,
+        "isUluAlAzm": false,
+        "mentionCount": 7,
+        "storyVersesCount": 66
+      },
+      {
+        "id": "salih",
+        "nameAr": "صالح",
+        "chronologicalOrder": 5,
+        "isUluAlAzm": false,
+        "mentionCount": 9,
+        "storyVersesCount": 66
+      },
+      {
+        "id": "ibrahim",
+        "nameAr": "إبراهيم",
+        "chronologicalOrder": 6,
+        "isUluAlAzm": true,
+        "mentionCount": 69,
+        "storyVersesCount": 222
+      },
+      {
+        "id": "lut",
+        "nameAr": "لوط",
+        "chronologicalOrder": 7,
+        "isUluAlAzm": false,
+        "mentionCount": 27,
+        "storyVersesCount": 95
+      },
+      {
+        "id": "ismail",
+        "nameAr": "إسماعيل",
+        "chronologicalOrder": 8,
+        "isUluAlAzm": false,
+        "mentionCount": 12,
+        "storyVersesCount": 24
+      },
+      {
+        "id": "ishaq",
+        "nameAr": "إسحاق",
+        "chronologicalOrder": 9,
+        "isUluAlAzm": false,
+        "mentionCount": 17,
+        "storyVersesCount": 36
+      },
+      {
+        "id": "yaqub",
+        "nameAr": "يعقوب",
+        "chronologicalOrder": 10,
+        "isUluAlAzm": false,
+        "mentionCount": 16,
+        "storyVersesCount": 54
+      },
+      {
+        "id": "yusuf",
+        "nameAr": "يوسف",
+        "chronologicalOrder": 11,
+        "isUluAlAzm": false,
+        "mentionCount": 27,
+        "storyVersesCount": 113
+      },
+      {
+        "id": "ayyub",
+        "nameAr": "أيوب",
+        "chronologicalOrder": 12,
+        "isUluAlAzm": false,
+        "mentionCount": 4,
+        "storyVersesCount": 8
+      },
+      {
+        "id": "shuayb",
+        "nameAr": "شعيب",
+        "chronologicalOrder": 13,
+        "isUluAlAzm": false,
+        "mentionCount": 11,
+        "storyVersesCount": 41
+      },
+      {
+        "id": "musa",
+        "nameAr": "موسى",
+        "chronologicalOrder": 14,
+        "isUluAlAzm": true,
+        "mentionCount": 136,
+        "storyVersesCount": 461
+      },
+      {
+        "id": "harun",
+        "nameAr": "هارون",
+        "chronologicalOrder": 15,
+        "isUluAlAzm": false,
+        "mentionCount": 20,
+        "storyVersesCount": 69
+      },
+      {
+        "id": "dhul-kifl",
+        "nameAr": "ذو الكفل",
+        "chronologicalOrder": 16,
+        "isUluAlAzm": false,
+        "mentionCount": 2,
+        "storyVersesCount": 7
+      },
+      {
+        "id": "dawud",
+        "nameAr": "داود",
+        "chronologicalOrder": 17,
+        "isUluAlAzm": false,
+        "mentionCount": 16,
+        "storyVersesCount": 30
+      },
+      {
+        "id": "sulayman",
+        "nameAr": "سليمان",
+        "chronologicalOrder": 18,
+        "isUluAlAzm": false,
+        "mentionCount": 17,
+        "storyVersesCount": 51
+      },
+      {
+        "id": "ilyas",
+        "nameAr": "إلياس",
+        "chronologicalOrder": 19,
+        "isUluAlAzm": false,
+        "mentionCount": 2,
+        "storyVersesCount": 11
+      },
+      {
+        "id": "al-yasa",
+        "nameAr": "اليسع",
+        "chronologicalOrder": 20,
+        "isUluAlAzm": false,
+        "mentionCount": 2,
+        "storyVersesCount": 6
+      },
+      {
+        "id": "yunus",
+        "nameAr": "يونس",
+        "chronologicalOrder": 21,
+        "isUluAlAzm": false,
+        "mentionCount": 4,
+        "storyVersesCount": 18
+      },
+      {
+        "id": "zakariya",
+        "nameAr": "زكريا",
+        "chronologicalOrder": 22,
+        "isUluAlAzm": false,
+        "mentionCount": 7,
+        "storyVersesCount": 18
+      },
+      {
+        "id": "yahya",
+        "nameAr": "يحيى",
+        "chronologicalOrder": 23,
+        "isUluAlAzm": false,
+        "mentionCount": 5,
+        "storyVersesCount": 10
+      },
+      {
+        "id": "isa",
+        "nameAr": "عيسى",
+        "chronologicalOrder": 24,
+        "isUluAlAzm": true,
+        "mentionCount": 25,
+        "storyVersesCount": 101
+      },
+      {
+        "id": "muhammad",
+        "nameAr": "محمد",
+        "chronologicalOrder": 25,
+        "isUluAlAzm": true,
+        "mentionCount": 5,
+        "storyVersesCount": 82
+      }
+    ],
+    "edges": [
+      {
+        "id": "rel-1-ibrahim-ismail",
+        "source": "ibrahim",
+        "target": "ismail",
+        "entryId": "rel-1",
+        "sectionOrder": 1,
+        "title": "نبي الله إسماعيل ونبي الله إسحاق ابنا نبي الله إبراهيم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-1-ibrahim-ishaq",
+        "source": "ibrahim",
+        "target": "ishaq",
+        "entryId": "rel-1",
+        "sectionOrder": 1,
+        "title": "نبي الله إسماعيل ونبي الله إسحاق ابنا نبي الله إبراهيم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-1-ismail-ishaq",
+        "source": "ismail",
+        "target": "ishaq",
+        "entryId": "rel-1",
+        "sectionOrder": 1,
+        "title": "نبي الله إسماعيل ونبي الله إسحاق ابنا نبي الله إبراهيم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-2-ibrahim-ishaq",
+        "source": "ibrahim",
+        "target": "ishaq",
+        "entryId": "rel-2",
+        "sectionOrder": 1,
+        "title": "نبي الله يعقوب ابن نبي الله إسحاق وحفيد نبي الله إبراهيم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-2-ibrahim-yaqub",
+        "source": "ibrahim",
+        "target": "yaqub",
+        "entryId": "rel-2",
+        "sectionOrder": 1,
+        "title": "نبي الله يعقوب ابن نبي الله إسحاق وحفيد نبي الله إبراهيم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-2-ibrahim-yusuf",
+        "source": "ibrahim",
+        "target": "yusuf",
+        "entryId": "rel-2",
+        "sectionOrder": 1,
+        "title": "نبي الله يعقوب ابن نبي الله إسحاق وحفيد نبي الله إبراهيم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-2-ishaq-yaqub",
+        "source": "ishaq",
+        "target": "yaqub",
+        "entryId": "rel-2",
+        "sectionOrder": 1,
+        "title": "نبي الله يعقوب ابن نبي الله إسحاق وحفيد نبي الله إبراهيم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-2-ishaq-yusuf",
+        "source": "ishaq",
+        "target": "yusuf",
+        "entryId": "rel-2",
+        "sectionOrder": 1,
+        "title": "نبي الله يعقوب ابن نبي الله إسحاق وحفيد نبي الله إبراهيم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-2-yaqub-yusuf",
+        "source": "yaqub",
+        "target": "yusuf",
+        "entryId": "rel-2",
+        "sectionOrder": 1,
+        "title": "نبي الله يعقوب ابن نبي الله إسحاق وحفيد نبي الله إبراهيم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-3-ibrahim-ishaq",
+        "source": "ibrahim",
+        "target": "ishaq",
+        "entryId": "rel-3",
+        "sectionOrder": 1,
+        "title": "نبي الله يوسف ابن نبي الله يعقوب",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-3-ibrahim-yaqub",
+        "source": "ibrahim",
+        "target": "yaqub",
+        "entryId": "rel-3",
+        "sectionOrder": 1,
+        "title": "نبي الله يوسف ابن نبي الله يعقوب",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-3-ibrahim-yusuf",
+        "source": "ibrahim",
+        "target": "yusuf",
+        "entryId": "rel-3",
+        "sectionOrder": 1,
+        "title": "نبي الله يوسف ابن نبي الله يعقوب",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-3-ishaq-yaqub",
+        "source": "ishaq",
+        "target": "yaqub",
+        "entryId": "rel-3",
+        "sectionOrder": 1,
+        "title": "نبي الله يوسف ابن نبي الله يعقوب",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-3-ishaq-yusuf",
+        "source": "ishaq",
+        "target": "yusuf",
+        "entryId": "rel-3",
+        "sectionOrder": 1,
+        "title": "نبي الله يوسف ابن نبي الله يعقوب",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-3-yaqub-yusuf",
+        "source": "yaqub",
+        "target": "yusuf",
+        "entryId": "rel-3",
+        "sectionOrder": 1,
+        "title": "نبي الله يوسف ابن نبي الله يعقوب",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-lut",
+        "source": "ibrahim",
+        "target": "lut",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-ismail",
+        "source": "ibrahim",
+        "target": "ismail",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-ishaq",
+        "source": "ibrahim",
+        "target": "ishaq",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-yaqub",
+        "source": "ibrahim",
+        "target": "yaqub",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-yusuf",
+        "source": "ibrahim",
+        "target": "yusuf",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-ayyub",
+        "source": "ibrahim",
+        "target": "ayyub",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-musa",
+        "source": "ibrahim",
+        "target": "musa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-harun",
+        "source": "ibrahim",
+        "target": "harun",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-dawud",
+        "source": "ibrahim",
+        "target": "dawud",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-sulayman",
+        "source": "ibrahim",
+        "target": "sulayman",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-ilyas",
+        "source": "ibrahim",
+        "target": "ilyas",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-al-yasa",
+        "source": "ibrahim",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-yunus",
+        "source": "ibrahim",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-zakariya",
+        "source": "ibrahim",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-yahya",
+        "source": "ibrahim",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ibrahim-isa",
+        "source": "ibrahim",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-ismail",
+        "source": "lut",
+        "target": "ismail",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-ishaq",
+        "source": "lut",
+        "target": "ishaq",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-yaqub",
+        "source": "lut",
+        "target": "yaqub",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-yusuf",
+        "source": "lut",
+        "target": "yusuf",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-ayyub",
+        "source": "lut",
+        "target": "ayyub",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-musa",
+        "source": "lut",
+        "target": "musa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-harun",
+        "source": "lut",
+        "target": "harun",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-dawud",
+        "source": "lut",
+        "target": "dawud",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-sulayman",
+        "source": "lut",
+        "target": "sulayman",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-ilyas",
+        "source": "lut",
+        "target": "ilyas",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-al-yasa",
+        "source": "lut",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-yunus",
+        "source": "lut",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-zakariya",
+        "source": "lut",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-yahya",
+        "source": "lut",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-lut-isa",
+        "source": "lut",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-ishaq",
+        "source": "ismail",
+        "target": "ishaq",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-yaqub",
+        "source": "ismail",
+        "target": "yaqub",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-yusuf",
+        "source": "ismail",
+        "target": "yusuf",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-ayyub",
+        "source": "ismail",
+        "target": "ayyub",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-musa",
+        "source": "ismail",
+        "target": "musa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-harun",
+        "source": "ismail",
+        "target": "harun",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-dawud",
+        "source": "ismail",
+        "target": "dawud",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-sulayman",
+        "source": "ismail",
+        "target": "sulayman",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-ilyas",
+        "source": "ismail",
+        "target": "ilyas",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-al-yasa",
+        "source": "ismail",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-yunus",
+        "source": "ismail",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-zakariya",
+        "source": "ismail",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-yahya",
+        "source": "ismail",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ismail-isa",
+        "source": "ismail",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-yaqub",
+        "source": "ishaq",
+        "target": "yaqub",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-yusuf",
+        "source": "ishaq",
+        "target": "yusuf",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-ayyub",
+        "source": "ishaq",
+        "target": "ayyub",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-musa",
+        "source": "ishaq",
+        "target": "musa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-harun",
+        "source": "ishaq",
+        "target": "harun",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-dawud",
+        "source": "ishaq",
+        "target": "dawud",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-sulayman",
+        "source": "ishaq",
+        "target": "sulayman",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-ilyas",
+        "source": "ishaq",
+        "target": "ilyas",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-al-yasa",
+        "source": "ishaq",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-yunus",
+        "source": "ishaq",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-zakariya",
+        "source": "ishaq",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-yahya",
+        "source": "ishaq",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ishaq-isa",
+        "source": "ishaq",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-yusuf",
+        "source": "yaqub",
+        "target": "yusuf",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-ayyub",
+        "source": "yaqub",
+        "target": "ayyub",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-musa",
+        "source": "yaqub",
+        "target": "musa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-harun",
+        "source": "yaqub",
+        "target": "harun",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-dawud",
+        "source": "yaqub",
+        "target": "dawud",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-sulayman",
+        "source": "yaqub",
+        "target": "sulayman",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-ilyas",
+        "source": "yaqub",
+        "target": "ilyas",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-al-yasa",
+        "source": "yaqub",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-yunus",
+        "source": "yaqub",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-zakariya",
+        "source": "yaqub",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-yahya",
+        "source": "yaqub",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yaqub-isa",
+        "source": "yaqub",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yusuf-ayyub",
+        "source": "yusuf",
+        "target": "ayyub",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yusuf-musa",
+        "source": "yusuf",
+        "target": "musa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yusuf-harun",
+        "source": "yusuf",
+        "target": "harun",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yusuf-dawud",
+        "source": "yusuf",
+        "target": "dawud",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yusuf-sulayman",
+        "source": "yusuf",
+        "target": "sulayman",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yusuf-ilyas",
+        "source": "yusuf",
+        "target": "ilyas",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yusuf-al-yasa",
+        "source": "yusuf",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yusuf-yunus",
+        "source": "yusuf",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yusuf-zakariya",
+        "source": "yusuf",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yusuf-yahya",
+        "source": "yusuf",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yusuf-isa",
+        "source": "yusuf",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ayyub-musa",
+        "source": "ayyub",
+        "target": "musa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ayyub-harun",
+        "source": "ayyub",
+        "target": "harun",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ayyub-dawud",
+        "source": "ayyub",
+        "target": "dawud",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ayyub-sulayman",
+        "source": "ayyub",
+        "target": "sulayman",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ayyub-ilyas",
+        "source": "ayyub",
+        "target": "ilyas",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ayyub-al-yasa",
+        "source": "ayyub",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ayyub-yunus",
+        "source": "ayyub",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ayyub-zakariya",
+        "source": "ayyub",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ayyub-yahya",
+        "source": "ayyub",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ayyub-isa",
+        "source": "ayyub",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-musa-harun",
+        "source": "musa",
+        "target": "harun",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-musa-dawud",
+        "source": "musa",
+        "target": "dawud",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-musa-sulayman",
+        "source": "musa",
+        "target": "sulayman",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-musa-ilyas",
+        "source": "musa",
+        "target": "ilyas",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-musa-al-yasa",
+        "source": "musa",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-musa-yunus",
+        "source": "musa",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-musa-zakariya",
+        "source": "musa",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-musa-yahya",
+        "source": "musa",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-musa-isa",
+        "source": "musa",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-harun-dawud",
+        "source": "harun",
+        "target": "dawud",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-harun-sulayman",
+        "source": "harun",
+        "target": "sulayman",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-harun-ilyas",
+        "source": "harun",
+        "target": "ilyas",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-harun-al-yasa",
+        "source": "harun",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-harun-yunus",
+        "source": "harun",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-harun-zakariya",
+        "source": "harun",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-harun-yahya",
+        "source": "harun",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-harun-isa",
+        "source": "harun",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-dawud-sulayman",
+        "source": "dawud",
+        "target": "sulayman",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-dawud-ilyas",
+        "source": "dawud",
+        "target": "ilyas",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-dawud-al-yasa",
+        "source": "dawud",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-dawud-yunus",
+        "source": "dawud",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-dawud-zakariya",
+        "source": "dawud",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-dawud-yahya",
+        "source": "dawud",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-dawud-isa",
+        "source": "dawud",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-sulayman-ilyas",
+        "source": "sulayman",
+        "target": "ilyas",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-sulayman-al-yasa",
+        "source": "sulayman",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-sulayman-yunus",
+        "source": "sulayman",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-sulayman-zakariya",
+        "source": "sulayman",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-sulayman-yahya",
+        "source": "sulayman",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-sulayman-isa",
+        "source": "sulayman",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ilyas-al-yasa",
+        "source": "ilyas",
+        "target": "al-yasa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ilyas-yunus",
+        "source": "ilyas",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ilyas-zakariya",
+        "source": "ilyas",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ilyas-yahya",
+        "source": "ilyas",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-ilyas-isa",
+        "source": "ilyas",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-al-yasa-yunus",
+        "source": "al-yasa",
+        "target": "yunus",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-al-yasa-zakariya",
+        "source": "al-yasa",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-al-yasa-yahya",
+        "source": "al-yasa",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-al-yasa-isa",
+        "source": "al-yasa",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yunus-zakariya",
+        "source": "yunus",
+        "target": "zakariya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yunus-yahya",
+        "source": "yunus",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yunus-isa",
+        "source": "yunus",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-zakariya-yahya",
+        "source": "zakariya",
+        "target": "yahya",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-zakariya-isa",
+        "source": "zakariya",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-4-yahya-isa",
+        "source": "yahya",
+        "target": "isa",
+        "entryId": "rel-4",
+        "sectionOrder": 1,
+        "title": "ذرية نبي الله إبراهيم المعدودة في سورة الأنعام",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-5-ibrahim-isa",
+        "source": "ibrahim",
+        "target": "isa",
+        "entryId": "rel-5",
+        "sectionOrder": 1,
+        "title": "نبي الله عيسى من ذرية نبي الله إبراهيم عن طريق أمه",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-6-ibrahim-lut",
+        "source": "ibrahim",
+        "target": "lut",
+        "entryId": "rel-6",
+        "sectionOrder": 1,
+        "title": "نبي الله لوط آمن لـنبي الله إبراهيم وعاصره",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-7-ibrahim-lut",
+        "source": "ibrahim",
+        "target": "lut",
+        "entryId": "rel-7",
+        "sectionOrder": 1,
+        "title": "نبي الله لوط ابن أخي نبي الله إبراهيم",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-8-ibrahim-ismail",
+        "source": "ibrahim",
+        "target": "ismail",
+        "entryId": "rel-8",
+        "sectionOrder": 1,
+        "title": "نبي الله إسماعيل مع نبي الله إبراهيم في بناء البيت",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-8-ibrahim-ishaq",
+        "source": "ibrahim",
+        "target": "ishaq",
+        "entryId": "rel-8",
+        "sectionOrder": 1,
+        "title": "نبي الله إسماعيل مع نبي الله إبراهيم في بناء البيت",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-8-ismail-ishaq",
+        "source": "ismail",
+        "target": "ishaq",
+        "entryId": "rel-8",
+        "sectionOrder": 1,
+        "title": "نبي الله إسماعيل مع نبي الله إبراهيم في بناء البيت",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-9-adam-nuh",
+        "source": "adam",
+        "target": "nuh",
+        "entryId": "rel-9",
+        "sectionOrder": 2,
+        "title": "نبي الله آدم ونبي الله نوح ونبي الله إبراهيم: الاصطفاء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-9-adam-ibrahim",
+        "source": "adam",
+        "target": "ibrahim",
+        "entryId": "rel-9",
+        "sectionOrder": 2,
+        "title": "نبي الله آدم ونبي الله نوح ونبي الله إبراهيم: الاصطفاء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-9-nuh-ibrahim",
+        "source": "nuh",
+        "target": "ibrahim",
+        "entryId": "rel-9",
+        "sectionOrder": 2,
+        "title": "نبي الله آدم ونبي الله نوح ونبي الله إبراهيم: الاصطفاء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-10-nuh-ibrahim",
+        "source": "nuh",
+        "target": "ibrahim",
+        "entryId": "rel-10",
+        "sectionOrder": 2,
+        "title": "نبي الله إبراهيم من شيعة نبي الله نوح",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-11-nuh-ibrahim",
+        "source": "nuh",
+        "target": "ibrahim",
+        "entryId": "rel-11",
+        "sectionOrder": 2,
+        "title": "نبي الله نوح ونبي الله إبراهيم: النبوة في ذريتهما",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-11-nuh-isa",
+        "source": "nuh",
+        "target": "isa",
+        "entryId": "rel-11",
+        "sectionOrder": 2,
+        "title": "نبي الله نوح ونبي الله إبراهيم: النبوة في ذريتهما",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-11-ibrahim-isa",
+        "source": "ibrahim",
+        "target": "isa",
+        "entryId": "rel-11",
+        "sectionOrder": 2,
+        "title": "نبي الله نوح ونبي الله إبراهيم: النبوة في ذريتهما",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-12-adam-idris",
+        "source": "adam",
+        "target": "idris",
+        "entryId": "rel-12",
+        "sectionOrder": 2,
+        "title": "نبي الله إدريس: من ذرية نبي الله آدم وممن حُمل مع نبي الله نوح",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-12-adam-nuh",
+        "source": "adam",
+        "target": "nuh",
+        "entryId": "rel-12",
+        "sectionOrder": 2,
+        "title": "نبي الله إدريس: من ذرية نبي الله آدم وممن حُمل مع نبي الله نوح",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-12-adam-ibrahim",
+        "source": "adam",
+        "target": "ibrahim",
+        "entryId": "rel-12",
+        "sectionOrder": 2,
+        "title": "نبي الله إدريس: من ذرية نبي الله آدم وممن حُمل مع نبي الله نوح",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-12-idris-nuh",
+        "source": "idris",
+        "target": "nuh",
+        "entryId": "rel-12",
+        "sectionOrder": 2,
+        "title": "نبي الله إدريس: من ذرية نبي الله آدم وممن حُمل مع نبي الله نوح",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-12-idris-ibrahim",
+        "source": "idris",
+        "target": "ibrahim",
+        "entryId": "rel-12",
+        "sectionOrder": 2,
+        "title": "نبي الله إدريس: من ذرية نبي الله آدم وممن حُمل مع نبي الله نوح",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-12-nuh-ibrahim",
+        "source": "nuh",
+        "target": "ibrahim",
+        "entryId": "rel-12",
+        "sectionOrder": 2,
+        "title": "نبي الله إدريس: من ذرية نبي الله آدم وممن حُمل مع نبي الله نوح",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-13-nuh-hud",
+        "source": "nuh",
+        "target": "hud",
+        "entryId": "rel-13",
+        "sectionOrder": 3,
+        "title": "نبي الله هود بعد قوم نبي الله نوح",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-15-lut-shuayb",
+        "source": "lut",
+        "target": "shuayb",
+        "entryId": "rel-15",
+        "sectionOrder": 3,
+        "title": "نبي الله شعيب وقوم نبي الله لوط",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-16-nuh-ibrahim",
+        "source": "nuh",
+        "target": "ibrahim",
+        "entryId": "rel-16",
+        "sectionOrder": 3,
+        "title": "تسلسل الأقوام في الآيات",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-16-nuh-lut",
+        "source": "nuh",
+        "target": "lut",
+        "entryId": "rel-16",
+        "sectionOrder": 3,
+        "title": "تسلسل الأقوام في الآيات",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-16-nuh-shuayb",
+        "source": "nuh",
+        "target": "shuayb",
+        "entryId": "rel-16",
+        "sectionOrder": 3,
+        "title": "تسلسل الأقوام في الآيات",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-16-nuh-musa",
+        "source": "nuh",
+        "target": "musa",
+        "entryId": "rel-16",
+        "sectionOrder": 3,
+        "title": "تسلسل الأقوام في الآيات",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-16-ibrahim-lut",
+        "source": "ibrahim",
+        "target": "lut",
+        "entryId": "rel-16",
+        "sectionOrder": 3,
+        "title": "تسلسل الأقوام في الآيات",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-16-ibrahim-shuayb",
+        "source": "ibrahim",
+        "target": "shuayb",
+        "entryId": "rel-16",
+        "sectionOrder": 3,
+        "title": "تسلسل الأقوام في الآيات",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-16-ibrahim-musa",
+        "source": "ibrahim",
+        "target": "musa",
+        "entryId": "rel-16",
+        "sectionOrder": 3,
+        "title": "تسلسل الأقوام في الآيات",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-16-lut-shuayb",
+        "source": "lut",
+        "target": "shuayb",
+        "entryId": "rel-16",
+        "sectionOrder": 3,
+        "title": "تسلسل الأقوام في الآيات",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-16-lut-musa",
+        "source": "lut",
+        "target": "musa",
+        "entryId": "rel-16",
+        "sectionOrder": 3,
+        "title": "تسلسل الأقوام في الآيات",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-16-shuayb-musa",
+        "source": "shuayb",
+        "target": "musa",
+        "entryId": "rel-16",
+        "sectionOrder": 3,
+        "title": "تسلسل الأقوام في الآيات",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-17-musa-harun",
+        "source": "musa",
+        "target": "harun",
+        "entryId": "rel-17",
+        "sectionOrder": 4,
+        "title": "نبي الله هارون أخو نبي الله موسى ووزيره",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-18-musa-harun",
+        "source": "musa",
+        "target": "harun",
+        "entryId": "rel-18",
+        "sectionOrder": 4,
+        "title": "بعثهما معاً إلى فرعون",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-19-musa-harun",
+        "source": "musa",
+        "target": "harun",
+        "entryId": "rel-19",
+        "sectionOrder": 4,
+        "title": "نبي الله هارون خليفة نبي الله موسى في قومه",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-20-shuayb-musa",
+        "source": "shuayb",
+        "target": "musa",
+        "entryId": "rel-20",
+        "sectionOrder": 4,
+        "title": "نبي الله موسى ونبي الله شعيب: الرجل الشيخ في مدين",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-21-yusuf-musa",
+        "source": "yusuf",
+        "target": "musa",
+        "entryId": "rel-21",
+        "sectionOrder": 4,
+        "title": "نبي الله يوسف قبل نبي الله موسى",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-22-ibrahim-musa",
+        "source": "ibrahim",
+        "target": "musa",
+        "entryId": "rel-22",
+        "sectionOrder": 4,
+        "title": "صحف نبي الله إبراهيم ونبي الله موسى",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-23-ibrahim-yaqub",
+        "source": "ibrahim",
+        "target": "yaqub",
+        "entryId": "rel-23",
+        "sectionOrder": 4,
+        "title": "نبي الله يعقوب هو إسرائيل، ونبي الله موسى من بني إسرائيل",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-23-ibrahim-musa",
+        "source": "ibrahim",
+        "target": "musa",
+        "entryId": "rel-23",
+        "sectionOrder": 4,
+        "title": "نبي الله يعقوب هو إسرائيل، ونبي الله موسى من بني إسرائيل",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-23-yaqub-musa",
+        "source": "yaqub",
+        "target": "musa",
+        "entryId": "rel-23",
+        "sectionOrder": 4,
+        "title": "نبي الله يعقوب هو إسرائيل، ونبي الله موسى من بني إسرائيل",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-24-dawud-sulayman",
+        "source": "dawud",
+        "target": "sulayman",
+        "entryId": "rel-24",
+        "sectionOrder": 5,
+        "title": "نبي الله سليمان ابن نبي الله داود ووارثه",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-25-dawud-sulayman",
+        "source": "dawud",
+        "target": "sulayman",
+        "entryId": "rel-25",
+        "sectionOrder": 5,
+        "title": "حكمهما معاً",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-26-musa-dawud",
+        "source": "musa",
+        "target": "dawud",
+        "entryId": "rel-26",
+        "sectionOrder": 5,
+        "title": "نبي الله داود بعد نبي الله موسى في بني إسرائيل",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-28-yaqub-zakariya",
+        "source": "yaqub",
+        "target": "zakariya",
+        "entryId": "rel-28",
+        "sectionOrder": 6,
+        "title": "نبي الله يحيى ابن نبي الله زكريا",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-28-yaqub-yahya",
+        "source": "yaqub",
+        "target": "yahya",
+        "entryId": "rel-28",
+        "sectionOrder": 6,
+        "title": "نبي الله يحيى ابن نبي الله زكريا",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-28-zakariya-yahya",
+        "source": "zakariya",
+        "target": "yahya",
+        "entryId": "rel-28",
+        "sectionOrder": 6,
+        "title": "نبي الله يحيى ابن نبي الله زكريا",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-29-zakariya-yahya",
+        "source": "zakariya",
+        "target": "yahya",
+        "entryId": "rel-29",
+        "sectionOrder": 6,
+        "title": "نبي الله يحيى ونبي الله عيسى: ابنا الخالة",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-29-zakariya-isa",
+        "source": "zakariya",
+        "target": "isa",
+        "entryId": "rel-29",
+        "sectionOrder": 6,
+        "title": "نبي الله يحيى ونبي الله عيسى: ابنا الخالة",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-29-yahya-isa",
+        "source": "yahya",
+        "target": "isa",
+        "entryId": "rel-29",
+        "sectionOrder": 6,
+        "title": "نبي الله يحيى ونبي الله عيسى: ابنا الخالة",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-31-musa-isa",
+        "source": "musa",
+        "target": "isa",
+        "entryId": "rel-31",
+        "sectionOrder": 6,
+        "title": "نبي الله عيسى بعد نبي الله موسى مصدّقاً للتوراة",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-32-isa-muhammad",
+        "source": "isa",
+        "target": "muhammad",
+        "entryId": "rel-32",
+        "sectionOrder": 6,
+        "title": "نبي الله عيسى مبشّراً بـنبي الله محمد صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-33-idris-ismail",
+        "source": "idris",
+        "target": "ismail",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-idris-dhul-kifl",
+        "source": "idris",
+        "target": "dhul-kifl",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-idris-ilyas",
+        "source": "idris",
+        "target": "ilyas",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-idris-al-yasa",
+        "source": "idris",
+        "target": "al-yasa",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-idris-yunus",
+        "source": "idris",
+        "target": "yunus",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-ismail-dhul-kifl",
+        "source": "ismail",
+        "target": "dhul-kifl",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-ismail-ilyas",
+        "source": "ismail",
+        "target": "ilyas",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-ismail-al-yasa",
+        "source": "ismail",
+        "target": "al-yasa",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-ismail-yunus",
+        "source": "ismail",
+        "target": "yunus",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-dhul-kifl-ilyas",
+        "source": "dhul-kifl",
+        "target": "ilyas",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-dhul-kifl-al-yasa",
+        "source": "dhul-kifl",
+        "target": "al-yasa",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-dhul-kifl-yunus",
+        "source": "dhul-kifl",
+        "target": "yunus",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-ilyas-al-yasa",
+        "source": "ilyas",
+        "target": "al-yasa",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-ilyas-yunus",
+        "source": "ilyas",
+        "target": "yunus",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-33-al-yasa-yunus",
+        "source": "al-yasa",
+        "target": "yunus",
+        "entryId": "rel-33",
+        "sectionOrder": 7,
+        "title": "ذكرهم في قوائم الأنبياء",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-34-ibrahim-ayyub",
+        "source": "ibrahim",
+        "target": "ayyub",
+        "entryId": "rel-34",
+        "sectionOrder": 7,
+        "title": "نبي الله أيوب من ذرية نبي الله إبراهيم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-35-ilyas-al-yasa",
+        "source": "ilyas",
+        "target": "al-yasa",
+        "entryId": "rel-35",
+        "sectionOrder": 7,
+        "title": "نبي الله اليسع ونشأته على يد نبي الله إلياس",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-36-nuh-ibrahim",
+        "source": "nuh",
+        "target": "ibrahim",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-nuh-ismail",
+        "source": "nuh",
+        "target": "ismail",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-nuh-ishaq",
+        "source": "nuh",
+        "target": "ishaq",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-nuh-yaqub",
+        "source": "nuh",
+        "target": "yaqub",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-nuh-ayyub",
+        "source": "nuh",
+        "target": "ayyub",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-nuh-musa",
+        "source": "nuh",
+        "target": "musa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-nuh-harun",
+        "source": "nuh",
+        "target": "harun",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-nuh-dawud",
+        "source": "nuh",
+        "target": "dawud",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-nuh-sulayman",
+        "source": "nuh",
+        "target": "sulayman",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-nuh-yunus",
+        "source": "nuh",
+        "target": "yunus",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-nuh-isa",
+        "source": "nuh",
+        "target": "isa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-nuh-muhammad",
+        "source": "nuh",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ibrahim-ismail",
+        "source": "ibrahim",
+        "target": "ismail",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ibrahim-ishaq",
+        "source": "ibrahim",
+        "target": "ishaq",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ibrahim-yaqub",
+        "source": "ibrahim",
+        "target": "yaqub",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ibrahim-ayyub",
+        "source": "ibrahim",
+        "target": "ayyub",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ibrahim-musa",
+        "source": "ibrahim",
+        "target": "musa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ibrahim-harun",
+        "source": "ibrahim",
+        "target": "harun",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ibrahim-dawud",
+        "source": "ibrahim",
+        "target": "dawud",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ibrahim-sulayman",
+        "source": "ibrahim",
+        "target": "sulayman",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ibrahim-yunus",
+        "source": "ibrahim",
+        "target": "yunus",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ibrahim-isa",
+        "source": "ibrahim",
+        "target": "isa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ibrahim-muhammad",
+        "source": "ibrahim",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ismail-ishaq",
+        "source": "ismail",
+        "target": "ishaq",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ismail-yaqub",
+        "source": "ismail",
+        "target": "yaqub",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ismail-ayyub",
+        "source": "ismail",
+        "target": "ayyub",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ismail-musa",
+        "source": "ismail",
+        "target": "musa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ismail-harun",
+        "source": "ismail",
+        "target": "harun",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ismail-dawud",
+        "source": "ismail",
+        "target": "dawud",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ismail-sulayman",
+        "source": "ismail",
+        "target": "sulayman",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ismail-yunus",
+        "source": "ismail",
+        "target": "yunus",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ismail-isa",
+        "source": "ismail",
+        "target": "isa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ismail-muhammad",
+        "source": "ismail",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ishaq-yaqub",
+        "source": "ishaq",
+        "target": "yaqub",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ishaq-ayyub",
+        "source": "ishaq",
+        "target": "ayyub",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ishaq-musa",
+        "source": "ishaq",
+        "target": "musa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ishaq-harun",
+        "source": "ishaq",
+        "target": "harun",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ishaq-dawud",
+        "source": "ishaq",
+        "target": "dawud",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ishaq-sulayman",
+        "source": "ishaq",
+        "target": "sulayman",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ishaq-yunus",
+        "source": "ishaq",
+        "target": "yunus",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ishaq-isa",
+        "source": "ishaq",
+        "target": "isa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ishaq-muhammad",
+        "source": "ishaq",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-yaqub-ayyub",
+        "source": "yaqub",
+        "target": "ayyub",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-yaqub-musa",
+        "source": "yaqub",
+        "target": "musa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-yaqub-harun",
+        "source": "yaqub",
+        "target": "harun",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-yaqub-dawud",
+        "source": "yaqub",
+        "target": "dawud",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-yaqub-sulayman",
+        "source": "yaqub",
+        "target": "sulayman",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-yaqub-yunus",
+        "source": "yaqub",
+        "target": "yunus",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-yaqub-isa",
+        "source": "yaqub",
+        "target": "isa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-yaqub-muhammad",
+        "source": "yaqub",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ayyub-musa",
+        "source": "ayyub",
+        "target": "musa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ayyub-harun",
+        "source": "ayyub",
+        "target": "harun",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ayyub-dawud",
+        "source": "ayyub",
+        "target": "dawud",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ayyub-sulayman",
+        "source": "ayyub",
+        "target": "sulayman",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ayyub-yunus",
+        "source": "ayyub",
+        "target": "yunus",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ayyub-isa",
+        "source": "ayyub",
+        "target": "isa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-ayyub-muhammad",
+        "source": "ayyub",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-musa-harun",
+        "source": "musa",
+        "target": "harun",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-musa-dawud",
+        "source": "musa",
+        "target": "dawud",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-musa-sulayman",
+        "source": "musa",
+        "target": "sulayman",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-musa-yunus",
+        "source": "musa",
+        "target": "yunus",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-musa-isa",
+        "source": "musa",
+        "target": "isa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-musa-muhammad",
+        "source": "musa",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-harun-dawud",
+        "source": "harun",
+        "target": "dawud",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-harun-sulayman",
+        "source": "harun",
+        "target": "sulayman",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-harun-yunus",
+        "source": "harun",
+        "target": "yunus",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-harun-isa",
+        "source": "harun",
+        "target": "isa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-harun-muhammad",
+        "source": "harun",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-dawud-sulayman",
+        "source": "dawud",
+        "target": "sulayman",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-dawud-yunus",
+        "source": "dawud",
+        "target": "yunus",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-dawud-isa",
+        "source": "dawud",
+        "target": "isa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-dawud-muhammad",
+        "source": "dawud",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-sulayman-yunus",
+        "source": "sulayman",
+        "target": "yunus",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-sulayman-isa",
+        "source": "sulayman",
+        "target": "isa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-sulayman-muhammad",
+        "source": "sulayman",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-yunus-isa",
+        "source": "yunus",
+        "target": "isa",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-yunus-muhammad",
+        "source": "yunus",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-36-isa-muhammad",
+        "source": "isa",
+        "target": "muhammad",
+        "entryId": "rel-36",
+        "sectionOrder": 8,
+        "title": "وحي واحد",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-37-nuh-ibrahim",
+        "source": "nuh",
+        "target": "ibrahim",
+        "entryId": "rel-37",
+        "sectionOrder": 8,
+        "title": "الميثاق على النبيين",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-37-nuh-musa",
+        "source": "nuh",
+        "target": "musa",
+        "entryId": "rel-37",
+        "sectionOrder": 8,
+        "title": "الميثاق على النبيين",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-37-nuh-isa",
+        "source": "nuh",
+        "target": "isa",
+        "entryId": "rel-37",
+        "sectionOrder": 8,
+        "title": "الميثاق على النبيين",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-37-nuh-muhammad",
+        "source": "nuh",
+        "target": "muhammad",
+        "entryId": "rel-37",
+        "sectionOrder": 8,
+        "title": "الميثاق على النبيين",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-37-ibrahim-musa",
+        "source": "ibrahim",
+        "target": "musa",
+        "entryId": "rel-37",
+        "sectionOrder": 8,
+        "title": "الميثاق على النبيين",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-37-ibrahim-isa",
+        "source": "ibrahim",
+        "target": "isa",
+        "entryId": "rel-37",
+        "sectionOrder": 8,
+        "title": "الميثاق على النبيين",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-37-ibrahim-muhammad",
+        "source": "ibrahim",
+        "target": "muhammad",
+        "entryId": "rel-37",
+        "sectionOrder": 8,
+        "title": "الميثاق على النبيين",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-37-musa-isa",
+        "source": "musa",
+        "target": "isa",
+        "entryId": "rel-37",
+        "sectionOrder": 8,
+        "title": "الميثاق على النبيين",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-37-musa-muhammad",
+        "source": "musa",
+        "target": "muhammad",
+        "entryId": "rel-37",
+        "sectionOrder": 8,
+        "title": "الميثاق على النبيين",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-37-isa-muhammad",
+        "source": "isa",
+        "target": "muhammad",
+        "entryId": "rel-37",
+        "sectionOrder": 8,
+        "title": "الميثاق على النبيين",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ibrahim-ismail",
+        "source": "ibrahim",
+        "target": "ismail",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ibrahim-ishaq",
+        "source": "ibrahim",
+        "target": "ishaq",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ibrahim-yaqub",
+        "source": "ibrahim",
+        "target": "yaqub",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ibrahim-musa",
+        "source": "ibrahim",
+        "target": "musa",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ibrahim-isa",
+        "source": "ibrahim",
+        "target": "isa",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ismail-ishaq",
+        "source": "ismail",
+        "target": "ishaq",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ismail-yaqub",
+        "source": "ismail",
+        "target": "yaqub",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ismail-musa",
+        "source": "ismail",
+        "target": "musa",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ismail-isa",
+        "source": "ismail",
+        "target": "isa",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ishaq-yaqub",
+        "source": "ishaq",
+        "target": "yaqub",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ishaq-musa",
+        "source": "ishaq",
+        "target": "musa",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-ishaq-isa",
+        "source": "ishaq",
+        "target": "isa",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-yaqub-musa",
+        "source": "yaqub",
+        "target": "musa",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-yaqub-isa",
+        "source": "yaqub",
+        "target": "isa",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-38-musa-isa",
+        "source": "musa",
+        "target": "isa",
+        "entryId": "rel-38",
+        "sectionOrder": 8,
+        "title": "الإيمان بكل الأنبياء وعدم التفريق",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-39-nuh-lut",
+        "source": "nuh",
+        "target": "lut",
+        "entryId": "rel-39",
+        "sectionOrder": 8,
+        "title": "الاقتداء بهداهم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-39-nuh-muhammad",
+        "source": "nuh",
+        "target": "muhammad",
+        "entryId": "rel-39",
+        "sectionOrder": 8,
+        "title": "الاقتداء بهداهم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-39-lut-muhammad",
+        "source": "lut",
+        "target": "muhammad",
+        "entryId": "rel-39",
+        "sectionOrder": 8,
+        "title": "الاقتداء بهداهم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-40-ibrahim-yaqub",
+        "source": "ibrahim",
+        "target": "yaqub",
+        "entryId": "rel-40",
+        "sectionOrder": 8,
+        "title": "ملة نبي الله إبراهيم",
+        "basis": "quran",
+        "basisLabel": "الصلة مذكورة في الآيات"
+      },
+      {
+        "id": "rel-41-ibrahim-ismail",
+        "source": "ibrahim",
+        "target": "ismail",
+        "entryId": "rel-41",
+        "sectionOrder": 8,
+        "title": "نبي الله محمد صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ من ذرية نبي الله إبراهيم",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-41-ibrahim-muhammad",
+        "source": "ibrahim",
+        "target": "muhammad",
+        "entryId": "rel-41",
+        "sectionOrder": 8,
+        "title": "نبي الله محمد صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ من ذرية نبي الله إبراهيم",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      },
+      {
+        "id": "rel-41-ismail-muhammad",
+        "source": "ismail",
+        "target": "muhammad",
+        "entryId": "rel-41",
+        "sectionOrder": 8,
+        "title": "نبي الله محمد صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ من ذرية نبي الله إبراهيم",
+        "basis": "tafsir",
+        "basisLabel": "الصلة من التفسير"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1057 @@
+{
+  "title": "الأنبياء والرسل المذكورون في القرآن",
+  "subtitle": "25 اسماً بالنص الصريح",
+  "intro": "حصر بأسماء الأنبياء والرسل عليهم السلام والتي وردت صراحة في القرآن الكريم، وعدد مرات ذكر كل نبي، والسور التي ورد فيها.",
+  "sourceId": "bqfkpm1rfi2t",
+  "sourceUrl": "https://files.instinct.com/bqfkpm1rfi2t",
+  "methodology": {
+    "heading": "المصدر والمنهج",
+    "facts": [
+      {
+        "label": "المصدر",
+        "value": "Quran.com (واجهة api.quran.com بالرسم العثماني) لجميع أقسام وموضوعات الموسوعة."
+      },
+      {
+        "label": "أولو العزم",
+        "value": "وردوا في الأحقاف 35 «فاصبر كما صبر أولو العزم من الرسل»، فهم من الرسل بنص الآية. والأشهر عند العلماء أنهم خمسة: نوح وإبراهيم وموسى وعيسى ومحمد صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وهم المذكورون بأسمائهم في الأحزاب 7. المصدر: دار الإفتاء المصرية، «من هم أولو العزم من الرسل؟» (تنقل عن تفسير ابن كثير والقرطبي)، وقد اختلف العلماء في تحديدهم"
+      },
+      {
+        "label": "طريقة العد",
+        "value": "مسح آلي لكل آيات المصحف (6236 آية)، والعدد هو مرات ورود الاسم بكل صيغه ومعه حروف العطف والنداء"
+      }
+    ]
+  },
+  "honorificNote": {
+    "heading": "لقب الأسماء",
+    "title": "توقير أسماء الأنبياء والرسل",
+    "text": "يُذكر كل نبي بلقب «نبي الله» تعظيماً وتوقيراً لما اختصّهم الله به من النبوة والاصطفاء، مع تمييز أولي العزم الخمسة بشارة «من أولي العزم، ورسول»."
+  },
+  "caveats": {
+    "heading": "تنبيهات",
+    "title": "حدود هذا الحصر",
+    "text": "عمود «الوصف الصريح» يقتصر على الآيات التي فيها الاسم نفسه ووصفه بنبي أو رسول أو مرسل. وقد يوصف نبي بذلك في آية أخرى لا يرد فيها اسمه، فعبارة «لم يُحصَ» تعني أن آلية البحث لم تجد، لا أن الوصف غير وارد. ولم يُدرج في الحصر إلا الأسماء الصريحة المجمع على نبوتها."
+  },
+  "prophets": [
+    {
+      "slug": "adam",
+      "indexOrder": 1,
+      "chronologicalOrder": 1,
+      "nameAr": "آدم",
+      "displayTitle": "نبي الله آدم",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "25 مرة في 9 سورة",
+      "mentionCount": 25,
+      "surahCount": 9,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "البقرة",
+        "آل عمران",
+        "المائدة",
+        "الأعراف",
+        "الإسراء",
+        "الكهف",
+        "مريم",
+        "طه",
+        "يس"
+      ],
+      "surahNumbers": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        18,
+        19,
+        20,
+        36
+      ],
+      "storyStats": {
+        "stagesCount": 7,
+        "versesCount": 82,
+        "passagesCount": 21,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "idris",
+      "indexOrder": 2,
+      "chronologicalOrder": 2,
+      "nameAr": "إدريس",
+      "displayTitle": "نبي الله إدريس",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "2 مرة في 2 سورة",
+      "mentionCount": 2,
+      "surahCount": 2,
+      "explicitDescription": "نبي (19:56)",
+      "surahNames": [
+        "مريم",
+        "الأنبياء"
+      ],
+      "surahNumbers": [
+        19,
+        21
+      ],
+      "storyStats": {
+        "stagesCount": 2,
+        "versesCount": 4,
+        "passagesCount": 2,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "nuh",
+      "indexOrder": 3,
+      "chronologicalOrder": 3,
+      "nameAr": "نوح",
+      "displayTitle": "نبي الله نوح",
+      "isUluAlAzm": true,
+      "azmLabel": "من أولي العزم، ورسول",
+      "countLabel": "43 مرة في 28 سورة",
+      "mentionCount": 43,
+      "surahCount": 28,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "آل عمران",
+        "النساء",
+        "الأنعام",
+        "الأعراف",
+        "التوبة",
+        "يونس",
+        "هود",
+        "ابراهيم",
+        "الإسراء",
+        "مريم",
+        "الأنبياء",
+        "الحج",
+        "المؤمنون",
+        "الفرقان",
+        "الشعراء",
+        "العنكبوت",
+        "الأحزاب",
+        "الصافات",
+        "ص",
+        "غافر",
+        "الشورى",
+        "ق",
+        "الذاريات",
+        "النجم",
+        "القمر",
+        "الحديد",
+        "التحريم",
+        "نوح"
+      ],
+      "surahNumbers": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        14,
+        17,
+        19,
+        21,
+        22,
+        23,
+        25,
+        26,
+        29,
+        33,
+        37,
+        38,
+        40,
+        42,
+        50,
+        51,
+        53,
+        54,
+        57,
+        66,
+        71
+      ],
+      "storyStats": {
+        "stagesCount": 8,
+        "versesCount": 131,
+        "passagesCount": 52,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "hud",
+      "indexOrder": 4,
+      "chronologicalOrder": 4,
+      "nameAr": "هود",
+      "displayTitle": "نبي الله هود",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "7 مرة في 3 سورة",
+      "mentionCount": 7,
+      "surahCount": 3,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "الأعراف",
+        "هود",
+        "الشعراء"
+      ],
+      "surahNumbers": [
+        7,
+        11,
+        26
+      ],
+      "storyStats": {
+        "stagesCount": 4,
+        "versesCount": 66,
+        "passagesCount": 21,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "salih",
+      "indexOrder": 5,
+      "chronologicalOrder": 5,
+      "nameAr": "صالح",
+      "displayTitle": "نبي الله صالح",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "9 مرة في 4 سورة",
+      "mentionCount": 9,
+      "surahCount": 4,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "الأعراف",
+        "هود",
+        "الشعراء",
+        "النمل"
+      ],
+      "surahNumbers": [
+        7,
+        11,
+        26,
+        27
+      ],
+      "storyStats": {
+        "stagesCount": 5,
+        "versesCount": 66,
+        "passagesCount": 23,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "ibrahim",
+      "indexOrder": 6,
+      "chronologicalOrder": 6,
+      "nameAr": "إبراهيم",
+      "displayTitle": "نبي الله إبراهيم",
+      "isUluAlAzm": true,
+      "azmLabel": "من أولي العزم، ورسول",
+      "countLabel": "69 مرة في 25 سورة",
+      "mentionCount": 69,
+      "surahCount": 25,
+      "explicitDescription": "نبي (19:41)",
+      "surahNames": [
+        "البقرة",
+        "آل عمران",
+        "النساء",
+        "الأنعام",
+        "التوبة",
+        "هود",
+        "يوسف",
+        "ابراهيم",
+        "الحجر",
+        "النحل",
+        "مريم",
+        "الأنبياء",
+        "الحج",
+        "الشعراء",
+        "العنكبوت",
+        "الأحزاب",
+        "الصافات",
+        "ص",
+        "الشورى",
+        "الزخرف",
+        "الذاريات",
+        "النجم",
+        "الحديد",
+        "الممتحنة",
+        "الأعلى"
+      ],
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        6,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        19,
+        21,
+        22,
+        26,
+        29,
+        33,
+        37,
+        38,
+        42,
+        43,
+        51,
+        53,
+        57,
+        60,
+        87
+      ],
+      "storyStats": {
+        "stagesCount": 12,
+        "versesCount": 222,
+        "passagesCount": 52,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "lut",
+      "indexOrder": 7,
+      "chronologicalOrder": 7,
+      "nameAr": "لوط",
+      "displayTitle": "نبي الله لوط",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "27 مرة في 14 سورة",
+      "mentionCount": 27,
+      "surahCount": 14,
+      "explicitDescription": "من المرسلين (37:133)",
+      "surahNames": [
+        "الأنعام",
+        "الأعراف",
+        "هود",
+        "الحجر",
+        "الأنبياء",
+        "الحج",
+        "الشعراء",
+        "النمل",
+        "العنكبوت",
+        "الصافات",
+        "ص",
+        "ق",
+        "القمر",
+        "التحريم"
+      ],
+      "surahNumbers": [
+        6,
+        7,
+        11,
+        15,
+        21,
+        22,
+        26,
+        27,
+        29,
+        37,
+        38,
+        50,
+        54,
+        66
+      ],
+      "storyStats": {
+        "stagesCount": 5,
+        "versesCount": 95,
+        "passagesCount": 31,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "ismail",
+      "indexOrder": 8,
+      "chronologicalOrder": 8,
+      "nameAr": "إسماعيل",
+      "displayTitle": "نبي الله إسماعيل",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "12 مرة في 8 سورة",
+      "mentionCount": 12,
+      "surahCount": 8,
+      "explicitDescription": "رسول نبي (19:54)",
+      "surahNames": [
+        "البقرة",
+        "آل عمران",
+        "النساء",
+        "الأنعام",
+        "ابراهيم",
+        "مريم",
+        "الأنبياء",
+        "ص"
+      ],
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        6,
+        14,
+        19,
+        21,
+        38
+      ],
+      "storyStats": {
+        "stagesCount": 5,
+        "versesCount": 24,
+        "passagesCount": 11,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "ishaq",
+      "indexOrder": 9,
+      "chronologicalOrder": 9,
+      "nameAr": "إسحاق",
+      "displayTitle": "نبي الله إسحاق",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "17 مرة في 12 سورة",
+      "mentionCount": 17,
+      "surahCount": 12,
+      "explicitDescription": "نبي (19:49)",
+      "surahNames": [
+        "البقرة",
+        "آل عمران",
+        "النساء",
+        "الأنعام",
+        "هود",
+        "يوسف",
+        "ابراهيم",
+        "مريم",
+        "الأنبياء",
+        "العنكبوت",
+        "الصافات",
+        "ص"
+      ],
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        6,
+        11,
+        12,
+        14,
+        19,
+        21,
+        29,
+        37,
+        38
+      ],
+      "storyStats": {
+        "stagesCount": 5,
+        "versesCount": 36,
+        "passagesCount": 17,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "yaqub",
+      "indexOrder": 10,
+      "chronologicalOrder": 10,
+      "nameAr": "يعقوب",
+      "displayTitle": "نبي الله يعقوب",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "16 مرة في 10 سورة",
+      "mentionCount": 16,
+      "surahCount": 10,
+      "explicitDescription": "نبي (19:49)",
+      "surahNames": [
+        "البقرة",
+        "آل عمران",
+        "النساء",
+        "الأنعام",
+        "هود",
+        "يوسف",
+        "مريم",
+        "الأنبياء",
+        "العنكبوت",
+        "ص"
+      ],
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        6,
+        11,
+        12,
+        19,
+        21,
+        29,
+        38
+      ],
+      "storyStats": {
+        "stagesCount": 7,
+        "versesCount": 54,
+        "passagesCount": 18,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "yusuf",
+      "indexOrder": 11,
+      "chronologicalOrder": 11,
+      "nameAr": "يوسف",
+      "displayTitle": "نبي الله يوسف",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "27 مرة في 3 سورة",
+      "mentionCount": 27,
+      "surahCount": 3,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "الأنعام",
+        "يوسف",
+        "غافر"
+      ],
+      "surahNumbers": [
+        6,
+        12,
+        40
+      ],
+      "storyStats": {
+        "stagesCount": 14,
+        "versesCount": 113,
+        "passagesCount": 15,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "ayyub",
+      "indexOrder": 12,
+      "chronologicalOrder": 12,
+      "nameAr": "أيوب",
+      "displayTitle": "نبي الله أيوب",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "4 مرة في 4 سورة",
+      "mentionCount": 4,
+      "surahCount": 4,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "النساء",
+        "الأنعام",
+        "الأنبياء",
+        "ص"
+      ],
+      "surahNumbers": [
+        4,
+        6,
+        21,
+        38
+      ],
+      "storyStats": {
+        "stagesCount": 3,
+        "versesCount": 8,
+        "passagesCount": 6,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "shuayb",
+      "indexOrder": 13,
+      "chronologicalOrder": 13,
+      "nameAr": "شعيب",
+      "displayTitle": "نبي الله شعيب",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "11 مرة في 4 سورة",
+      "mentionCount": 11,
+      "surahCount": 4,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "الأعراف",
+        "هود",
+        "الشعراء",
+        "العنكبوت"
+      ],
+      "surahNumbers": [
+        7,
+        11,
+        26,
+        29
+      ],
+      "storyStats": {
+        "stagesCount": 3,
+        "versesCount": 41,
+        "passagesCount": 12,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "musa",
+      "indexOrder": 14,
+      "chronologicalOrder": 14,
+      "nameAr": "موسى",
+      "displayTitle": "نبي الله موسى",
+      "isUluAlAzm": true,
+      "azmLabel": "من أولي العزم، ورسول",
+      "countLabel": "136 مرة في 34 سورة",
+      "mentionCount": 136,
+      "surahCount": 34,
+      "explicitDescription": "رسول نبي (19:51)",
+      "surahNames": [
+        "البقرة",
+        "آل عمران",
+        "النساء",
+        "المائدة",
+        "الأنعام",
+        "الأعراف",
+        "يونس",
+        "هود",
+        "ابراهيم",
+        "الإسراء",
+        "الكهف",
+        "مريم",
+        "طه",
+        "الأنبياء",
+        "الحج",
+        "المؤمنون",
+        "الفرقان",
+        "الشعراء",
+        "النمل",
+        "القصص",
+        "العنكبوت",
+        "السجدة",
+        "الأحزاب",
+        "الصافات",
+        "غافر",
+        "فصلت",
+        "الشورى",
+        "الزخرف",
+        "الأحقاف",
+        "الذاريات",
+        "النجم",
+        "الصف",
+        "النازعات",
+        "الأعلى"
+      ],
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        14,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        32,
+        33,
+        37,
+        40,
+        41,
+        42,
+        43,
+        46,
+        51,
+        53,
+        61,
+        79,
+        87
+      ],
+      "storyStats": {
+        "stagesCount": 17,
+        "versesCount": 461,
+        "passagesCount": 94,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "harun",
+      "indexOrder": 15,
+      "chronologicalOrder": 15,
+      "nameAr": "هارون",
+      "displayTitle": "نبي الله هارون",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "20 مرة في 13 سورة",
+      "mentionCount": 20,
+      "surahCount": 13,
+      "explicitDescription": "نبي (19:53)",
+      "surahNames": [
+        "البقرة",
+        "النساء",
+        "الأنعام",
+        "الأعراف",
+        "يونس",
+        "مريم",
+        "طه",
+        "الأنبياء",
+        "المؤمنون",
+        "الفرقان",
+        "الشعراء",
+        "القصص",
+        "الصافات"
+      ],
+      "surahNumbers": [
+        2,
+        4,
+        6,
+        7,
+        10,
+        19,
+        20,
+        21,
+        23,
+        25,
+        26,
+        28,
+        37
+      ],
+      "storyStats": {
+        "stagesCount": 6,
+        "versesCount": 69,
+        "passagesCount": 19,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "dawud",
+      "indexOrder": 16,
+      "chronologicalOrder": 17,
+      "nameAr": "داود",
+      "displayTitle": "نبي الله داود",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "16 مرة في 9 سورة",
+      "mentionCount": 16,
+      "surahCount": 9,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "البقرة",
+        "النساء",
+        "المائدة",
+        "الأنعام",
+        "الإسراء",
+        "الأنبياء",
+        "النمل",
+        "سبإ",
+        "ص"
+      ],
+      "surahNumbers": [
+        2,
+        4,
+        5,
+        6,
+        17,
+        21,
+        27,
+        34,
+        38
+      ],
+      "storyStats": {
+        "stagesCount": 7,
+        "versesCount": 30,
+        "passagesCount": 16,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "sulayman",
+      "indexOrder": 17,
+      "chronologicalOrder": 18,
+      "nameAr": "سليمان",
+      "displayTitle": "نبي الله سليمان",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "17 مرة في 7 سورة",
+      "mentionCount": 17,
+      "surahCount": 7,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "البقرة",
+        "النساء",
+        "الأنعام",
+        "الأنبياء",
+        "النمل",
+        "سبإ",
+        "ص"
+      ],
+      "surahNumbers": [
+        2,
+        4,
+        6,
+        21,
+        27,
+        34,
+        38
+      ],
+      "storyStats": {
+        "stagesCount": 7,
+        "versesCount": 51,
+        "passagesCount": 13,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "ilyas",
+      "indexOrder": 18,
+      "chronologicalOrder": 19,
+      "nameAr": "إلياس",
+      "displayTitle": "نبي الله إلياس",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "2 مرة في 2 سورة",
+      "mentionCount": 2,
+      "surahCount": 2,
+      "explicitDescription": "من المرسلين (37:123)",
+      "surahNames": [
+        "الأنعام",
+        "الصافات"
+      ],
+      "surahNumbers": [
+        6,
+        37
+      ],
+      "storyStats": {
+        "stagesCount": 2,
+        "versesCount": 11,
+        "passagesCount": 2,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "al-yasa",
+      "indexOrder": 19,
+      "chronologicalOrder": 20,
+      "nameAr": "اليسع",
+      "displayTitle": "نبي الله اليسع",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "2 مرة في 2 سورة",
+      "mentionCount": 2,
+      "surahCount": 2,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "الأنعام",
+        "ص"
+      ],
+      "surahNumbers": [
+        6,
+        38
+      ],
+      "storyStats": {
+        "stagesCount": 2,
+        "versesCount": 6,
+        "passagesCount": 2,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "yunus",
+      "indexOrder": 20,
+      "chronologicalOrder": 21,
+      "nameAr": "يونس",
+      "displayTitle": "نبي الله يونس",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "4 مرة في 4 سورة",
+      "mentionCount": 4,
+      "surahCount": 4,
+      "explicitDescription": "من المرسلين (37:139)",
+      "surahNames": [
+        "النساء",
+        "الأنعام",
+        "يونس",
+        "الصافات"
+      ],
+      "surahNumbers": [
+        4,
+        6,
+        10,
+        37
+      ],
+      "storyStats": {
+        "stagesCount": 4,
+        "versesCount": 18,
+        "passagesCount": 8,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "dhul-kifl",
+      "indexOrder": 21,
+      "chronologicalOrder": 16,
+      "nameAr": "ذو الكفل",
+      "displayTitle": "نبي الله ذو الكفل",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "2 مرة في 2 سورة",
+      "mentionCount": 2,
+      "surahCount": 2,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "الأنبياء",
+        "ص"
+      ],
+      "surahNumbers": [
+        21,
+        38
+      ],
+      "storyStats": {
+        "stagesCount": 2,
+        "versesCount": 7,
+        "passagesCount": 2,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "zakariya",
+      "indexOrder": 22,
+      "chronologicalOrder": 22,
+      "nameAr": "زكريا",
+      "displayTitle": "نبي الله زكريا",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "7 مرة في 4 سورة",
+      "mentionCount": 7,
+      "surahCount": 4,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "آل عمران",
+        "الأنعام",
+        "مريم",
+        "الأنبياء"
+      ],
+      "surahNumbers": [
+        3,
+        6,
+        19,
+        21
+      ],
+      "storyStats": {
+        "stagesCount": 3,
+        "versesCount": 18,
+        "passagesCount": 7,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "yahya",
+      "indexOrder": 23,
+      "chronologicalOrder": 23,
+      "nameAr": "يحيى",
+      "displayTitle": "نبي الله يحيى",
+      "isUluAlAzm": false,
+      "azmLabel": null,
+      "countLabel": "5 مرة في 4 سورة",
+      "mentionCount": 5,
+      "surahCount": 4,
+      "explicitDescription": "لم يُحصَ في آية الاسم",
+      "surahNames": [
+        "آل عمران",
+        "الأنعام",
+        "مريم",
+        "الأنبياء"
+      ],
+      "surahNumbers": [
+        3,
+        6,
+        19,
+        21
+      ],
+      "storyStats": {
+        "stagesCount": 3,
+        "versesCount": 10,
+        "passagesCount": 5,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "isa",
+      "indexOrder": 24,
+      "chronologicalOrder": 24,
+      "nameAr": "عيسى",
+      "displayTitle": "نبي الله عيسى",
+      "isUluAlAzm": true,
+      "azmLabel": "من أولي العزم، ورسول",
+      "countLabel": "25 مرة في 11 سورة",
+      "mentionCount": 25,
+      "surahCount": 11,
+      "explicitDescription": "رسول (61:6)",
+      "surahNames": [
+        "البقرة",
+        "آل عمران",
+        "النساء",
+        "المائدة",
+        "الأنعام",
+        "مريم",
+        "الأحزاب",
+        "الشورى",
+        "الزخرف",
+        "الحديد",
+        "الصف"
+      ],
+      "surahNumbers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        19,
+        33,
+        42,
+        43,
+        57,
+        61
+      ],
+      "storyStats": {
+        "stagesCount": 9,
+        "versesCount": 101,
+        "passagesCount": 35,
+        "companionTracksCount": 0
+      }
+    },
+    {
+      "slug": "muhammad",
+      "indexOrder": 25,
+      "chronologicalOrder": 25,
+      "nameAr": "محمد",
+      "displayTitle": "نبي الله محمد صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+      "isUluAlAzm": true,
+      "azmLabel": "من أولي العزم، ورسول",
+      "countLabel": "5 مرة في 5 سورة",
+      "mentionCount": 5,
+      "surahCount": 5,
+      "explicitDescription": "رسول (48:29) وخاتم النبيين (33:40)",
+      "surahNames": [
+        "آل عمران",
+        "الأحزاب",
+        "محمد",
+        "الفتح",
+        "الصف"
+      ],
+      "surahNumbers": [
+        3,
+        33,
+        47,
+        48,
+        61
+      ],
+      "storyStats": {
+        "stagesCount": 15,
+        "versesCount": 82,
+        "passagesCount": 22,
+        "companionTracksCount": 1
+      }
+    }
+  ]
+}

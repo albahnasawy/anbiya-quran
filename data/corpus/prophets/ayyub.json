@@ -1,0 +1,202 @@
+{
+  "slug": "ayyub",
+  "trackId": "chronological",
+  "prophetNameAr": "أيوب",
+  "title": "قصة نبي الله أيوب بالترتيب الزمني",
+  "subtitle": "3 مرحلة، 8 آية",
+  "intro": "قصة نبي الله أيوب مرتبة على تسلسل أحداثها لا على ترتيب المصحف: من ندائه ربه إلى كشف الضر ورد أهله.",
+  "sourceId": "urvxcrydpwv0",
+  "sourceUrl": "https://files.instinct.com/urvxcrydpwv0",
+  "declaredStats": {
+    "rows": [
+      {
+        "label": "المراحل",
+        "value": "3 مرحلة بالترتيب"
+      },
+      {
+        "label": "الآيات",
+        "value": "8 آية في 6 مواضع"
+      },
+      {
+        "label": "الترتيب",
+        "value": "تسلسل الأحداث"
+      },
+      {
+        "label": "المصدر",
+        "value": "Quran.com"
+      }
+    ],
+    "stagesCount": 3,
+    "versesCount": 8,
+    "passagesCount": 6
+  },
+  "methodologyHeading": "كيف رتبت المراحل",
+  "methodologyText": "الترتيب هنا اجتهاد للعرض، وليس ترتيباً قرآنياً؛ ترتيب المصحف هو الأصل. بُني الترتيب على ما تدل عليه الآيات نفسها: صيغ التعقيب في النص مثل «ثم» و«فلما»، وتطابق القصة الواحدة في السور المختلفة. وحيث لا يحدد النص الترتيب، وُضعت المرحلة في موضعها من سياق القصة. الآيات التي لا تحكي واقعة بل تذكر نبي الله أيوب أو تثني عليه جُمعت في آخر القسم. ذكره في القرآن قليل المواضع، فالملف قصير بحسب ما ورد، دون زيادة على ما ورد في النص القرآني.",
+  "timeline": [
+    {
+      "order": 1,
+      "title": "نداء نبي الله أيوب ربه",
+      "verseCountLabel": "آيتان",
+      "verseCount": null
+    },
+    {
+      "order": 2,
+      "title": "الاستجابة وكشف الضر",
+      "verseCountLabel": "4 آيات",
+      "verseCount": 4
+    },
+    {
+      "order": 3,
+      "title": "ذكر نبي الله أيوب في أنبياء آخرين",
+      "verseCountLabel": "آيتان",
+      "verseCount": null
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage-1",
+      "order": 1,
+      "rawTitle": "1. نداء نبي الله أيوب ربه",
+      "title": "نداء نبي الله أيوب ربه",
+      "versesCount": 2,
+      "passages": [
+        {
+          "id": "ayyub-stage-1-p1",
+          "surahNumber": 21,
+          "surahName": "الأنبياء",
+          "ayahRangeLabel": "الآية 83",
+          "ayahStart": 83,
+          "ayahEnd": 83,
+          "verses": [
+            {
+              "surahNumber": 21,
+              "surahName": "الأنبياء",
+              "ayahNumber": 83,
+              "verseKey": "21:83",
+              "textUthmani": "۞ وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ"
+            }
+          ]
+        },
+        {
+          "id": "ayyub-stage-1-p2",
+          "surahNumber": 38,
+          "surahName": "ص",
+          "ayahRangeLabel": "الآية 41",
+          "ayahStart": 41,
+          "ayahEnd": 41,
+          "verses": [
+            {
+              "surahNumber": 38,
+              "surahName": "ص",
+              "ayahNumber": 41,
+              "verseKey": "38:41",
+              "textUthmani": "وَٱذْكُرْ عَبْدَنَآ أَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلشَّيْطَـٰنُ بِنُصْبٍ وَعَذَابٍ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "order": 2,
+      "rawTitle": "2. الاستجابة وكشف الضر",
+      "title": "الاستجابة وكشف الضر",
+      "versesCount": 4,
+      "passages": [
+        {
+          "id": "ayyub-stage-2-p1",
+          "surahNumber": 21,
+          "surahName": "الأنبياء",
+          "ayahRangeLabel": "الآية 84",
+          "ayahStart": 84,
+          "ayahEnd": 84,
+          "verses": [
+            {
+              "surahNumber": 21,
+              "surahName": "الأنبياء",
+              "ayahNumber": 84,
+              "verseKey": "21:84",
+              "textUthmani": "فَٱسْتَجَبْنَا لَهُۥ فَكَشَفْنَا مَا بِهِۦ مِن ضُرٍّ ۖ وَءَاتَيْنَـٰهُ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنْ عِندِنَا وَذِكْرَىٰ لِلْعَـٰبِدِينَ"
+            }
+          ]
+        },
+        {
+          "id": "ayyub-stage-2-p2",
+          "surahNumber": 38,
+          "surahName": "ص",
+          "ayahRangeLabel": "من الآية 42 إلى 44",
+          "ayahStart": 42,
+          "ayahEnd": 44,
+          "verses": [
+            {
+              "surahNumber": 38,
+              "surahName": "ص",
+              "ayahNumber": 42,
+              "verseKey": "38:42",
+              "textUthmani": "ٱرْكُضْ بِرِجْلِكَ ۖ هَـٰذَا مُغْتَسَلٌۢ بَارِدٌ وَشَرَابٌ"
+            },
+            {
+              "surahNumber": 38,
+              "surahName": "ص",
+              "ayahNumber": 43,
+              "verseKey": "38:43",
+              "textUthmani": "وَوَهَبْنَا لَهُۥٓ أَهْلَهُۥ وَمِثْلَهُم مَّعَهُمْ رَحْمَةً مِّنَّا وَذِكْرَىٰ لِأُو۟لِى ٱلْأَلْبَـٰبِ"
+            },
+            {
+              "surahNumber": 38,
+              "surahName": "ص",
+              "ayahNumber": 44,
+              "verseKey": "38:44",
+              "textUthmani": "وَخُذْ بِيَدِكَ ضِغْثًا فَٱضْرِب بِّهِۦ وَلَا تَحْنَثْ ۗ إِنَّا وَجَدْنَـٰهُ صَابِرًا ۚ نِّعْمَ ٱلْعَبْدُ ۖ إِنَّهُۥٓ أَوَّابٌ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "order": 3,
+      "rawTitle": "3. ذكر نبي الله أيوب في أنبياء آخرين",
+      "title": "ذكر نبي الله أيوب في أنبياء آخرين",
+      "versesCount": 2,
+      "passages": [
+        {
+          "id": "ayyub-stage-3-p1",
+          "surahNumber": 4,
+          "surahName": "النساء",
+          "ayahRangeLabel": "الآية 163",
+          "ayahStart": 163,
+          "ayahEnd": 163,
+          "verses": [
+            {
+              "surahNumber": 4,
+              "surahName": "النساء",
+              "ayahNumber": 163,
+              "verseKey": "4:163",
+              "textUthmani": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍ وَٱلنَّبِيِّـۧنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَـٰرُونَ وَسُلَيْمَـٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًا"
+            }
+          ]
+        },
+        {
+          "id": "ayyub-stage-3-p2",
+          "surahNumber": 6,
+          "surahName": "الأنعام",
+          "ayahRangeLabel": "الآية 84",
+          "ayahStart": 84,
+          "ayahEnd": 84,
+          "verses": [
+            {
+              "surahNumber": 6,
+              "surahName": "الأنعام",
+              "ayahNumber": 84,
+              "verseKey": "6:84",
+              "textUthmani": "وَوَهَبْنَا لَهُۥٓ إِسْحَـٰقَ وَيَعْقُوبَ ۚ كُلًّا هَدَيْنَا ۚ وَنُوحًا هَدَيْنَا مِن قَبْلُ ۖ وَمِن ذُرِّيَّتِهِۦ دَاوُۥدَ وَسُلَيْمَـٰنَ وَأَيُّوبَ وَيُوسُفَ وَمُوسَىٰ وَهَـٰرُونَ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "closingNote": "جُمع النص من واجهة Quran.com بالرسم العثماني في 5 ديسمبر 2026. النص لم يتغير، والترتيب الزمني ترتيب اجتهادي للعرض.",
+  "companionTracks": []
+}
