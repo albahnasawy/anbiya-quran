@@ -106,7 +106,7 @@ export function Navbar({ locale, messages }: NavbarProps) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-xl px-2 py-1.5 text-xs font-medium transition-colors 2xl:px-2.5 2xl:text-[13px] ${
+                  className={`inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-xl px-2 py-1.5 text-xs font-medium transition-colors ${
                     active
                       ? "bg-[var(--accent)] text-[var(--accent-ink)]"
                       : "text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)]/70 hover:text-[var(--ink)]"
@@ -129,9 +129,6 @@ export function Navbar({ locale, messages }: NavbarProps) {
             >
               <Search className="h-3.5 w-3.5 shrink-0 text-[var(--accent)]" />
               <span className="hidden sm:inline">{messages.nav.search}</span>
-              <kbd className="hidden rounded border border-[var(--border)] px-1 text-[10px] opacity-75 2xl:inline">
-                {messages.nav.searchShortcut}
-              </kbd>
             </button>
 
             {/* Theme switcher */}
