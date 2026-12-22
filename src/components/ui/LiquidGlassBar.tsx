@@ -76,7 +76,7 @@ export function LiquidGlassBar({
   return (
     <div
       ref={containerRef}
-      className={`relative overflow-hidden ${className}`}
+      className={`relative ${className}`}
       style={{
         borderRadius: `${radius}px`,
         border: "1px solid var(--glass-border)",
@@ -116,7 +116,7 @@ export function LiquidGlassBar({
 
       {/* Layer 0: Refraction + Frosted Backdrop */}
       <div
-        className="liquid-glass-refract pointer-events-none absolute inset-0"
+        className="liquid-glass-refract pointer-events-none absolute inset-0 overflow-hidden"
         style={{
           borderRadius: "inherit",
           backdropFilter: backdropValue,

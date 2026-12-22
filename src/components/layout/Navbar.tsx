@@ -1,10 +1,12 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   BookMarked,
+  Check,
+  ChevronDown,
   Compass,
   GitBranch,
   Globe,
@@ -33,6 +35,26 @@ export function Navbar({ locale, messages }: NavbarProps) {
   const pathname = usePathname() || `/${locale}`;
   const { state, setTheme, setSearchOpen, isReadingMode } = useApp();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [langOpen, setLangOpen] = useState(false);
+  const langMenuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!langOpen) return;
+    function handleOutside(e: MouseEvent) {
+      if (langMenuRef.current && !langMenuRef.current.contains(e.target as Node)) {
+        setLangOpen(false);
+      }
+    }
+    function handleEsc(e: KeyboardEvent) {
+      if (e.key === "Escape") setLangOpen(false);
+    }
+    document.addEventListener("mousedown", handleOutside);
+    document.addEventListener("keydown", handleEsc);
+    return () => {
+      document.removeEventListener("mousedown", handleOutside);
+      document.removeEventListener("keydown", handleEsc);
+    };
+  }, [langOpen]);
 
   if (isReadingMode) {
     return null;
@@ -160,24 +182,73 @@ export function Navbar({ locale, messages }: NavbarProps) {
               })}
             </div>
 
-            {/* Language switcher */}
-            <div className="relative flex shrink-0 items-center">
-              <Globe className="pointer-events-none absolute start-2.5 h-3.5 w-3.5 text-[var(--accent)]" />
-              <select
+            {/* Custom Language Dropdown */}
+            <div ref={langMenuRef} className="relative flex shrink-0 items-center">
+              <button
+                type="button"
                 aria-label="Language"
-                value={locale}
-                onChange={(e) => {
-                  const target = e.target.value as Locale;
-                  window.location.href = buildLocaleHref(target);
-                }}
-                className="w-[92px] cursor-pointer appearance-none truncate rounded-xl border border-[var(--border)] bg-[var(--surface)]/80 py-1.5 ps-7 pe-2.5 text-xs font-medium text-[var(--ink)] outline-none transition-colors hover:border-[var(--accent)] sm:w-auto sm:min-w-[96px] sm:pe-3"
+                aria-haspopup="listbox"
+                aria-expanded={langOpen}
+                onClick={() => setLangOpen((prev) => !prev)}
+                className="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)]/85 px-2.5 py-1.5 text-xs font-semibold text-[var(--ink)] transition-colors hover:border-[var(--accent)] sm:min-h-[34px] sm:px-3"
+                style={{ fontFamily: "var(--font-arabic), var(--font-latin), system-ui, sans-serif" }}
               >
-                {LOCALES.map((loc) => (
-                  <option key={loc} value={loc}>
-                    {LOCALE_META[loc].nativeName}
-                  </option>
-                ))}
-              </select>
+                <Globe className="h-3.5 w-3.5 shrink-0 text-[var(--accent)]" />
+                <span className="max-w-[74px] truncate sm:max-w-none">
+                  {LOCALE_META[locale].nativeName}
+                </span>
+                <ChevronDown
+                  className={`h-3.5 w-3.5 shrink-0 text-[var(--ink-muted)] transition-transform duration-150 ${
+                    langOpen ? "rotate-180 text-[var(--accent)]" : ""
+                  }`}
+                />
+              </button>
+
+              {langOpen && (
+                <div
+                  role="listbox"
+                  aria-label="Select language"
+                  className="editorial-card absolute end-0 top-full z-50 mt-2 w-48 overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-1.5 shadow-xl"
+                  style={{ fontFamily: "var(--font-arabic), var(--font-latin), system-ui, sans-serif" }}
+                >
+                  {LOCALES.map((loc) => {
+                    const active = loc === locale;
+                    return (
+                      <button
+                        key={loc}
+                        type="button"
+                        role="option"
+                        aria-selected={active}
+                        onClick={() => {
+                          setLangOpen(false);
+                          if (loc !== locale) {
+                            window.location.href = buildLocaleHref(loc);
+                          }
+                        }}
+                        className={`flex min-h-[38px] w-full cursor-pointer items-center justify-between gap-2 rounded-xl px-3 py-2 text-start text-xs font-semibold transition-colors ${
+                          active
+                            ? "bg-[var(--accent-soft)] text-[var(--accent)]"
+                            : "text-[var(--ink)] hover:bg-[var(--bg-subtle)]"
+                        }`}
+                      >
+                        <span className="flex items-center gap-2">
+                          <span
+                            className={`inline-flex h-5 w-7 items-center justify-center rounded-md text-[10px] font-bold uppercase ${
+                              active
+                                ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                                : "bg-[var(--bg)] text-[var(--ink-muted)]"
+                            }`}
+                          >
+                            {loc}
+                          </span>
+                          <span>{LOCALE_META[loc].nativeName}</span>
+                        </span>
+                        {active && <Check className="h-3.5 w-3.5 shrink-0 text-[var(--accent)]" />}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
             </div>
 
             {/* Mobile menu button */}
