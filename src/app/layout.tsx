@@ -24,34 +24,31 @@ const uthmanicHafs = localFont({
 });
 
 const notoNaskh = Noto_Naskh_Arabic({
-  weight: ["400", "700"],
-  subsets: ["arabic"],
+  weight: ["400", "500", "600", "700"],
+  subsets: ["arabic", "latin"],
   variable: "--font-naskh",
   display: "swap",
-  preload: false,
 });
 
 const reemKufi = Reem_Kufi({
-  weight: ["600", "700"],
-  subsets: ["arabic"],
+  weight: ["500", "600", "700"],
+  subsets: ["arabic", "latin"],
   variable: "--font-kufi",
   display: "swap",
-  preload: false,
 });
 
 const ibmPlexArabic = IBM_Plex_Sans_Arabic({
-  weight: ["400", "600", "700"],
-  subsets: ["arabic"],
+  weight: ["400", "500", "600", "700"],
+  subsets: ["arabic", "latin"],
   variable: "--font-arabic",
   display: "swap",
 });
 
 const plusJakarta = Plus_Jakarta_Sans({
-  weight: ["400", "600", "700"],
+  weight: ["400", "500", "600", "700"],
   subsets: ["latin"],
   variable: "--font-latin",
   display: "swap",
-  preload: false,
 });
 
 const notoUrdu = Noto_Nastaliq_Urdu({
@@ -59,7 +56,6 @@ const notoUrdu = Noto_Nastaliq_Urdu({
   subsets: ["arabic"],
   variable: "--font-urdu",
   display: "swap",
-  preload: false,
 });
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://anbiya-quran.vercel.app";
