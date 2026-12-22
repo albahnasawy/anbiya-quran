@@ -24,7 +24,7 @@
   "home": {
     "heroEyebrow": "Encyclopédie coranique vérifiée en graphie othmanienne",
     "heroTitle": "Les Prophètes et Messagers mentionnés dans le Noble Coran",
-    "heroSubtitle": "25 prophètes nommés explicitement à travers 29 compilations de référence : récits chronologiques, lignées prophétiques et prescriptions divines — disponible hors ligne en PWA.",
+    "heroSubtitle": "25 prophètes nommés explicitement : récits chronologiques, lignées prophétiques et prescriptions divines — disponible hors ligne.",
     "statProphets": "Prophètes",
     "statFiles": "Fichiers sources",
     "statVerses": "Versets de récits",
@@ -85,7 +85,7 @@
     "trackExplicitMentions": "Mentions explicites du nom (5 étapes • 14 versets)",
     "arabicSourceNote": "La méthodologie scientifique originale en arabe est conservée intégralement ci-dessous.",
     "noRelationships": "Aucune entrée de lignée enregistrée pour ce prophète.",
-    "noLegislations": "Aucune législation attribuée à ce prophète dans le recueil.",
+    "noLegislations": "Aucune législation attribuée à ce prophète.",
     "noRulingsNotice": "Ce prophète figure dans la section des prophètes sans prescriptions explicitement attribuées dans les versets.",
     "prevProphet": "Prophète précédent",
     "nextProphet": "Prophète suivant",
@@ -107,17 +107,17 @@
   "about": {
     "title": "À propos & Méthodologie",
     "subtitle": "Documentation complète de la méthode de compilation, de classement et des sources vérifiées dans l'encyclopédie",
-    "corpusHeading": "Architecture locale des 29 fichiers",
-    "corpusBody": "Les 29 compilations de référence sont intégrées localement dans cette encyclopédie pour un fonctionnement 100 % hors ligne : l'index des 25 prophètes, 26 récits chronologiques (dont deux parcours complémentaires pour le Prophète Muhammad ﷺ), le recueil des relations et celui des législations.",
+    "corpusHeading": "Sections de l'encyclopédie",
+    "corpusBody": "L'encyclopédie réunit quatre sections intégrées stockées localement pour une lecture 100 % hors ligne : l'index des 25 prophètes, les récits chronologiques (dont deux parcours complémentaires pour le Prophète Muhammad ﷺ), les lignées et relations, et les législations divines.",
     "translationHeading": "Politique de texte coranique et traduction",
     "translationBody": "Le texte arabe en graphie othmanienne reste toujours principal. Les traductions proviennent exclusivement d'éditions vérifiées via Quran.com.",
-    "offlineHeading": "Confidentialité & PWA hors ligne",
-    "offlineBody": "Aucune inscription ni suivi. Signets, progression et notes personnelles restent sur votre appareil dans cette encyclopédie avec export/import JSON.",
+    "offlineHeading": "Confidentialité & hors ligne",
+    "offlineBody": "Aucune inscription ni suivi. Signets, progression et notes personnelles restent sur votre appareil avec export/import de sauvegarde.",
     "methodologyDetails": {
       "indexTitle": "Les Prophètes et Messagers dans le Noble Coran",
       "indexIntro": "Recensement des noms des Prophètes et Messagers (que la paix soit sur eux) explicitement cités dans le Noble Coran, du nombre de mentions de chaque prophète et des sourates correspondantes.",
       "sourceLabel": "Source principale",
-      "sourceValue": "Quran.com (api.quran.com en graphie othmanienne) pour l'ensemble des sections de l'encyclopédie.",
+      "sourceValue": "Quran.com (en graphie othmanienne) pour l'ensemble des sections de l'encyclopédie.",
       "azmLabel": "Ulu al-Azm",
       "azmValue": "Mentionnés dans Al-Ahqaf 46:35 ; le consensus savant retient cinq messagers : Nouh, Ibrahim, Moussa, Issa et Muhammad ﷺ (Source : Dar al-Ifta al-Misriyya).",
       "countingLabel": "Méthode de décompte",
@@ -172,10 +172,10 @@
     "notePlaceholder": "Écrivez votre méditation ici (stockée uniquement sur votre appareil)...",
     "saveNote": "Enregistrer",
     "delete": "Supprimer",
-    "exportBackup": "Exporter (JSON)",
-    "importBackup": "Importer (JSON)",
+    "exportBackup": "Exporter la sauvegarde",
+    "importBackup": "Importer la sauvegarde",
     "importSuccess": "Sauvegarde vérifiée et importée avec succès.",
-    "importError": "Échec de l'importation : veuillez choisir un fichier JSON valide."
+    "importError": "Échec de l'importation : veuillez choisir un fichier de sauvegarde valide."
   },
   "prophets": {
     "adam": "Adam",
@@ -211,7 +211,7 @@
     "privacyLink": "Confidentialité",
     "termsLink": "Conditions & Droits",
     "welcomeLink": "Portail des langues",
-    "offlineReady": "Hors ligne (PWA)",
+    "offlineReady": "Disponible hors ligne",
     "rightsNotice": "© 2026 Encyclopédie « Les Prophètes dans le Coran » — Référence gratuite et ouverte pour le bien public.",
     "quranTextNotice": "Le Noble Coran est la Parole de Dieu, sans droits commerciaux ; le texte othmanien provient intégralement de Quran.com.",
     "sourceQuran": "Quran.com (Graphie othmanienne)",
@@ -233,7 +233,7 @@
     "externalApisTitle": "3. Requêtes à la demande vers Quran.com & EveryAyah",
     "externalApisBody": "Lorsque vous lancez la récitation audio, ouvrez le tafsir ou affichez la traduction des versets, le navigateur interroge directement Quran.com / EveryAyah et met les textes en cache local pour la lecture hors ligne.",
     "userRightsTitle": "4. Contrôle total de vos données",
-    "userRightsBody": "Vous pouvez exporter ou importer une sauvegarde JSON à tout moment depuis Ma Bibliothèque.",
+    "userRightsBody": "Vous pouvez exporter ou importer une sauvegarde à tout moment depuis Ma Bibliothèque.",
     "manageLibraryCta": "Gérer mes données dans Ma Bibliothèque"
   },
   "terms": {
@@ -250,7 +250,7 @@
     "scholarlyDisclaimerTitle": "4. Portée documentaire",
     "scholarlyDisclaimerBody": "Cette encyclopédie ordonne les versets comme outil d'étude et ne remplace pas la consultation de savants qualifiés pour les avis juridiques.",
     "openAssetsTitle": "5. Polices et fonctionnement hors ligne",
-    "openAssetsBody": "Polices sous licence publique et architecture PWA sécurisée."
+    "openAssetsBody": "Polices sous licence publique et stockage local sécurisé pour la lecture hors ligne."
   },
   "audio": {
     "listen": "Écouter",
@@ -277,7 +277,7 @@
     "offlineUnavailable": "Hors ligne et le Tafsir de ce verset n'est pas encore enregistré localement.",
     "error": "Impossible de charger le Tafsir actuellement.",
     "cachedOffline": "Enregistré pour la lecture hors ligne",
-    "sourceNote": "Source : API officielle Quran.com v4 nettoyée et vérifiée.",
+    "sourceNote": "Source : Quran.com officiel, vérifié.",
     "close": "Fermer le Tafsir",
     "selectAyah": "Choisir le verset"
   },

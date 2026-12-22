@@ -24,7 +24,7 @@
   "home": {
     "heroEyebrow": "Osmanlı Hattında Doğrulanmış Kur'an Ansiklopedisi",
     "heroTitle": "Kur'an-ı Kerim'de Adı Geçen Peygamberler ve Resuller",
-    "heroSubtitle": "29 kaynak dosyada açıkça zikredilen 25 peygamber: kronolojik kıssalar, peygamberler arası bağlar ve ilahi hükümler — çevrimdışı PWA desteğiyle.",
+    "heroSubtitle": "Kur'an'da açıkça zikredilen 25 peygamber: kronolojik kıssalar, peygamberler arası bağlar ve ilahi hükümler — çevrimdışı okuma desteğiyle.",
     "statProphets": "Peygamber",
     "statFiles": "Kaynak Dosya",
     "statVerses": "Kıssa Ayeti",
@@ -84,8 +84,8 @@
     "trackMissionEvents": "Risalet Olayları (15 Aşama • 82 Ayet)",
     "trackExplicitMentions": "Açık İsim Ayetleri (5 Aşama • 14 Ayet)",
     "arabicSourceNote": "Özgün Arapça ilmî metodoloji notları metne sadakatle aşağıda korunmuştur.",
-    "noRelationships": "İlişkiler dosyasında bu peygamber için kayıt bulunamadı.",
-    "noLegislations": "Hükümler dosyasında bu peygambere nispet edilen özel bir hüküm bulunamadı.",
+    "noRelationships": "Bu peygamber için kayıtlı bağlantı bulunamadı.",
+    "noLegislations": "Bu peygambere nispet edilen özel bir hüküm bulunamadı.",
     "noRulingsNotice": "Bu peygamber, ayetlerde kendisine doğrudan hüküm nispet edilmeyenler bölümünde yer almaktadır.",
     "prevProphet": "Önceki Peygamber",
     "nextProphet": "Sonraki Peygamber",
@@ -107,17 +107,17 @@
   "about": {
     "title": "Proje ve Metodoloji Hakkında",
     "subtitle": "Kur'an'da Peygamberler Ansiklopedisi'nin derleme ilkeleri, sıralama ölçütleri ve güvenilir kaynak belgeleri",
-    "corpusHeading": "29 Dosyalık Yerel Ansiklopedi Mimarisi",
-    "corpusBody": "29 kaynak dosyanın tamamı %100 çevrimdışı çalışma için bu ansiklopedide yerel olarak paketlenmiştir: 25 peygamber ana dizini, 26 kronolojik kıssa dosyası (Hz. Muhammed ﷺ için iki tamamlayıcı izlek dâhil), ilişkiler dosyası ve kapsamlı hükümler dosyası.",
+    "corpusHeading": "Ansiklopedi Bölümleri",
+    "corpusBody": "Ansiklopedi %100 çevrimdışı okuma için yerel olarak saklanan dört bütünleşik bölümden oluşur: 25 peygamber dizini, kronolojik kıssalar (Hz. Muhammed ﷺ için iki tamamlayıcı izlek dâhil), bağlantılar ve soy haritası ile ilahi hükümler.",
     "translationHeading": "Mushaf ve Meal Politikası",
     "translationBody": "Arapça Osmanlı hattı Kur'an metni her dilde esas kabul edilir. Ayet mealleri yalnızca Quran.com üzerindeki onaylı meallerden alınır.",
-    "offlineHeading": "Gizlilik ve Çevrimdışı PWA",
-    "offlineBody": "Giriş veya sunucu takibi gerektirmez. Yer imleri, okuma ilerlemesi ve notlar JSON yedekleme desteğiyle yalnızca cihazınızda saklanır.",
+    "offlineHeading": "Gizlilik ve Çevrimdışı Kullanım",
+    "offlineBody": "Giriş veya sunucu takibi gerektirmez. Yer imleri, okuma ilerlemesi ve notlar yedekleme desteğiyle yalnızca cihazınızda saklanır.",
     "methodologyDetails": {
       "indexTitle": "Kur'an-ı Kerim'de Adı Geçen Peygamberler ve Resuller",
       "indexIntro": "Kur'an-ı Kerim'de açıkça zikredilen peygamber ve resullerin (aleyhimüsselam) isimleri, her peygamberin zikir sayısı ve geçtiği surelerin kapsamlı dökümü.",
       "sourceLabel": "Ana Kaynak",
-      "sourceValue": "Ansiklopedinin tüm bölümleri için Quran.com (Osmanlı hattı ile api.quran.com).",
+      "sourceValue": "Ansiklopedinin tüm bölümleri için Quran.com (Osmanlı hattı).",
       "azmLabel": "Ülü'l-Azm",
       "azmValue": "Ahkaf 35. ayette geçer; cumhur ulemaya göre beş peygamberdir: Nuh, İbrahim, Musa, İsa ve Muhammed ﷺ (Kaynak: Mısır Fetva Kurumu).",
       "countingLabel": "Sayım Yöntemi",
@@ -162,7 +162,7 @@
     "sharedSurahs": "Ortak Sureler",
     "noSharedSurahs": "Açık zikir geçen ortak sure bulunmuyor.",
     "directRelationships": "İkisi Arasındaki Doğrudan Bağlantılar",
-    "noDirectRelationships": "İlişkiler derlemesinde ikisini birleştiren doğrudan kayıt yok.",
+    "noDirectRelationships": "İkisini birleştiren doğrudan bağlantı kaydı yok.",
     "tabProgress": "Okuma İlerlemesi",
     "tabBookmarks": "Yer İmleri",
     "tabNotes": "Tefekkür Notları ve Yedek",
@@ -172,10 +172,10 @@
     "notePlaceholder": "Kişisel notunuzu buraya yazın (yalnızca cihazınızda saklanır)...",
     "saveNote": "Notu Kaydet",
     "delete": "Sil",
-    "exportBackup": "Yedeği Dışa Aktar (JSON)",
-    "importBackup": "Yedeği İçe Aktar (JSON)",
+    "exportBackup": "Yedeği Dışa Aktar",
+    "importBackup": "Yedeği İçe Aktar",
     "importSuccess": "Yedek doğrulandı ve başarıyla yüklendi.",
-    "importError": "İçe aktarma başarısız: geçerli bir JSON yedek dosyası seçin."
+    "importError": "İçe aktarma başarısız: geçerli bir yedek dosyası seçin."
   },
   "prophets": {
     "adam": "Âdem",
@@ -211,7 +211,7 @@
     "privacyLink": "Gizlilik Politikası",
     "termsLink": "Kullanım Şartları",
     "welcomeLink": "Dil Geçidi",
-    "offlineReady": "Çevrimdışı PWA Hazır",
+    "offlineReady": "Çevrimdışı Hazır",
     "rightsNotice": "© 2026 Kur'an'da Peygamberler Ansiklopedisi — Kamu yararına ücretsiz açık ilmî kaynak.",
     "quranTextNotice": "Kur'an-ı Kerim Allah kelamıdır ve ticari telif hakkına tabi değildir; ayetler Quran.com üzerinden Osmanlı hattıyla alınmıştır.",
     "sourceQuran": "Quran.com (Osmanlı Hattı)",
@@ -231,9 +231,9 @@
     "localStorageTitle": "2. Yalnızca Cihazınızda Yerel Depolama",
     "localStorageBody": "Okuma temanız, hat boyutunuz, ilerlemeniz, yer imleriniz, notlarınız ve açtığınız tefsir/meal önbellekleri yalnızca tarayıcınızda saklanır.",
     "externalApisTitle": "3. İsteğe Bağlı Quran.com ve EveryAyah Bağlantıları",
-    "externalApisBody": "Tilavet dinlediğinizde, tefsir penceresini açtığınızda veya meal görüntülediğinizde tarayıcı doğrudan resmi Quran.com / EveryAyah API'lerine bağlanır ve metni çevrimdışı erişim için yerel olarak önbelleğe alır.",
+    "externalApisBody": "Tilavet dinlediğinizde, tefsir penceresini açtığınızda veya meal görüntülediğinizde tarayıcı doğrudan resmi Quran.com / EveryAyah kaynaklarına bağlanır ve metni çevrimdışı erişim için yerel olarak saklar.",
     "userRightsTitle": "4. Verileriniz Üzerinde Tam Kontrol",
-    "userRightsBody": "Kitaplığım sayfasından dilediğiniz zaman JSON yedeğinizi dışa veya içe aktarabilirsiniz.",
+    "userRightsBody": "Kitaplığım sayfasından dilediğiniz zaman yedeğinizi dışa veya içe aktarabilirsiniz.",
     "manageLibraryCta": "Kitaplığımda Verileri Yönet"
   },
   "terms": {
@@ -250,7 +250,7 @@
     "scholarlyDisclaimerTitle": "4. Kaynak Kapsamı",
     "scholarlyDisclaimerBody": "Bu çalışma Kur'an ayetlerini düzenli biçimde sunan bir başvuru ansiklopedisidir; bireysel fıkhî fetva yerine geçmez.",
     "openAssetsTitle": "5. Yazı Tipleri ve Çevrimdışı Teknoloji",
-    "openAssetsBody": "Halka açık lisanslı yazı tipleri ve güvenli yerel PWA önbelleklemesi kullanılmaktadır."
+    "openAssetsBody": "Halka açık lisanslı yazı tipleri ve güvenli yerel çevrimdışı depolama kullanılmaktadır."
   },
   "audio": {
     "listen": "Dinle",
@@ -277,7 +277,7 @@
     "offlineUnavailable": "Çevrimdışısınız ve bu ayetin tefsiri henüz yerel olarak kaydedilmemiş.",
     "error": "Tefsir şu anda yüklenemedi. Lütfen tekrar deneyin.",
     "cachedOffline": "Çevrimdışı erişim için kaydedildi",
-    "sourceNote": "Kaynak: Temizlenmiş ve doğrulanmış resmi Quran.com v4 API.",
+    "sourceNote": "Kaynak: Doğrulanmış resmi Quran.com.",
     "close": "Tefsiri Kapat",
     "selectAyah": "Ayet Seçin"
   },

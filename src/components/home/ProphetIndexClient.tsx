@@ -120,7 +120,6 @@ export function ProphetIndexClient({
             <div className="flex flex-wrap gap-2.5 pt-2">
               {[
                 { val: summary.totalProphets, label: messages.home.statProphets },
-                { val: summary.totalSourceFiles, label: messages.home.statFiles },
                 { val: summary.totalStoryVerses, label: messages.home.statVerses },
                 { val: summary.totalRelationshipEntries, label: messages.home.statRelationships },
                 { val: summary.totalLegislationEntries, label: messages.home.statLegislations },

@@ -24,7 +24,7 @@
   "home": {
     "heroEyebrow": "Ensiklopedia Al-Quran Terverifikasi dalam Rasm Utsmani",
     "heroTitle": "Para Nabi dan Rasul yang Disebutkan dalam Al-Quran",
-    "heroSubtitle": "25 nabi yang disebut secara eksplisit dalam 29 kompilasi referensi: kisah kronologis, hubungan antar-nabi, dan hukum ilahi — siap offline sebagai PWA.",
+    "heroSubtitle": "25 nabi yang disebut secara eksplisit: kisah kronologis, hubungan antar-nabi, dan hukum ilahi — siap dibaca tanpa internet.",
     "statProphets": "Nabi & Rasul",
     "statFiles": "Berkas Referensi",
     "statVerses": "Ayat Kisah",
@@ -84,8 +84,8 @@
     "trackMissionEvents": "Peristiwa Dakwah (15 Tahap • 82 Ayat)",
     "trackExplicitMentions": "Ayat Nama Eksplisit (5 Tahap • 14 Ayat)",
     "arabicSourceNote": "Metodologi ilmiah asli berbahasa Arab dipertahankan secara utuh di bawah ini.",
-    "noRelationships": "Tidak ada catatan hubungan untuk nabi ini dalam berkas hubungan.",
-    "noLegislations": "Tidak ada hukum khusus yang dinisbatkan kepada nabi ini dalam berkas syariat.",
+    "noRelationships": "Tidak ada catatan hubungan untuk nabi ini.",
+    "noLegislations": "Tidak ada hukum khusus yang dinisbatkan kepada nabi ini.",
     "noRulingsNotice": "Nabi ini termasuk dalam bagian nabi yang tidak memiliki hukum eksplisit dalam ayat.",
     "prevProphet": "Nabi Sebelumnya",
     "nextProphet": "Nabi Berikutnya",
@@ -107,17 +107,17 @@
   "about": {
     "title": "Tentang & Metodologi Ilmiah",
     "subtitle": "Dokumentasi lengkap metode penyusunan, pengurutan, dan sumber tepercaya dalam Ensiklopedia Para Nabi dalam Al-Quran",
-    "corpusHeading": "Arsitektur Korpus Lokal 29 Berkas",
-    "corpusBody": "Seluruh 29 berkas referensi tersimpan secara lokal dalam ensiklopedia ini untuk penggunaan offline 100%: 1 indeks utama 25 nabi, 26 berkas kisah kronologis (termasuk 2 jalur pelengkap untuk Nabi Muhammad ﷺ), 1 berkas hubungan antar-nabi, dan 1 berkas syariat.",
+    "corpusHeading": "Bagian Ensiklopedia",
+    "corpusBody": "Ensiklopedia ini menggabungkan empat bagian terpadu yang tersimpan lokal untuk penggunaan offline 100%: indeks 25 nabi, kisah kronologis (termasuk 2 jalur pelengkap untuk Nabi Muhammad ﷺ), hubungan antar-nabi, dan syariat ilahi.",
     "translationHeading": "Kebijakan Mushaf & Terjemahan",
     "translationBody": "Teks Al-Quran Utsmani Arab selalu menjadi rujukan utama. Terjemahan makna ayat hanya diambil dari edisi resmi Quran.com — tanpa terjemahan mesin.",
-    "offlineHeading": "Privasi & PWA Offline",
-    "offlineBody": "Tidak memerlukan login atau pelacakan server. Markah, progres bacaan, dan catatan tadabbur tersimpan aman di perangkat Anda dalam ensiklopedia ini dengan ekspor/impor JSON.",
+    "offlineHeading": "Privasi & Akses Offline",
+    "offlineBody": "Tidak memerlukan login atau pelacakan server. Markah, progres bacaan, dan catatan tadabbur tersimpan aman di perangkat Anda dengan dukungan cadangan.",
     "methodologyDetails": {
       "indexTitle": "Para Nabi dan Rasul dalam Al-Quran",
       "indexIntro": "Himpunan nama para Nabi dan Rasul alaihimussalam yang disebut secara eksplisit dalam Al-Quran al-Karim, jumlah penyebutan setiap nabi, dan surah-surahnya.",
       "sourceLabel": "Sumber Utama",
-      "sourceValue": "Quran.com (api.quran.com dalam Rasm Utsmani) untuk seluruh bagian ensiklopedia.",
+      "sourceValue": "Quran.com (dalam Rasm Utsmani) untuk seluruh bagian ensiklopedia.",
       "azmLabel": "Ulul Azmi",
       "azmValue": "Disebutkan dalam Al-Ahqaf ayat 35; mayoritas ulama menetapkan lima rasul: Nuh, Ibrahim, Musa, Isa, dan Muhammad ﷺ (Sumber: Dar al-Ifta al-Misriyya).",
       "countingLabel": "Metode Penghitungan",
@@ -172,10 +172,10 @@
     "notePlaceholder": "Tulis refleksi atau pelajaran di sini (tersimpan lokal di perangkat Anda)...",
     "saveNote": "Simpan Catatan",
     "delete": "Hapus",
-    "exportBackup": "Ekspor Cadangan (JSON)",
-    "importBackup": "Impor Cadangan (JSON)",
+    "exportBackup": "Ekspor Cadangan",
+    "importBackup": "Impor Cadangan",
     "importSuccess": "Cadangan berhasil divalidasi dan diimpor.",
-    "importError": "Impor gagal: pastikan file JSON sesuai dengan format ensiklopedia."
+    "importError": "Impor gagal: pastikan Anda memilih file cadangan yang valid."
   },
   "prophets": {
     "adam": "Adam",
@@ -211,7 +211,7 @@
     "privacyLink": "Kebijakan Privasi",
     "termsLink": "Ketentuan & Hak Cipta",
     "welcomeLink": "Gerbang Bahasa",
-    "offlineReady": "Siap Offline (PWA)",
+    "offlineReady": "Siap Offline",
     "rightsNotice": "© 2026 Ensiklopedia Para Nabi dalam Al-Quran — Referensi gratis terbuka untuk kemaslahatan umum.",
     "quranTextNotice": "Al-Quran adalah Kalamullah tanpa hak cipta komersial; teks Utsmani dikutip utuh dari Quran.com.",
     "sourceQuran": "Quran.com (Rasm Utsmani)",
@@ -233,7 +233,7 @@
     "externalApisTitle": "3. Koneksi Sesuai Permintaan ke Quran.com & EveryAyah",
     "externalApisBody": "Saat Anda memutar audio tilawah, membuka tafsir, atau menampilkan terjemahan ayat, browser mengambil data langsung dari Quran.com / EveryAyah dan menyimpannya secara lokal untuk akses offline.",
     "userRightsTitle": "4. Kendali Penuh atas Data Anda",
-    "userRightsBody": "Anda dapat mengekspor atau mengimpor cadangan JSON kapan saja di halaman Pustaka Saya.",
+    "userRightsBody": "Anda dapat mengekspor atau mengimpor cadangan kapan saja di halaman Pustaka Saya.",
     "manageLibraryCta": "Kelola Data di Pustaka Saya"
   },
   "terms": {
@@ -250,7 +250,7 @@
     "scholarlyDisclaimerTitle": "4. Ruang Lingkup Referensi",
     "scholarlyDisclaimerBody": "Ensiklopedia ini menyajikan pengelompokan tematik dan kronologis ayat Al-Quran sebagai referensi studi, bukan pengganti fatwa ulama.",
     "openAssetsTitle": "5. Font & Teknologi Offline",
-    "openAssetsBody": "Menggunakan font berlisensi publik dan penyimpanan PWA lokal yang aman."
+    "openAssetsBody": "Menggunakan font berlisensi publik dan penyimpanan lokal yang aman."
   },
   "audio": {
     "listen": "Dengarkan",
@@ -277,7 +277,7 @@
     "offlineUnavailable": "Anda sedang offline dan tafsir ayat ini belum tersimpan secara lokal.",
     "error": "Gagal memuat tafsir saat ini. Silakan coba lagi.",
     "cachedOffline": "Tersimpan lokal untuk mode offline",
-    "sourceNote": "Sumber: API resmi Quran.com v4 yang telah disanitasi.",
+    "sourceNote": "Sumber: Quran.com resmi dan terverifikasi.",
     "close": "Tutup Tafsir",
     "selectAyah": "Pilih Ayat"
   },
