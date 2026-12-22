@@ -13,7 +13,8 @@
     "library": "My Library",
     "about": "Methodology",
     "search": "Search",
-    "searchShortcut": "Ctrl+K"
+    "searchShortcut": "Ctrl+K",
+    "topics": "Quran Topics"
   },
   "themes": {
     "label": "Theme",
@@ -61,7 +62,8 @@
     "exploreRelDesc": "Interactive lineage map and 42 documented connections from the Quran and Tafsir Ibn Kathir.",
     "exploreLegDesc": "Comprehensive Quranic divine rulings across 17 sections, including 20 Ayat al-Ahkam chapters.",
     "exploreSurahDesc": "Browse all 114 Surahs to see which prophets appear in each, plus analytical charts.",
-    "exploreCompareDesc": "Compare any two prophets side-by-side across Surahs, stages, and rulings."
+    "exploreCompareDesc": "Compare any two prophets side-by-side across Surahs, stages, and rulings.",
+    "readingTimeUnit": "min read"
   },
   "prophet": {
     "backToIndex": "Back to Index",
@@ -89,7 +91,8 @@
     "noRulingsNotice": "This prophet is listed under the section of prophets with no explicitly attributed rulings in the verses.",
     "prevProphet": "Previous Prophet",
     "nextProphet": "Next Prophet",
-    "surahListHeading": "Surahs Containing Explicit Mentions"
+    "surahListHeading": "Surahs Containing Explicit Mentions",
+    "copiedToast": "Passage copied to clipboard"
   },
   "search": {
     "title": "Global Encyclopedia Search",
@@ -175,7 +178,9 @@
     "exportBackup": "Export Backup",
     "importBackup": "Import Backup",
     "importSuccess": "Backup verified and imported successfully.",
-    "importError": "Import failed: please select a valid backup file exported from this encyclopedia."
+    "importError": "Import failed: please select a valid backup file exported from this encyclopedia.",
+    "jumpTitle": "Quick jump to relationships",
+    "jumpAll": "Show all"
   },
   "prophets": {
     "adam": "Adam",
@@ -327,5 +332,48 @@
     "offlineReadyBtn": "Full Encyclopedia Saved Offline",
     "offlineError": "Could not save all pages right now; please check your connection and try again.",
     "close": "Close"
+  },
+  "topics": {
+    "pageTitle": "Comprehensive Quran Topics",
+    "volumesLabel": "volumes",
+    "versesLabel": "verses",
+    "sectionSingular": "section",
+    "sectionPlural": "sections",
+    "surahsLabel": "surahs",
+    "loadMore": "Load more",
+    "remainingPassages": "passages remaining",
+    "volumes": {
+      "creed": {
+        "title": "Creed & The Unseen",
+        "desc": "Verses on monotheism and faith, the Hereafter, the Quran and revelation, and creation and humanity."
+      },
+      "ethics": {
+        "title": "Ethics, Admonitions & Manners",
+        "desc": "Verses on character and manners, reminders and blessings, supplication and remembrance, and parables."
+      },
+      "rulings": {
+        "title": "Rulings & Transactions",
+        "desc": "Verses covering Islamic rulings, worship, and social transactions arranged by surah."
+      },
+      "stories": {
+        "title": "Stories, Debate & Seerah",
+        "desc": "Accounts of past nations, debates with deniers and hypocrites, the Prophet’s mission, and the believers."
+      }
+    },
+    "sections": {
+      "creed-tawheed": "Creed & Monotheism",
+      "creed-hereafter": "The Hereafter",
+      "creed-quran": "The Quran & Revelation",
+      "creed-creation": "Universe, Creation & Humanity",
+      "ethics-manners": "Ethics & Manners",
+      "ethics-reminders": "Reminders & Blessings",
+      "ethics-dua": "Supplication & Remembrance",
+      "ethics-parables": "Parables & Imagery",
+      "rulings-main": "Legal Rulings",
+      "stories-nations": "Accounts of Past Nations",
+      "stories-debate": "Debates with Deniers & Hypocrites",
+      "stories-seerah": "Seerah & Mission Events",
+      "stories-believers": "The Believers & The Ummah"
+    }
   }
 }

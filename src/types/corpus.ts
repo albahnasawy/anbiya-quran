@@ -321,3 +321,31 @@ export interface AnalyticsData {
     }>;
   };
 }
+
+export interface QuranTopicSection {
+  id: string;
+  order: number;
+  title: string;
+  versesCount: number;
+  surahsCount: number;
+  passages: QuranPassage[];
+}
+
+export interface QuranTopicVolume {
+  id: "creed" | "ethics" | "rulings" | "stories";
+  order: number;
+  title: string;
+  description: string;
+  versesCount: number;
+  surahsCount: number;
+  sectionsCount: number;
+  sections: QuranTopicSection[];
+}
+
+export interface QuranTopicsData {
+  title: string;
+  subtitle: string;
+  totalVerses: number;
+  totalVolumes: number;
+  volumes: QuranTopicVolume[];
+}

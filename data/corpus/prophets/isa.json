@@ -3,7 +3,7 @@
   "trackId": "chronological",
   "prophetNameAr": "عيسى",
   "title": "قصة نبي الله عيسى بالترتيب الزمني",
-  "subtitle": "9 مرحلة، 101 آية",
+  "subtitle": "9 مرحلة، 103 آية",
   "intro": "قصة نبي الله عيسى مرتبة على تسلسل أحداثها لا على ترتيب المصحف: من مريم والبشرى به، إلى المهد والرسالة والحواريين، ثم رفعه وسؤاله يوم القيامة.",
   "sourceId": "r3yniv7pcb93",
   "sourceUrl": "https://files.instinct.com/r3yniv7pcb93",
@@ -15,7 +15,7 @@
       },
       {
         "label": "الآيات",
-        "value": "101 آية في 35 موضعاً"
+        "value": "103 آية في 36 موضعاً"
       },
       {
         "label": "الترتيب",
@@ -27,8 +27,8 @@
       }
     ],
     "stagesCount": 9,
-    "versesCount": 101,
-    "passagesCount": 35
+    "versesCount": 103,
+    "passagesCount": 36
   },
   "methodologyHeading": "كيف رتبت المراحل",
   "methodologyText": "الترتيب هنا اجتهاد للعرض، وليس ترتيباً قرآنياً؛ ترتيب المصحف هو الأصل. بُني الترتيب على ما تدل عليه الآيات نفسها: صيغ التعقيب في النص مثل «ثم» و«فلما»، وتطابق القصة الواحدة في السور المختلفة. وحيث لا يحدد النص الترتيب، وُضعت المرحلة في موضعها من سياق القصة. الآيات التي لا تحكي واقعة بل تذكر نبي الله عيسى أو تثني عليه جُمعت في آخر القسم. لقبه في القرآن «المسيح»، فأُدرجت الآيات التي جاء فيها بهذا اللقب وحده مع الآيات باسمه.",
@@ -72,14 +72,14 @@
     {
       "order": 7,
       "title": "سؤاله يوم القيامة",
-      "verseCountLabel": "5 آيات",
-      "verseCount": 5
+      "verseCountLabel": "6 آيات",
+      "verseCount": 6
     },
     {
       "order": 8,
       "title": "عبودية المسيح وبيان الحق في أمره",
-      "verseCountLabel": "27 آية",
-      "verseCount": 27
+      "verseCountLabel": "28 آية",
+      "verseCount": 28
     },
     {
       "order": 9,
@@ -1436,10 +1436,27 @@
       "order": 7,
       "rawTitle": "7. سؤاله يوم القيامة",
       "title": "سؤاله يوم القيامة",
-      "versesCount": 5,
+      "versesCount": 6,
       "passages": [
         {
           "id": "isa-stage-7-p1",
+          "surahNumber": 5,
+          "surahName": "المائدة",
+          "ayahRangeLabel": "الآية 109",
+          "ayahStart": 109,
+          "ayahEnd": 109,
+          "verses": [
+            {
+              "surahNumber": 5,
+              "surahName": "المائدة",
+              "ayahNumber": 109,
+              "verseKey": "5:109",
+              "textUthmani": "۞ يَوْمَ يَجْمَعُ ٱللَّهُ ٱلرُّسُلَ فَيَقُولُ مَاذَآ أُجِبْتُمْ ۖ قَالُوا۟ لَا عِلْمَ لَنَآ ۖ إِنَّكَ أَنتَ عَلَّـٰمُ ٱلْغُيُوبِ"
+            }
+          ]
+        },
+        {
+          "id": "isa-stage-7-p2",
           "surahNumber": 5,
           "surahName": "المائدة",
           "ayahRangeLabel": "من الآية 116 إلى 120",
@@ -1545,7 +1562,7 @@
       "order": 8,
       "rawTitle": "8. عبودية المسيح وبيان الحق في أمره",
       "title": "عبودية المسيح وبيان الحق في أمره",
-      "versesCount": 27,
+      "versesCount": 28,
       "passages": [
         {
           "id": "isa-stage-8-p1",
@@ -1725,9 +1742,9 @@
           "id": "isa-stage-8-p4",
           "surahNumber": 5,
           "surahName": "المائدة",
-          "ayahRangeLabel": "من الآية 72 إلى 75",
+          "ayahRangeLabel": "من الآية 72 إلى 76",
           "ayahStart": 72,
-          "ayahEnd": 75,
+          "ayahEnd": 76,
           "verses": [
             {
               "surahNumber": 5,
@@ -1800,6 +1817,13 @@
                 "page": 120,
                 "code": "ﲼ"
               }
+            },
+            {
+              "surahNumber": 5,
+              "surahName": "المائدة",
+              "ayahNumber": 76,
+              "verseKey": "5:76",
+              "textUthmani": "قُلْ أَتَعْبُدُونَ مِن دُونِ ٱللَّهِ مَا لَا يَمْلِكُ لَكُمْ ضَرًّا وَلَا نَفْعًا ۚ وَٱللَّهُ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ"
             }
           ]
         },

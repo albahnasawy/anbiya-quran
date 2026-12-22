@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { getLegislations } from "@/lib/corpus";
 import { localizeLegislationsData } from "@/lib/corpus-i18n";
 import { getMessages, isValidLocale } from "@/lib/i18n";
+import { buildPageMetadata } from "@/lib/seo";
 import { LegislationsClient } from "@/components/legislations/LegislationsClient";
 
 export async function generateMetadata({
@@ -14,10 +15,13 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
   const messages = getMessages(locale);
-  return {
+  return buildPageMetadata({
+    locale,
+    segment: "/legislations",
     title: messages.nav.legislations,
     description: messages.home.exploreLegDesc,
-  };
+    brandName: messages.brand.name,
+  });
 }
 
 export default async function LegislationsPage({

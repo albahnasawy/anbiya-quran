@@ -13,7 +13,8 @@
     "library": "Ma Bibliothèque",
     "about": "Méthodologie",
     "search": "Rechercher",
-    "searchShortcut": "Ctrl+K"
+    "searchShortcut": "Ctrl+K",
+    "topics": "Thèmes du Coran"
   },
   "themes": {
     "label": "Thème",
@@ -61,7 +62,8 @@
     "exploreRelDesc": "Carte des lignées et 42 liens documentés depuis le Coran et Ibn Kathir.",
     "exploreLegDesc": "Prescriptions divines par prophète en 17 sections, dont 20 chapitres complets d'Ayat al-Ahkam.",
     "exploreSurahDesc": "Parcourez les 114 sourates pour voir quels prophètes y figurent.",
-    "exploreCompareDesc": "Comparez deux prophètes côte à côte : sourates communes, étapes et lois."
+    "exploreCompareDesc": "Comparez deux prophètes côte à côte : sourates communes, étapes et lois.",
+    "readingTimeUnit": "min de lecture"
   },
   "prophet": {
     "backToIndex": "Retour à l'index",
@@ -89,7 +91,8 @@
     "noRulingsNotice": "Ce prophète figure dans la section des prophètes sans prescriptions explicitement attribuées dans les versets.",
     "prevProphet": "Prophète précédent",
     "nextProphet": "Prophète suivant",
-    "surahListHeading": "Sourates contenant une mention explicite"
+    "surahListHeading": "Sourates contenant une mention explicite",
+    "copiedToast": "Passage copié"
   },
   "search": {
     "title": "Recherche globale dans l'encyclopédie",
@@ -175,7 +178,9 @@
     "exportBackup": "Exporter la sauvegarde",
     "importBackup": "Importer la sauvegarde",
     "importSuccess": "Sauvegarde vérifiée et importée avec succès.",
-    "importError": "Échec de l'importation : veuillez choisir un fichier de sauvegarde valide."
+    "importError": "Échec de l'importation : veuillez choisir un fichier de sauvegarde valide.",
+    "jumpTitle": "Accès rapide aux lignées",
+    "jumpAll": "Tout afficher"
   },
   "prophets": {
     "adam": "Adam",
@@ -327,5 +332,48 @@
     "offlineReadyBtn": "Encyclopédie complète enregistrée hors ligne",
     "offlineError": "Impossible d'enregistrer toutes les pages ; vérifiez votre connexion et réessayez.",
     "close": "Fermer"
+  },
+  "topics": {
+    "pageTitle": "Thèmes Généraux du Coran",
+    "volumesLabel": "volumes",
+    "versesLabel": "versets",
+    "sectionSingular": "section",
+    "sectionPlural": "sections",
+    "surahsLabel": "sourates",
+    "loadMore": "Afficher plus",
+    "remainingPassages": "passages restants",
+    "volumes": {
+      "creed": {
+        "title": "Foi & Invisible",
+        "desc": "Versets sur le monothéisme et la foi, l’Au-delà, le Coran et la révélation, ainsi que la création."
+      },
+      "ethics": {
+        "title": "Éthique, Exhortations & Bienséance",
+        "desc": "Versets sur le comportement, les rappels et bienfaits, l’invocation et le rappel, et les paraboles."
+      },
+      "rulings": {
+        "title": "Règles & Transactions",
+        "desc": "Versets regroupant les prescriptions juridiques, les adorations et les transactions par sourate."
+      },
+      "stories": {
+        "title": "Récits, Débats & Sîra",
+        "desc": "Récits des nations passées, débats avec les négateurs et hypocrites, mission prophétique et croyants."
+      }
+    },
+    "sections": {
+      "creed-tawheed": "Foi et Monothéisme",
+      "creed-hereafter": "L’Au-delà",
+      "creed-quran": "Le Coran et la Révélation",
+      "creed-creation": "Univers, Création et Humanité",
+      "ethics-manners": "Éthique et Bienséance",
+      "ethics-reminders": "Rappels et Bienfaits",
+      "ethics-dua": "Invocation et Rappel",
+      "ethics-parables": "Paraboles et Images",
+      "rulings-main": "Prescriptions Juridiques",
+      "stories-nations": "Récits des Nations Passées",
+      "stories-debate": "Débats avec les Négateurs",
+      "stories-seerah": "Sîra et Événements de la Mission",
+      "stories-believers": "Les Croyants et la Communauté"
+    }
   }
 }

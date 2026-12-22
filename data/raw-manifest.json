@@ -345,6 +345,54 @@
     "h1": "قصة نبي الله يوسف بالترتيب الزمني",
     "textChars": 44979,
     "htmlBytes": 192911,
+    "cached": true
+  },
+  {
+    "order": 30,
+    "id": "ua1ob0yavu4t",
+    "url": "https://files.instinct.com/ua1ob0yavu4t",
+    "role": "quran_remainder",
+    "file": "data/raw-html/30-ua1ob0yavu4t.html",
+    "title": "",
+    "h1": "ما تبقى من آيات القرآن: عقيدة وغيبيات",
+    "textChars": 313110,
+    "htmlBytes": 951543,
+    "cached": false
+  },
+  {
+    "order": 31,
+    "id": "r68j39v2mwvq",
+    "url": "https://files.instinct.com/r68j39v2mwvq",
+    "role": "quran_remainder",
+    "file": "data/raw-html/31-r68j39v2mwvq.html",
+    "title": "",
+    "h1": "ما تبقى من آيات القرآن: أخلاق ومواعظ وآداب",
+    "textChars": 112552,
+    "htmlBytes": 408254,
+    "cached": false
+  },
+  {
+    "order": 32,
+    "id": "4l13jwdoqo26",
+    "url": "https://files.instinct.com/4l13jwdoqo26",
+    "role": "quran_remainder",
+    "file": "data/raw-html/32-4l13jwdoqo26.html",
+    "title": "",
+    "h1": "ما تبقى من آيات القرآن: أحكام ومعاملات",
+    "textChars": 81903,
+    "htmlBytes": 297506,
+    "cached": false
+  },
+  {
+    "order": 33,
+    "id": "iyk3if0mxh4o",
+    "url": "https://files.instinct.com/iyk3if0mxh4o",
+    "role": "quran_remainder",
+    "file": "data/raw-html/33-iyk3if0mxh4o.html",
+    "title": "",
+    "h1": "ما تبقى من آيات القرآن: قصص وجدل وسيرة",
+    "textChars": 140951,
+    "htmlBytes": 483531,
     "cached": false
   }
 ]

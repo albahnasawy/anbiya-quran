@@ -115,36 +115,42 @@ export function LegislationsClient({ locale, messages, data }: LegislationsClien
               ))}
             </select>
           </div>
-
-          <div className="flex flex-wrap gap-1.5">
-            <button
-              type="button"
-              onClick={() => setSelectedTopic("all")}
-              className={`rounded-xl px-3 py-1.5 text-xs font-semibold ${
-                selectedTopic === "all"
-                  ? "bg-[var(--accent)] text-[var(--accent-ink)]"
-                  : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)]"
-              }`}
-            >
-              {messages.phase4.allTopics}
-            </button>
-            {topics.map((topic) => (
-              <button
-                key={topic}
-                type="button"
-                onClick={() => setSelectedTopic(topic)}
-                className={`rounded-xl px-3 py-1.5 text-xs font-semibold ${
-                  selectedTopic === topic
-                    ? "bg-[var(--accent)] text-[var(--accent-ink)]"
-                    : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
-                }`}
-              >
-                {topic}
-              </button>
-            ))}
-          </div>
         </div>
       </section>
+
+      {/* Sticky Topics Bar */}
+      <div className="sticky top-[74px] z-30 rounded-2xl border border-[var(--border)] bg-[var(--surface)]/95 p-3 shadow-sm backdrop-blur-md">
+        <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+          <button
+            type="button"
+            onClick={() => setSelectedTopic("all")}
+            className={`shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+              selectedTopic === "all"
+                ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
+            }`}
+          >
+            {messages.phase4.allTopics}
+          </button>
+          {topics.map((topic) => (
+            <button
+              key={topic}
+              type="button"
+              onClick={() => {
+                setSelectedTopic(topic);
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              }}
+              className={`shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+                selectedTopic === topic
+                  ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                  : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
+              }`}
+            >
+              {topic}
+            </button>
+          ))}
+        </div>
+      </div>
 
       {/* Sections & Entries */}
       <section className="space-y-8">

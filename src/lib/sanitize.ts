@@ -35,7 +35,7 @@ export function sanitizeHtml(dirty: string): string {
 
 export const BookmarkItemSchema = z.object({
   id: z.string().min(1).max(160),
-  kind: z.enum(["stage", "passage", "relationship", "legislation"]),
+  kind: z.enum(["stage", "passage", "relationship", "legislation", "topic"]),
   title: z.string().min(1).max(300),
   subtitle: z.string().max(300).optional().default(""),
   href: z.string().min(1).max(400),

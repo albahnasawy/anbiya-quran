@@ -3,7 +3,7 @@
   "trackId": "chronological",
   "prophetNameAr": "داود",
   "title": "قصة نبي الله داود بالترتيب الزمني",
-  "subtitle": "7 مرحلة، 30 آية",
+  "subtitle": "7 مرحلة، 31 آية",
   "intro": "قصة نبي الله داود مرتبة على تسلسل أحداثها لا على ترتيب المصحف: من جالوت إلى الملك والحكم ثم آله.",
   "sourceId": "5cxl6alplba2",
   "sourceUrl": "https://files.instinct.com/5cxl6alplba2",
@@ -15,7 +15,7 @@
       },
       {
         "label": "الآيات",
-        "value": "30 آية في 16 موضعاً"
+        "value": "31 آية في 16 موضعاً"
       },
       {
         "label": "الترتيب",
@@ -27,7 +27,7 @@
       }
     ],
     "stagesCount": 7,
-    "versesCount": 30,
+    "versesCount": 31,
     "passagesCount": 16
   },
   "methodologyHeading": "كيف رتبت المراحل",
@@ -48,8 +48,8 @@
     {
       "order": 3,
       "title": "حكمه في الحرث مع نبي الله سليمان",
-      "verseCountLabel": "آية واحدة",
-      "verseCount": null
+      "verseCountLabel": "1 آية",
+      "verseCount": 1
     },
     {
       "order": 4,
@@ -60,8 +60,8 @@
     {
       "order": 5,
       "title": "جعله خليفة في الأرض",
-      "verseCountLabel": "آية واحدة",
-      "verseCount": null
+      "verseCountLabel": "1 آية",
+      "verseCount": 1
     },
     {
       "order": 6,
@@ -72,8 +72,8 @@
     {
       "order": 7,
       "title": "ذكر نبي الله داود في مواضع أخرى",
-      "verseCountLabel": "7 آيات",
-      "verseCount": 7
+      "verseCountLabel": "8 آيات",
+      "verseCount": 8
     }
   ],
   "stages": [
@@ -660,7 +660,7 @@
       "order": 7,
       "rawTitle": "7. ذكر نبي الله داود في مواضع أخرى",
       "title": "ذكر نبي الله داود في مواضع أخرى",
-      "versesCount": 7,
+      "versesCount": 8,
       "passages": [
         {
           "id": "dawud-stage-7-p1",
@@ -694,9 +694,9 @@
           "id": "dawud-stage-7-p2",
           "surahNumber": 5,
           "surahName": "المائدة",
-          "ayahRangeLabel": "الآية 78",
+          "ayahRangeLabel": "من الآية 78 إلى 79",
           "ayahStart": 78,
-          "ayahEnd": 78,
+          "ayahEnd": 79,
           "verses": [
             {
               "surahNumber": 5,
@@ -715,6 +715,13 @@
                 "page": 121,
                 "code": "ﱓ"
               }
+            },
+            {
+              "surahNumber": 5,
+              "surahName": "المائدة",
+              "ayahNumber": 79,
+              "verseKey": "5:79",
+              "textUthmani": "كَانُوا۟ لَا يَتَنَاهَوْنَ عَن مُّنكَرٍ فَعَلُوهُ ۚ لَبِئْسَ مَا كَانُوا۟ يَفْعَلُونَ"
             }
           ]
         },

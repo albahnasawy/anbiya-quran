@@ -3,7 +3,7 @@
   "trackId": "chronological",
   "prophetNameAr": "موسى",
   "title": "قصة نبي الله موسى بالترتيب الزمني",
-  "subtitle": "17 مرحلة، 461 آية",
+  "subtitle": "17 مرحلة، 469 آية",
   "intro": "قصة نبي الله موسى عليه السلام مرتبة على تسلسل أحداثها من مولده حتى ما بعده، على خلاف ترتيب المصحف.",
   "sourceId": "zbn9zabgtb8t",
   "sourceUrl": "https://files.instinct.com/zbn9zabgtb8t",
@@ -15,7 +15,7 @@
       },
       {
         "label": "الآيات",
-        "value": "461 آية في 94 موضعاً"
+        "value": "469 آية في 95 موضعاً"
       },
       {
         "label": "الترتيب",
@@ -27,8 +27,8 @@
       }
     ],
     "stagesCount": 17,
-    "versesCount": 461,
-    "passagesCount": 94
+    "versesCount": 469,
+    "passagesCount": 95
   },
   "methodologyHeading": "كيف رتبت المراحل",
   "methodologyText": "الترتيب هنا اجتهاد للعرض، وليس ترتيباً قرآنياً؛ ترتيب المصحف هو الأصل. بُني الترتيب على ما تدل عليه الآيات نفسها: صيغ التعقيب في النص مثل «ثم» و«فلما»، وإحالة الآية إلى ما قبلها مثل «فَلَبِثْتَ سِنِينَ فِىٓ أَهْلِ مَدْيَنَ ثُمَّ جِئْتَ عَلَىٰ قَدَرٍ يَـٰمُوسَىٰ»، وتطابق القصة الواحدة في السور المختلفة. وحيث لا يحدد النص الترتيب، وُضعت المرحلة في موضعها من سياق القصة: البقرة والخضر وقارون بعد التيه لأنها تقع في زمنه. الآيات التي لا تحكي واقعة بل تذكر نبي الله موسى أو تثني عليه جُمعت في آخر القسم.",
@@ -60,8 +60,8 @@
     {
       "order": 5,
       "title": "الدعوة عند فرعون والمحاورة",
-      "verseCountLabel": "77 آية",
-      "verseCount": 77
+      "verseCountLabel": "84 آية",
+      "verseCount": 84
     },
     {
       "order": 6,
@@ -126,8 +126,8 @@
     {
       "order": 16,
       "title": "بعد نبي الله موسى: الكتاب وبني إسرائيل",
-      "verseCountLabel": "18 آية",
-      "verseCount": 18
+      "verseCountLabel": "19 آية",
+      "verseCount": 19
     },
     {
       "order": 17,
@@ -1808,7 +1808,7 @@
       "order": 5,
       "rawTitle": "5. الدعوة عند فرعون والمحاورة",
       "title": "الدعوة عند فرعون والمحاورة",
-      "versesCount": 77,
+      "versesCount": 84,
       "passages": [
         {
           "id": "musa-stage-5-p1",
@@ -3012,9 +3012,9 @@
           "id": "musa-stage-5-p11",
           "surahNumber": 40,
           "surahName": "غافر",
-          "ayahRangeLabel": "من الآية 23 إلى 27",
+          "ayahRangeLabel": "من الآية 23 إلى 29",
           "ayahStart": 23,
-          "ayahEnd": 27,
+          "ayahEnd": 29,
           "verses": [
             {
               "surahNumber": 40,
@@ -3105,6 +3105,20 @@
                 "page": 470,
                 "code": "ﱢ"
               }
+            },
+            {
+              "surahNumber": 40,
+              "surahName": "غافر",
+              "ayahNumber": 28,
+              "verseKey": "40:28",
+              "textUthmani": "وَقَالَ رَجُلٌ مُّؤْمِنٌ مِّنْ ءَالِ فِرْعَوْنَ يَكْتُمُ إِيمَـٰنَهُۥٓ أَتَقْتُلُونَ رَجُلًا أَن يَقُولَ رَبِّىَ ٱللَّهُ وَقَدْ جَآءَكُم بِٱلْبَيِّنَـٰتِ مِن رَّبِّكُمْ ۖ وَإِن يَكُ كَـٰذِبًا فَعَلَيْهِ كَذِبُهُۥ ۖ وَإِن يَكُ صَادِقًا يُصِبْكُم بَعْضُ ٱلَّذِى يَعِدُكُمْ ۖ إِنَّ ٱللَّهَ لَا يَهْدِى مَنْ هُوَ مُسْرِفٌ كَذَّابٌ"
+            },
+            {
+              "surahNumber": 40,
+              "surahName": "غافر",
+              "ayahNumber": 29,
+              "verseKey": "40:29",
+              "textUthmani": "يَـٰقَوْمِ لَكُمُ ٱلْمُلْكُ ٱلْيَوْمَ ظَـٰهِرِينَ فِى ٱلْأَرْضِ فَمَن يَنصُرُنَا مِنۢ بَأْسِ ٱللَّهِ إِن جَآءَنَا ۚ قَالَ فِرْعَوْنُ مَآ أُرِيكُمْ إِلَّا مَآ أَرَىٰ وَمَآ أَهْدِيكُمْ إِلَّا سَبِيلَ ٱلرَّشَادِ"
             }
           ]
         },
@@ -3112,10 +3126,34 @@
           "id": "musa-stage-5-p12",
           "surahNumber": 40,
           "surahName": "غافر",
-          "ayahRangeLabel": "الآية 37",
-          "ayahStart": 37,
-          "ayahEnd": 37,
+          "ayahRangeLabel": "الآية 32",
+          "ayahStart": 32,
+          "ayahEnd": 32,
           "verses": [
+            {
+              "surahNumber": 40,
+              "surahName": "غافر",
+              "ayahNumber": 32,
+              "verseKey": "40:32",
+              "textUthmani": "وَيَـٰقَوْمِ إِنِّىٓ أَخَافُ عَلَيْكُمْ يَوْمَ ٱلتَّنَادِ"
+            }
+          ]
+        },
+        {
+          "id": "musa-stage-5-p13",
+          "surahNumber": 40,
+          "surahName": "غافر",
+          "ayahRangeLabel": "من الآية 36 إلى 39",
+          "ayahStart": 36,
+          "ayahEnd": 39,
+          "verses": [
+            {
+              "surahNumber": 40,
+              "surahName": "غافر",
+              "ayahNumber": 36,
+              "verseKey": "40:36",
+              "textUthmani": "وَقَالَ فِرْعَوْنُ يَـٰهَـٰمَـٰنُ ٱبْنِ لِى صَرْحًا لَّعَلِّىٓ أَبْلُغُ ٱلْأَسْبَـٰبَ"
+            },
             {
               "surahNumber": 40,
               "surahName": "غافر",
@@ -3133,11 +3171,42 @@
                 "page": 471,
                 "code": "ﲟ"
               }
+            },
+            {
+              "surahNumber": 40,
+              "surahName": "غافر",
+              "ayahNumber": 38,
+              "verseKey": "40:38",
+              "textUthmani": "وَقَالَ ٱلَّذِىٓ ءَامَنَ يَـٰقَوْمِ ٱتَّبِعُونِ أَهْدِكُمْ سَبِيلَ ٱلرَّشَادِ"
+            },
+            {
+              "surahNumber": 40,
+              "surahName": "غافر",
+              "ayahNumber": 39,
+              "verseKey": "40:39",
+              "textUthmani": "يَـٰقَوْمِ إِنَّمَا هَـٰذِهِ ٱلْحَيَوٰةُ ٱلدُّنْيَا مَتَـٰعٌ وَإِنَّ ٱلْـَٔاخِرَةَ هِىَ دَارُ ٱلْقَرَارِ"
             }
           ]
         },
         {
-          "id": "musa-stage-5-p13",
+          "id": "musa-stage-5-p14",
+          "surahNumber": 40,
+          "surahName": "غافر",
+          "ayahRangeLabel": "الآية 45",
+          "ayahStart": 45,
+          "ayahEnd": 45,
+          "verses": [
+            {
+              "surahNumber": 40,
+              "surahName": "غافر",
+              "ayahNumber": 45,
+              "verseKey": "40:45",
+              "textUthmani": "فَوَقَىٰهُ ٱللَّهُ سَيِّـَٔاتِ مَا مَكَرُوا۟ ۖ وَحَاقَ بِـَٔالِ فِرْعَوْنَ سُوٓءُ ٱلْعَذَابِ"
+            }
+          ]
+        },
+        {
+          "id": "musa-stage-5-p15",
           "surahNumber": 43,
           "surahName": "الزخرف",
           "ayahRangeLabel": "من الآية 46 إلى 50",
@@ -3237,7 +3306,7 @@
           ]
         },
         {
-          "id": "musa-stage-5-p14",
+          "id": "musa-stage-5-p16",
           "surahNumber": 79,
           "surahName": "النازعات",
           "ayahRangeLabel": "من الآية 20 إلى 24",
@@ -8215,15 +8284,15 @@
       "order": 16,
       "rawTitle": "16. بعد نبي الله موسى: الكتاب وبني إسرائيل",
       "title": "بعد نبي الله موسى: الكتاب وبني إسرائيل",
-      "versesCount": 18,
+      "versesCount": 19,
       "passages": [
         {
           "id": "musa-stage-16-p1",
           "surahNumber": 2,
           "surahName": "البقرة",
-          "ayahRangeLabel": "الآية 246",
+          "ayahRangeLabel": "من الآية 246 إلى 248",
           "ayahStart": 246,
-          "ayahEnd": 246,
+          "ayahEnd": 248,
           "verses": [
             {
               "surahNumber": 2,
@@ -8242,17 +8311,14 @@
                 "page": 40,
                 "code": "ﱻ"
               }
-            }
-          ]
-        },
-        {
-          "id": "musa-stage-16-p2",
-          "surahNumber": 2,
-          "surahName": "البقرة",
-          "ayahRangeLabel": "الآية 248",
-          "ayahStart": 248,
-          "ayahEnd": 248,
-          "verses": [
+            },
+            {
+              "surahNumber": 2,
+              "surahName": "البقرة",
+              "ayahNumber": 247,
+              "verseKey": "2:247",
+              "textUthmani": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ ٱللَّهَ قَدْ بَعَثَ لَكُمْ طَالُوتَ مَلِكًا ۚ قَالُوٓا۟ أَنَّىٰ يَكُونُ لَهُ ٱلْمُلْكُ عَلَيْنَا وَنَحْنُ أَحَقُّ بِٱلْمُلْكِ مِنْهُ وَلَمْ يُؤْتَ سَعَةً مِّنَ ٱلْمَالِ ۚ قَالَ إِنَّ ٱللَّهَ ٱصْطَفَىٰهُ عَلَيْكُمْ وَزَادَهُۥ بَسْطَةً فِى ٱلْعِلْمِ وَٱلْجِسْمِ ۖ وَٱللَّهُ يُؤْتِى مُلْكَهُۥ مَن يَشَآءُ ۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ"
+            },
             {
               "surahNumber": 2,
               "surahName": "البقرة",
@@ -8274,7 +8340,7 @@
           ]
         },
         {
-          "id": "musa-stage-16-p3",
+          "id": "musa-stage-16-p2",
           "surahNumber": 17,
           "surahName": "الإسراء",
           "ayahRangeLabel": "من الآية 2 إلى 8",
@@ -8410,7 +8476,7 @@
           ]
         },
         {
-          "id": "musa-stage-16-p4",
+          "id": "musa-stage-16-p3",
           "surahNumber": 28,
           "surahName": "القصص",
           "ayahRangeLabel": "من الآية 43 إلى 46",
@@ -8492,7 +8558,7 @@
           ]
         },
         {
-          "id": "musa-stage-16-p5",
+          "id": "musa-stage-16-p4",
           "surahNumber": 32,
           "surahName": "السجدة",
           "ayahRangeLabel": "من الآية 23 إلى 24",
@@ -8538,7 +8604,7 @@
           ]
         },
         {
-          "id": "musa-stage-16-p6",
+          "id": "musa-stage-16-p5",
           "surahNumber": 40,
           "surahName": "غافر",
           "ayahRangeLabel": "من الآية 53 إلى 55",

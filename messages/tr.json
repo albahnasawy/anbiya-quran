@@ -13,7 +13,8 @@
     "library": "Kitaplığım",
     "about": "Metodoloji",
     "search": "Ara",
-    "searchShortcut": "Ctrl+K"
+    "searchShortcut": "Ctrl+K",
+    "topics": "Kur’an Konuları"
   },
   "themes": {
     "label": "Tema",
@@ -61,7 +62,8 @@
     "exploreRelDesc": "Kur'an ve İbn Kesir tefsirinden 42 belgelenmiş bağ ve soy haritası.",
     "exploreLegDesc": "17 bölümde peygamberlere göre ilahi emirler ve 20 kapsamlı Ahkam ayetleri bölümü.",
     "exploreSurahDesc": "114 surenin tamamında geçen peygamberleri ve etkileşimli grafikleri inceleyin.",
-    "exploreCompareDesc": "İki peygamberi ortak sureler, aşamalar ve hükümler açısından karşılaştırın."
+    "exploreCompareDesc": "İki peygamberi ortak sureler, aşamalar ve hükümler açısından karşılaştırın.",
+    "readingTimeUnit": "dk okuma"
   },
   "prophet": {
     "backToIndex": "Dizine Dön",
@@ -89,7 +91,8 @@
     "noRulingsNotice": "Bu peygamber, ayetlerde kendisine doğrudan hüküm nispet edilmeyenler bölümünde yer almaktadır.",
     "prevProphet": "Önceki Peygamber",
     "nextProphet": "Sonraki Peygamber",
-    "surahListHeading": "İsmin Açıkça Geçtiği Sureler"
+    "surahListHeading": "İsmin Açıkça Geçtiği Sureler",
+    "copiedToast": "Ayet kopyalandı"
   },
   "search": {
     "title": "Kapsamlı Ansiklopedi Araması",
@@ -175,7 +178,9 @@
     "exportBackup": "Yedeği Dışa Aktar",
     "importBackup": "Yedeği İçe Aktar",
     "importSuccess": "Yedek doğrulandı ve başarıyla yüklendi.",
-    "importError": "İçe aktarma başarısız: geçerli bir yedek dosyası seçin."
+    "importError": "İçe aktarma başarısız: geçerli bir yedek dosyası seçin.",
+    "jumpTitle": "Bağlantılara hızlı geçiş",
+    "jumpAll": "Tümünü göster"
   },
   "prophets": {
     "adam": "Âdem",
@@ -327,5 +332,48 @@
     "offlineReadyBtn": "Tüm Ansiklopedi Çevrimdışı Kaydedildi",
     "offlineError": "Bazı sayfalar şu anda kaydedilemedi; bağlantınızı kontrol edip tekrar deneyin.",
     "close": "Kapat"
+  },
+  "topics": {
+    "pageTitle": "Kapsamlı Kur’an Konuları",
+    "volumesLabel": "bölüm",
+    "versesLabel": "ayet",
+    "sectionSingular": "alt başlık",
+    "sectionPlural": "alt başlık",
+    "surahsLabel": "sure",
+    "loadMore": "Daha fazla göster",
+    "remainingPassages": "bölüm kaldı",
+    "volumes": {
+      "creed": {
+        "title": "İnanç ve Gayb",
+        "desc": "Tevhid ve inanç, ahiret, Kur’an ve vahiy ile kâinat, yaratılış ve insan hakkındaki ayetler."
+      },
+      "ethics": {
+        "title": "Ahlak, Öğüt ve Edep",
+        "desc": "Ahlak ve edep, öğüt ve nimet hatırlatmaları, dua ve zikir ile meseller hakkındaki ayetler."
+      },
+      "rulings": {
+        "title": "Hükümler ve Muamelat",
+        "desc": "Sure sırasına göre ibadet, şer’i hükümler ve toplumsal muamelat ayetleri."
+      },
+      "stories": {
+        "title": "Kıssalar, Tartışma ve Siyer",
+        "desc": "Geçmiş ümmetlerin kıssaları, inkârcı ve münafıklarla tartışmalar, davet olayları ve müminler."
+      }
+    },
+    "sections": {
+      "creed-tawheed": "İnanç ve Tevhid",
+      "creed-hereafter": "Ahiret Günü",
+      "creed-quran": "Kur’an ve Vahiy",
+      "creed-creation": "Kâinat, Yaratılış ve İnsan",
+      "ethics-manners": "Ahlak ve Edep",
+      "ethics-reminders": "Öğütler ve Nimetler",
+      "ethics-dua": "Dua ve Zikir",
+      "ethics-parables": "Meseller ve Anlatım Sanatları",
+      "rulings-main": "Şer’i Hükümler",
+      "stories-nations": "Geçmiş Ümmetlerin Haberleri",
+      "stories-debate": "İnkârcı ve Münafıklarla Tartışma",
+      "stories-seerah": "Siyer ve Davet Olayları",
+      "stories-believers": "Müminler ve Ümmet"
+    }
   }
 }

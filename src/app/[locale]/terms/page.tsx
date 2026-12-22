@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ExternalLink, Scale } from "lucide-react";
 import { LOCALES, getMessages, isValidLocale } from "@/lib/i18n";
+import { buildPageMetadata } from "@/lib/seo";
 import { GeometricDivider } from "@/components/ui/GeometricDivider";
 
 export function generateStaticParams() {
@@ -18,10 +19,13 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
   const messages = getMessages(locale);
-  return {
+  return buildPageMetadata({
+    locale,
+    segment: "/terms",
     title: messages.terms.title,
     description: messages.terms.subtitle,
-  };
+    brandName: messages.brand.name,
+  });
 }
 
 export default async function TermsPage({

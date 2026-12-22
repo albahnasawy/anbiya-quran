@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getMasterIndex } from "@/lib/corpus";
 import { getMessages, isValidLocale } from "@/lib/i18n";
+import { buildPageMetadata } from "@/lib/seo";
 import { LibraryClient } from "@/components/library/LibraryClient";
 
 export async function generateMetadata({
@@ -13,10 +14,13 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
   const messages = getMessages(locale);
-  return {
+  return buildPageMetadata({
+    locale,
+    segment: "/library",
     title: messages.nav.library,
     description: messages.about.offlineBody,
-  };
+    brandName: messages.brand.name,
+  });
 }
 
 export default async function LibraryPage({

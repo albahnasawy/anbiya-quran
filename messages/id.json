@@ -13,7 +13,8 @@
     "library": "Pustaka Saya",
     "about": "Metodologi",
     "search": "Cari",
-    "searchShortcut": "Ctrl+K"
+    "searchShortcut": "Ctrl+K",
+    "topics": "Topik Al-Quran"
   },
   "themes": {
     "label": "Tema",
@@ -61,7 +62,8 @@
     "exploreRelDesc": "Peta silsilah dan 42 hubungan antar-nabi dari Al-Quran dan Tafsir Ibnu Katsir.",
     "exploreLegDesc": "Hukum ilahi per nabi dalam 17 bagian, mencakup 20 bab komprehensif Ayat al-Ahkam.",
     "exploreSurahDesc": "Jelajahi 114 surah dan lihat nabi yang disebut beserta statistik interaktif.",
-    "exploreCompareDesc": "Bandingkan dua nabi secara berdampingan dalam surah, tahap, dan syariat."
+    "exploreCompareDesc": "Bandingkan dua nabi secara berdampingan dalam surah, tahap, dan syariat.",
+    "readingTimeUnit": "mnt baca"
   },
   "prophet": {
     "backToIndex": "Kembali ke Indeks",
@@ -89,7 +91,8 @@
     "noRulingsNotice": "Nabi ini termasuk dalam bagian nabi yang tidak memiliki hukum eksplisit dalam ayat.",
     "prevProphet": "Nabi Sebelumnya",
     "nextProphet": "Nabi Berikutnya",
-    "surahListHeading": "Surah yang Menyebut Nama Secara Eksplisit"
+    "surahListHeading": "Surah yang Menyebut Nama Secara Eksplisit",
+    "copiedToast": "Ayat berhasil disalin"
   },
   "search": {
     "title": "Pencarian Ensiklopedia Offline",
@@ -175,7 +178,9 @@
     "exportBackup": "Ekspor Cadangan",
     "importBackup": "Impor Cadangan",
     "importSuccess": "Cadangan berhasil divalidasi dan diimpor.",
-    "importError": "Impor gagal: pastikan Anda memilih file cadangan yang valid."
+    "importError": "Impor gagal: pastikan Anda memilih file cadangan yang valid.",
+    "jumpTitle": "Lompat cepat ke hubungan",
+    "jumpAll": "Tampilkan semua"
   },
   "prophets": {
     "adam": "Adam",
@@ -327,5 +332,48 @@
     "offlineReadyBtn": "Ensiklopedia Lengkap Tersimpan Offline",
     "offlineError": "Gagal menyimpan sebagian halaman; periksa koneksi internet dan coba lagi.",
     "close": "Tutup"
+  },
+  "topics": {
+    "pageTitle": "Topik-Topik Al-Quran Terpadu",
+    "volumesLabel": "bab",
+    "versesLabel": "ayat",
+    "sectionSingular": "bagian",
+    "sectionPlural": "bagian",
+    "surahsLabel": "surah",
+    "loadMore": "Tampilkan lagi",
+    "remainingPassages": "bagian tersisa",
+    "volumes": {
+      "creed": {
+        "title": "Akidah & Gaib",
+        "desc": "Ayat-ayat tentang tauhid dan akidah, hari akhir, Al-Quran dan wahyu, serta alam semesta dan penciptaan."
+      },
+      "ethics": {
+        "title": "Akhlak, Nasihat & Adab",
+        "desc": "Ayat-ayat tentang akhlak dan adab, nasihat dan pengingat nikmat, doa dan zikir, serta perumpamaan."
+      },
+      "rulings": {
+        "title": "Hukum & Muamalah",
+        "desc": "Kumpulan ayat hukum syariat, ibadah, dan muamalah yang disusun berdasarkan surah."
+      },
+      "stories": {
+        "title": "Kisah, Debat & Sirah",
+        "desc": "Kisah umat terdahulu, perdebatan dengan para pendusta dan munafik, sirah dakwah, dan kaum mukmin."
+      }
+    },
+    "sections": {
+      "creed-tawheed": "Akidah & Tauhid",
+      "creed-hereafter": "Hari Akhir",
+      "creed-quran": "Al-Quran & Wahyu",
+      "creed-creation": "Semesta, Penciptaan & Manusia",
+      "ethics-manners": "Akhlak & Adab",
+      "ethics-reminders": "Nasihat, Nikmat & Pengingat",
+      "ethics-dua": "Doa & Zikir",
+      "ethics-parables": "Perumpamaan & Majas",
+      "rulings-main": "Hukum Syariat",
+      "stories-nations": "Kisah Umat Terdahulu",
+      "stories-debate": "Debat dengan Pendusta & Munafik",
+      "stories-seerah": "Sirah & Peristiwa Dakwah",
+      "stories-believers": "Kaum Mukmin & Umat"
+    }
   }
 }

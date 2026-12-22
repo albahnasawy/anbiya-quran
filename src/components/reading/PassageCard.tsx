@@ -165,7 +165,11 @@ export function PassageCard({
           <button
             type="button"
             onClick={handleCopy}
-            className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-medium text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--ink)] sm:min-h-0 sm:px-2.5 sm:py-1"
+            className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors sm:min-h-0 sm:px-2.5 sm:py-1 ${
+              copied
+                ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
+                : "border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--ink)]"
+            }`}
           >
             {copied ? (
               <Check className="h-3.5 w-3.5 text-[var(--accent)]" />
@@ -200,6 +204,18 @@ export function PassageCard({
           </a>
         </div>
       </div>
+
+      {/* Copy confirmation toast */}
+      {copied && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="no-print mb-3 inline-flex items-center gap-1.5 rounded-xl border border-[var(--accent)]/40 bg-[var(--accent-soft)] px-3 py-1.5 text-xs font-semibold text-[var(--accent)]"
+        >
+          <Check className="h-3.5 w-3.5 shrink-0" />
+          <span>{messages.prophet.copiedToast}</span>
+        </div>
+      )}
 
       {/* Verbatim Madinah Mushaf QCF V2 Quran Verses on solid high-contrast reading surface */}
       <QcfPassageVerses

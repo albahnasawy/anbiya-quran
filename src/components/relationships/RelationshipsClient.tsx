@@ -331,6 +331,51 @@ export function RelationshipsClient({
         </section>
       )}
 
+      {/* Quick-jump index for all relationships grouped by section/type */}
+      <section className="editorial-card rounded-2xl p-4 sm:p-5">
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-sm font-bold text-[var(--ink)]">
+            {messages.phase4.jumpTitle} ({formatNum(data.declaredStats.entriesCount)})
+          </h2>
+          {(selectedSlug || basisFilter !== "all" || query) && (
+            <button
+              type="button"
+              onClick={() => {
+                setSelectedSlug("");
+                setBasisFilter("all");
+                setQuery("");
+              }}
+              className="rounded-lg bg-[var(--accent-soft)] px-2.5 py-1 text-xs font-semibold text-[var(--accent)]"
+            >
+              {messages.phase4.jumpAll}
+            </button>
+          )}
+        </div>
+        <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+          {data.sections.map((sec) => (
+            <div
+              key={`jump-${sec.id}`}
+              className="rounded-xl border border-[var(--border)] bg-[var(--bg)] p-3"
+            >
+              <p className="mb-2 text-xs font-bold text-[var(--accent)]">
+                {toArabicIndicDigits(sec.order)}. {sec.title} ({formatNum(sec.entries.length)})
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {sec.entries.map((entry) => (
+                  <a
+                    key={`jump-link-${entry.id}`}
+                    href={`#${entry.id}`}
+                    className="rounded-lg border border-[var(--border)] bg-[var(--surface)] px-2 py-1 text-[11px] font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                  >
+                    {entry.title}
+                  </a>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Filtered Sections & Evidence Cards */}
       <section className="space-y-8">
         {filteredSections.map((sec) => (

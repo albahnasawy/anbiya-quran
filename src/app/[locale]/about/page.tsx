@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { BookOpenCheck, ExternalLink, ShieldCheck } from "lucide-react";
 import { getAnalytics } from "@/lib/corpus";
 import { getMessages, isValidLocale } from "@/lib/i18n";
-import { toArabicIndicDigits } from "@/lib/arabic-normalize";
+import { buildPageMetadata } from "@/lib/seo";
 import { GeometricDivider } from "@/components/ui/GeometricDivider";
 
 export async function generateMetadata({
@@ -15,10 +15,13 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
   const messages = getMessages(locale);
-  return {
+  return buildPageMetadata({
+    locale,
+    segment: "/about",
     title: messages.about.title,
     description: messages.about.subtitle,
-  };
+    brandName: messages.brand.name,
+  });
 }
 
 export default async function AboutPage({

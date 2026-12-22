@@ -4,8 +4,8 @@
     "totalProphets": 25,
     "uluAlAzmCount": 5,
     "totalStoryStages": 162,
-    "totalStoryVerses": 1820,
-    "totalStoryPassages": 511,
+    "totalStoryVerses": 1832,
+    "totalStoryPassages": 514,
     "totalRelationshipSections": 8,
     "totalRelationshipEntries": 42,
     "totalRelationshipVerses": 180,
@@ -162,8 +162,8 @@
       "mentionCount": 69,
       "indexSurahCount": 25,
       "storyStagesCount": 12,
-      "storyVersesCount": 222,
-      "storyPassagesCount": 52,
+      "storyVersesCount": 223,
+      "storyPassagesCount": 53,
       "companionTracksCount": 0,
       "relationshipsCount": 21,
       "legislationsCount": 2,
@@ -386,8 +386,8 @@
       "mentionCount": 136,
       "indexSurahCount": 34,
       "storyStagesCount": 17,
-      "storyVersesCount": 461,
-      "storyPassagesCount": 94,
+      "storyVersesCount": 469,
+      "storyPassagesCount": 95,
       "companionTracksCount": 0,
       "relationshipsCount": 14,
       "legislationsCount": 7,
@@ -489,7 +489,7 @@
       "mentionCount": 16,
       "indexSurahCount": 9,
       "storyStagesCount": 7,
-      "storyVersesCount": 30,
+      "storyVersesCount": 31,
       "storyPassagesCount": 16,
       "companionTracksCount": 0,
       "relationshipsCount": 5,
@@ -647,8 +647,8 @@
       "mentionCount": 25,
       "indexSurahCount": 11,
       "storyStagesCount": 9,
-      "storyVersesCount": 101,
-      "storyPassagesCount": 35,
+      "storyVersesCount": 103,
+      "storyPassagesCount": 36,
       "companionTracksCount": 0,
       "relationshipsCount": 10,
       "legislationsCount": 4,
@@ -1078,7 +1078,7 @@
         "chronologicalOrder": 6,
         "isUluAlAzm": true,
         "mentionCount": 69,
-        "storyVersesCount": 222
+        "storyVersesCount": 223
       },
       {
         "id": "lut",
@@ -1142,7 +1142,7 @@
         "chronologicalOrder": 14,
         "isUluAlAzm": true,
         "mentionCount": 136,
-        "storyVersesCount": 461
+        "storyVersesCount": 469
       },
       {
         "id": "harun",
@@ -1166,7 +1166,7 @@
         "chronologicalOrder": 17,
         "isUluAlAzm": false,
         "mentionCount": 16,
-        "storyVersesCount": 30
+        "storyVersesCount": 31
       },
       {
         "id": "sulayman",
@@ -1222,7 +1222,7 @@
         "chronologicalOrder": 24,
         "isUluAlAzm": true,
         "mentionCount": 25,
-        "storyVersesCount": 101
+        "storyVersesCount": 103
       },
       {
         "id": "muhammad",

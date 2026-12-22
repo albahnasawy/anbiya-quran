@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const slugs = getAllProphetSlugs();
   const staticSegments = [
     "",
+    "/topics",
     "/relationships",
     "/legislations",
     "/explorer",

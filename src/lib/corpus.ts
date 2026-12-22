@@ -6,6 +6,7 @@ import type {
   LegislationsData,
   MasterIndexData,
   ProphetStoryData,
+  QuranTopicsData,
   RelationshipEntry,
   RelationshipsData,
   SurahIndexItem,
@@ -46,6 +47,10 @@ export function getRelationships(): RelationshipsData {
 
 export function getLegislations(): LegislationsData {
   return readJsonCached<LegislationsData>(path.join(CORPUS_DIR, "legislations.json"));
+}
+
+export function getQuranTopics(): QuranTopicsData {
+  return readJsonCached<QuranTopicsData>(path.join(CORPUS_DIR, "quran-topics.json"));
 }
 
 export function getSurahIndex(): SurahIndexItem[] {

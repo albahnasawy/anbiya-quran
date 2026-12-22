@@ -8,6 +8,7 @@ import {
   getRelationships,
 } from "@/lib/corpus";
 import { getMessages, isValidLocale } from "@/lib/i18n";
+import { buildPageMetadata } from "@/lib/seo";
 import { CompareClient } from "@/components/compare/CompareClient";
 
 export async function generateMetadata({
@@ -18,10 +19,13 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
   const messages = getMessages(locale);
-  return {
+  return buildPageMetadata({
+    locale,
+    segment: "/compare",
     title: messages.nav.compare,
     description: messages.home.exploreCompareDesc,
-  };
+    brandName: messages.brand.name,
+  });
 }
 
 export default async function ComparePage({

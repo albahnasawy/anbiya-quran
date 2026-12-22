@@ -7,6 +7,7 @@ import {
   ArrowRight,
   Award,
   BookOpen,
+  Clock,
   Compass,
   GitBranch,
   LayoutGrid,
@@ -355,11 +356,18 @@ export function ProphetIndexClient({
                   </div>
 
                   <div className="mt-4 border-t border-[var(--border)]/70 pt-3">
-                    <div className="flex items-center justify-between text-xs">
-                      <span className="text-[var(--ink-muted)]">
-                        {pct > 0 ? `${messages.home.progress}: ${pct}%` : messages.home.openStory}
+                    <div className="flex items-center justify-between gap-2 text-xs">
+                      <span className="inline-flex items-center gap-2 text-[var(--ink-muted)]">
+                        <span>
+                          {pct > 0 ? `${messages.home.progress}: ${pct}%` : messages.home.openStory}
+                        </span>
+                        <span className="inline-flex items-center gap-1 rounded-md bg-[var(--bg)] px-1.5 py-0.5 text-[11px] font-medium text-[var(--ink-muted)]">
+                          <Clock className="h-3 w-3 text-[var(--accent)]" />
+                          {formatNum(Math.max(1, Math.round(p.storyStats.versesCount / 6)))}{" "}
+                          {messages.home.readingTimeUnit}
+                        </span>
                       </span>
-                      <ForwardArrow className="h-4 w-4 text-[var(--accent)] transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5" />
+                      <ForwardArrow className="h-4 w-4 shrink-0 text-[var(--accent)] transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5" />
                     </div>
                     {pct > 0 && (
                       <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-[var(--bg-subtle)]">
