@@ -8,6 +8,11 @@ import {
   getProphetRelationships,
   getProphetStory,
 } from "@/lib/corpus";
+import {
+  localizeProphetLegislationEntries,
+  localizeProphetRelationshipEntries,
+  localizeProphetStory,
+} from "@/lib/corpus-i18n";
 import { LOCALES, getMessages, isValidLocale } from "@/lib/i18n";
 import { ProphetPageClient } from "@/components/prophet/ProphetPageClient";
 
@@ -78,12 +83,19 @@ export default async function ProphetPage({
   if (currentPos === -1) notFound();
 
   const prophetMeta = sortedByChrono[currentPos];
-  const story = getProphetStory(slug);
-  if (!story) notFound();
+  const rawStory = getProphetStory(slug);
+  if (!rawStory) notFound();
 
   const messages = getMessages(locale);
-  const relationships = getProphetRelationships(slug);
-  const legislations = getProphetLegislations(slug);
+  const story = localizeProphetStory(rawStory, locale);
+  const relationships = localizeProphetRelationshipEntries(
+    getProphetRelationships(slug),
+    locale
+  );
+  const legislations = localizeProphetLegislationEntries(
+    getProphetLegislations(slug),
+    locale
+  );
   const prevProphet = currentPos > 0 ? sortedByChrono[currentPos - 1] : null;
   const nextProphet =
     currentPos < sortedByChrono.length - 1 ? sortedByChrono[currentPos + 1] : null;

@@ -299,7 +299,14 @@
     "backHome": "Ana Sayfaya Dön",
     "errorTitle": "Beklenmeyen Bir Hata Oluştu",
     "errorBody": "Sayfa yüklenirken geçici bir sorun oluştu. Yeniden deneyebilir veya ana sayfaya dönebilirsiniz.",
-    "retry": "Tekrar Dene"
+    "retry": "Tekrar Dene",
+    "expandAll": "Tümünü aç",
+    "collapseAll": "Tümünü kapat",
+    "openStagesStatus": "{total} aşamadan {open} tanesi açık",
+    "versesCount": "ayet",
+    "noSearchResultsTitle": "Aramanızla eşleşen peygamber bulunamadı",
+    "noSearchResultsHint": "Başka bir peygamber veya sure adıyla arayın ya da filtreleri sıfırlayın.",
+    "clearSearch": "Aramayı temizle"
   },
   "pwa": {
     "installBtn": "Uygulamayı Yükle",

@@ -1,0 +1,907 @@
+{
+  "prophets": {
+    "adam": {
+      "title": "Kisah Nabi Adam Menurut Urutan Kronologis",
+      "subtitle": "7 tahap, 82 ayat",
+      "intro": "Kisah Nabi Adam disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari penciptaan dan perintah sujud, hingga tinggal di surga, diturunkan ke bumi, serta kisah kedua putranya.",
+      "stages": {
+        "stage-1": "Penciptaan dan pengangkatannya sebagai khalifah di bumi",
+        "stage-2": "Pengajaran nama-nama segala sesuatu kepadanya",
+        "stage-3": "Sujudnya para malaikat dan keengganan Iblis",
+        "stage-4": "Tinggal di surga dan bisikan setan",
+        "stage-5": "Tobat dan diturunkannya ke bumi",
+        "stage-6": "Dua putra Nabi Adam",
+        "stage-7": "Penyebutan Nabi Adam dan keutamaannya"
+      }
+    },
+    "al-yasa": {
+      "title": "Kisah Nabi Alyasa' Menurut Urutan Kronologis",
+      "subtitle": "2 tahap, 6 ayat",
+      "intro": "Kisah Nabi Alyasa' sebagaimana termaktub dalam Al-Quran: hanya terdapat pada dua tempat, sehingga pembahasannya singkat.",
+      "stages": {
+        "stage-1": "Pemilihannya bersama orang-orang terbaik",
+        "stage-2": "Penyebutan Nabi Alyasa'"
+      }
+    },
+    "ayyub": {
+      "title": "Kisah Nabi Ayyub Menurut Urutan Kronologis",
+      "subtitle": "3 tahap, 8 ayat",
+      "intro": "Kisah Nabi Ayyub disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari seruan doanya kepada Rabbnya hingga diangkatnya penderitaan dan dikembalikannya keluarganya.",
+      "stages": {
+        "stage-1": "Seruan doa Nabi Ayyub kepada Rabbnya",
+        "stage-2": "Pengabulan doa dan diangkatnya penderitaan",
+        "stage-3": "Penyebutan Nabi Ayyub bersama para nabi lainnya"
+      }
+    },
+    "dawud": {
+      "title": "Kisah Nabi Dawud Menurut Urutan Kronologis",
+      "subtitle": "7 tahap, 30 ayat",
+      "intro": "Kisah Nabi Dawud disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari terbunuhnya Jalut hingga kerajaan dan hikmah, lalu keluarganya.",
+      "stages": {
+        "stage-1": "Terbunuhnya Jalut serta anugerah kerajaan dan hikmah",
+        "stage-2": "Penundukan gunung-gunung, burung-burung, dan pelunakan besi",
+        "stage-3": "Keputusannya dalam perkara tanaman bersama Nabi Sulaiman",
+        "stage-4": "Dua pihak yang berselisih dan ujian baginya",
+        "stage-5": "Pengangkatannya sebagai khalifah di bumi",
+        "stage-6": "Keluarga Nabi Dawud dan pewarisan Nabi Sulaiman darinya",
+        "stage-7": "Penyebutan Nabi Dawud pada ayat-ayat lainnya"
+      }
+    },
+    "dhul-kifl": {
+      "title": "Kisah Nabi Dzulkifli Menurut Urutan Kronologis",
+      "subtitle": "2 tahap, 7 ayat",
+      "intro": "Kisah Nabi Dzulkifli sebagaimana termaktub dalam Al-Quran: hanya terdapat pada dua tempat, sehingga pembahasannya singkat.",
+      "stages": {
+        "stage-1": "Penyebutannya bersama orang-orang yang sabar",
+        "stage-2": "Pemilihannya bersama orang-orang terbaik"
+      }
+    },
+    "harun": {
+      "title": "Kisah Nabi Harun Menurut Urutan Kronologis",
+      "subtitle": "6 tahap, 69 ayat",
+      "intro": "Kisah Nabi Harun disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari tugasnya sebagai pendamping Nabi Musa, hingga menghadap Fir'aun, para penyihir, dan peristiwa anak sapi.",
+      "stages": {
+        "stage-1": "Permohonan Nabi Musa agar Nabi Harun menjadi pendampingnya",
+        "stage-2": "Pergi bersama menghadap Fir'aun",
+        "stage-3": "Para penyihir dan keimanan mereka",
+        "stage-4": "Kepergian sementara Nabi Musa dan peristiwa anak sapi",
+        "stage-5": "Nikmat Allah atas keduanya",
+        "stage-6": "Penyebutan Nabi Harun bersama para nabi lainnya"
+      }
+    },
+    "hud": {
+      "title": "Kisah Nabi Hud Menurut Urutan Kronologis",
+      "subtitle": "4 tahap, 66 ayat",
+      "intro": "Kisah Nabi Hud disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari pengutusannya kepada kaum 'Ad, penolakan mereka, hingga angin kencang yang membinasakan mereka.",
+      "stages": {
+        "stage-1": "Pengutusan Nabi Hud kepada kaum 'Ad dan dakwahnya",
+        "stage-2": "Keingkaran kaumnya dan tantangan mereka kepadanya",
+        "stage-3": "Angin kencang, kebinasaan kaum 'Ad, dan keselamatan orang-orang beriman",
+        "stage-4": "Penyebutan Nabi Hud dan kaumnya"
+      }
+    },
+    "ibrahim": {
+      "title": "Kisah Nabi Ibrahim Menurut Urutan Kronologis",
+      "subtitle": "12 tahap, 222 ayat",
+      "intro": "Kisah Nabi Ibrahim disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari kematangan petunjuknya dan dakwah kepada ayahnya, hingga berhala, api, dan hijrah, lalu Baitullah, penyembelihan, dan kabar gembira.",
+      "stages": {
+        "stage-1": "Kematangan petunjuknya dan dakwahnya kepada ayahnya",
+        "stage-2": "Perenungannya atas kerajaan langit dan bumi",
+        "stage-3": "Dakwahnya kepada kaumnya menuju tauhid",
+        "stage-4": "Penghancuran berhala dan perdebatan dengan kaumnya",
+        "stage-5": "Pelemparannya ke dalam api dan keselamatannya",
+        "stage-6": "Perdebatan dengan raja dan permohonan melihat cara menghidupkan yang mati",
+        "stage-7": "Hijrahnya bersama Nabi Luth dan anugerah keturunan",
+        "stage-8": "Ujian dengan berbagai kalimat dan penempatan keturunannya di dekat Baitullah",
+        "stage-9": "Mimpi, penyembelihan, dan tebusan",
+        "stage-10": "Para tamu dan kabar gembira tentang Nabi Ishaq",
+        "stage-11": "Millahnya dan wasiatnya kepada anak-anaknya",
+        "stage-12": "Penyebutan Nabi Ibrahim dan keutamaannya"
+      }
+    },
+    "idris": {
+      "title": "Kisah Nabi Idris Menurut Urutan Kronologis",
+      "subtitle": "2 tahap, 4 ayat",
+      "intro": "Kisah Nabi Idris sebagaimana termaktub dalam Al-Quran: hanya terdapat pada dua tempat, sehingga pembahasannya singkat.",
+      "stages": {
+        "stage-1": "Pujian Allah kepadanya dan pengangkatannya ke martabat yang tinggi",
+        "stage-2": "Penyebutannya bersama orang-orang yang sabar"
+      }
+    },
+    "ilyas": {
+      "title": "Kisah Nabi Ilyas Menurut Urutan Kronologis",
+      "subtitle": "2 tahap, 11 ayat",
+      "intro": "Kisah Nabi Ilyas disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: dakwahnya kepada kaumnya dan pendustaan mereka terhadapnya.",
+      "stages": {
+        "stage-1": "Seruannya agar kaumnya meninggalkan penyembahan berhala Ba'l",
+        "stage-2": "Penyebutan Nabi Ilyas bersama para nabi lainnya"
+      }
+    },
+    "isa": {
+      "title": "Kisah Nabi Isa Menurut Urutan Kronologis",
+      "subtitle": "9 tahap, 101 ayat",
+      "intro": "Kisah Nabi Isa disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari Maryam dan kabar gembira tentang kelahirannya, hingga buaian, risalah, dan kaum Hawariyyun, lalu pengangkatannya dan pertanyaan kepadanya pada hari kiamat.",
+      "stages": {
+        "stage-1": "Pendahuluan: Kelahiran Maryam dan pengasuhannya",
+        "stage-2": "Kabar gembira tentang Nabi Isa",
+        "stage-3": "Kehamilan, kelahiran, dan berbicara dalam buaian",
+        "stage-4": "Risalahnya kepada Bani Israil dan mukjizat-mukjizatnya",
+        "stage-5": "Kaum Hawariyyun dan hidangan dari langit",
+        "stage-6": "Tipu daya terhadapnya dan pengangkatannya",
+        "stage-7": "Pertanyaan kepadanya pada hari kiamat",
+        "stage-8": "Kehambaan Al-Masih dan penjelasan kebenaran tentang dirinya",
+        "stage-9": "Penyebutan Nabi Isa bersama para nabi lainnya"
+      }
+    },
+    "ishaq": {
+      "title": "Kisah Nabi Ishaq Menurut Urutan Kronologis",
+      "subtitle": "5 tahap, 36 ayat",
+      "intro": "Kisah Nabi Ishaq disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari kabar gembira tentang kelahirannya hingga keturunannya dan millah para leluhurnya.",
+      "stages": {
+        "stage-1": "Kabar gembira tentang kelahirannya melalui lisan para malaikat",
+        "stage-2": "Anugerah dirinya bagi Nabi Ibrahim",
+        "stage-3": "Kabar gembira tentang kenabiannya dan keberkahan atasnya",
+        "stage-4": "Keturunannya dan millah para leluhur",
+        "stage-5": "Penyebutan Nabi Ishaq bersama para nabi lainnya"
+      }
+    },
+    "ismail": {
+      "title": "Kisah Nabi Ismail Menurut Urutan Kronologis",
+      "subtitle": "5 tahap, 24 ayat",
+      "intro": "Kisah Nabi Ismail disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf.",
+      "stages": {
+        "stage-1": "Penempatan keturunannya di dekat Baitulharam",
+        "stage-2": "Peninggian fondasi Baitullah bersama Nabi Ibrahim",
+        "stage-3": "Kejujuran dalam menepati janji dan kerasulan",
+        "stage-4": "Wasiat para leluhur dan keimanan kepada wahyu yang diturunkan",
+        "stage-5": "Penyebutan Nabi Ismail bersama para nabi lainnya"
+      }
+    },
+    "lut": {
+      "title": "Kisah Nabi Luth Menurut Urutan Kronologis",
+      "subtitle": "5 tahap, 95 ayat",
+      "intro": "Kisah Nabi Luth disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari keimanannya kepada Nabi Ibrahim, hingga dakwah kepada kaumnya, lalu kedatangan para utusan dan azab.",
+      "stages": {
+        "stage-1": "Keimanannya kepada Nabi Ibrahim dan hijrahnya",
+        "stage-2": "Dakwahnya kepada kaumnya",
+        "stage-3": "Kedatangan para utusan dan jamuannya kepada mereka",
+        "stage-4": "Azab dan keselamatannya bersama keluarganya",
+        "stage-5": "Penyebutan Nabi Luth dan kaumnya"
+      }
+    },
+    "muhammad": {
+      "title": "Peristiwa Dakwah Nabi Muhammad ﷺ dalam Al-Quran Menurut Urutan Kronologis",
+      "subtitle": "15 tahap, 82 ayat",
+      "intro": "Ayat-ayat yang turun berkaitan dengan peristiwa dakwah Nabi Muhammad ﷺ, dari permulaan wahyu hingga Perang Tabuk, disusun menurut urutan peristiwanya. Teks ayat diambil dari Quran.com, dan keterkaitan setiap ayat dengan peristiwanya merujuk pada Tafsir Ibnu Katsir.",
+      "stages": {
+        "mission-events-stage-1": "Permulaan wahyu: Iqra'",
+        "mission-events-stage-2": "Perintah memberi peringatan dan menyampaikan risalah",
+        "mission-events-stage-3": "Isra'",
+        "mission-events-stage-4": "Tipu daya Quraisy dan rencana mereka mengusir dari Makkah",
+        "mission-events-stage-5": "Hijrah dan Gua Tsur",
+        "mission-events-stage-6": "Pemindahan kiblat",
+        "mission-events-stage-7": "Perang Badar",
+        "mission-events-stage-8": "Perang Uhud",
+        "mission-events-stage-9": "Perang Khandaq (Al-Ahzab)",
+        "mission-events-stage-10": "Bani Quraizhah",
+        "mission-events-stage-11": "Peristiwa Ifki (berita bohong)",
+        "mission-events-stage-12": "Perjanjian Hudaibiyah dan Bai'at Ridhwan",
+        "mission-events-stage-13": "Fathu Makkah (Penaklukan Makkah)",
+        "mission-events-stage-14": "Perang Hunain",
+        "mission-events-stage-15": "Perang Tabuk"
+      },
+      "companion": {
+        "explicit-mentions": {
+          "title": "Ayat-Ayat Penyebutan Nabi Muhammad ﷺ Menurut Urutan Kronologis",
+          "subtitle": "5 tahap, 14 ayat",
+          "intro": "Ayat-ayat yang menyebut nama Nabi Muhammad ﷺ secara eksplisit dalam Al-Quran beserta konteks surahnya, disusun berdasarkan urutan turunnya surah di Quran.com.",
+          "stages": {
+            "explicit-mentions-stage-1": "Seorang rasul yang sebelumnya telah berlalu beberapa rasul",
+            "explicit-mentions-stage-2": "Penutup para nabi",
+            "explicit-mentions-stage-3": "Keimanan kepada apa yang diturunkan kepada Nabi Muhammad ﷺ",
+            "explicit-mentions-stage-4": "Kabar gembira tentang seorang rasul yang akan datang bernama Ahmad",
+            "explicit-mentions-stage-5": "Rasulullah dan orang-orang yang bersamanya"
+          }
+        }
+      }
+    },
+    "musa": {
+      "title": "Kisah Nabi Musa Menurut Urutan Kronologis",
+      "subtitle": "17 tahap, 461 ayat",
+      "intro": "Kisah Nabi Musa 'alaihissalam disusun berdasarkan urutan kronologis peristiwanya sejak kelahirannya hingga peristiwa sesudahnya, berbeda dari urutan mushaf.",
+      "stages": {
+        "stage-1": "Penindasan Fir'aun terhadap Bani Israil",
+        "stage-2": "Kelahirannya, penghanyutannya di sungai, dan pengembaliannya kepada ibunya",
+        "stage-3": "Terbunuhnya orang Qibti dan kepergiannya ke Madyan",
+        "stage-4": "Panggilan di Lembah Suci, kerasulan, dan mukjizat-mukjizat",
+        "stage-5": "Dakwah di hadapan Fir'aun dan dialog keduanya",
+        "stage-6": "Para penyihir dan keimanan mereka",
+        "stage-7": "Azab atas pengikut Fir'aun, keluarnya Bani Israil, dan terbelahnya laut",
+        "stage-8": "Setelah menyeberangi laut: Manna, Salwa, air, dan negeri yang dituju",
+        "stage-9": "Janji empat puluh malam dan pendakian Bukit Thur",
+        "stage-10": "Anak sapi, Samiri, dan kembalinya Nabi Musa",
+        "stage-11": "Lauh-lauh Taurat, tujuh puluh orang pilihan, dan tobat",
+        "stage-12": "Tanah Suci dan masa tersesat (Tih)",
+        "stage-13": "Sapi betina Bani Israil",
+        "stage-14": "Nabi Musa dan Khidr",
+        "stage-15": "Qarun",
+        "stage-16": "Setelah Nabi Musa: Al-Kitab dan Bani Israil",
+        "stage-17": "Ayat-ayat penyebutan dan keutamaan"
+      }
+    },
+    "nuh": {
+      "title": "Kisah Nabi Nuh Menurut Urutan Kronologis",
+      "subtitle": "8 tahap, 131 ayat",
+      "intro": "Kisah Nabi Nuh disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari pengutusannya kepada kaumnya, hingga bahtera dan banjir bandang, sampai keadaan setelah diselamatkan.",
+      "stages": {
+        "stage-1": "Pengutusan Nabi Nuh dan dakwahnya kepada kaumnya",
+        "stage-2": "Berpalingnya para pemuka kaum, perdebatan, dan ancaman mereka kepadanya",
+        "stage-3": "Doanya atas kaumnya dan permohonan pertolongan",
+        "stage-4": "Perintah membuat bahtera dan cemoohan kaumnya",
+        "stage-5": "Banjir bandang dan keselamatan orang-orang beriman",
+        "stage-6": "Pertanyaannya tentang putranya dan turunnya dari bahtera",
+        "stage-7": "Keturunannya dan kedudukannya setelah diselamatkan",
+        "stage-8": "Penyebutan Nabi Nuh dan keutamaannya"
+      }
+    },
+    "salih": {
+      "title": "Kisah Nabi Shalih Menurut Urutan Kronologis",
+      "subtitle": "5 tahap, 66 ayat",
+      "intro": "Kisah Nabi Shalih disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari pengutusannya kepada kaum Tsamud, hingga unta betina dan penyembelihannya, lalu suara keras yang membinasakan.",
+      "stages": {
+        "stage-1": "Pengutusan Nabi Shalih kepada kaum Tsamud dan dakwahnya",
+        "stage-2": "Unta betina sebagai mukjizat bagi mereka dan tantangan mereka kepadanya",
+        "stage-3": "Penyembelihan unta betina dan persekongkolan sembilan orang",
+        "stage-4": "Suara keras yang mengguntur dan keselamatan orang-orang beriman",
+        "stage-5": "Penyebutan Nabi Shalih dan kaumnya"
+      }
+    },
+    "shuayb": {
+      "title": "Kisah Nabi Syu'aib Menurut Urutan Kronologis",
+      "subtitle": "3 tahap, 41 ayat",
+      "intro": "Kisah Nabi Syu'aib disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari pengutusannya kepada penduduk Madyan dan Aikah, hingga penolakan para pemuka kaum, lalu gempa dahsyat.",
+      "stages": {
+        "stage-1": "Pengutusan Nabi Syu'aib dan seruannya untuk menyempurnakan takaran dan timbangan",
+        "stage-2": "Penolakan para pemuka kaum dan ancaman mereka kepadanya",
+        "stage-3": "Gempa dahsyat dan keselamatan orang-orang beriman"
+      }
+    },
+    "sulayman": {
+      "title": "Kisah Nabi Sulaiman Menurut Urutan Kronologis",
+      "subtitle": "7 tahap, 51 ayat",
+      "intro": "Kisah Nabi Sulaiman disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari pewarisan kerajaan hingga angin, lembah semut, dan negeri Saba', lalu wafatnya.",
+      "stages": {
+        "stage-1": "Pewarisan kerajaan dari Nabi Dawud",
+        "stage-2": "Penundukan angin dan bangsa jin",
+        "stage-3": "Lembah semut dan bala tentaranya",
+        "stage-4": "Burung Hudhud dan Ratu Saba'",
+        "stage-5": "Ujian dan kembalinya ia berserah diri",
+        "stage-6": "Wafatnya",
+        "stage-7": "Penyebutan Nabi Sulaiman pada ayat-ayat lainnya"
+      }
+    },
+    "yahya": {
+      "title": "Kisah Nabi Yahya Menurut Urutan Kronologis",
+      "subtitle": "3 tahap, 10 ayat",
+      "intro": "Kisah Nabi Yahya disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari kabar gembira tentang kelahirannya hingga hikmah dan sifat-sifat yang Allah anugerahkan kepadanya.",
+      "stages": {
+        "stage-1": "Kabar gembira tentang Nabi Yahya",
+        "stage-2": "Penerimaannya atas Al-Kitab dengan sungguh-sungguh dan sifat-sifatnya",
+        "stage-3": "Penyebutan Nabi Yahya bersama para nabi lainnya"
+      }
+    },
+    "yaqub": {
+      "title": "Kisah Nabi Ya'qub Menurut Urutan Kronologis",
+      "subtitle": "7 tahap, 54 ayat",
+      "intro": "Kisah Nabi Ya'qub disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari kabar gembira tentang kelahirannya hingga kehilangan Nabi Yusuf dan pertemuan kembali, lalu wasiatnya.",
+      "stages": {
+        "stage-1": "Kabar gembira tentang kelahirannya dan anugerah dirinya bagi Nabi Ibrahim",
+        "stage-2": "Mimpi Nabi Yusuf dan peringatannya kepadanya",
+        "stage-3": "Kehilangan Nabi Yusuf dan kesedihannya",
+        "stage-4": "Pengutusan putra-putranya ke Mesir dan kesabarannya",
+        "stage-5": "Baju gamis dan pertemuan kembali",
+        "stage-6": "Wasiatnya kepada putra-putranya menjelang wafat",
+        "stage-7": "Penyebutan Nabi Ya'qub bersama para nabi lainnya"
+      }
+    },
+    "yunus": {
+      "title": "Kisah Nabi Yunus Menurut Urutan Kronologis",
+      "subtitle": "4 tahap, 18 ayat",
+      "intro": "Kisah Nabi Yunus disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari kepergiannya dalam keadaan marah hingga ditelan ikan besar, lalu terdampar di tanah tandus dan keimanan kaumnya.",
+      "stages": {
+        "stage-1": "Kepergiannya dalam keadaan marah dan menaiki kapal",
+        "stage-2": "Ikan besar dan seruan doa di dalam kegelapan",
+        "stage-3": "Terdampar di tanah tandus dan pengutusannya kepada seratus ribu orang",
+        "stage-4": "Penyebutan Nabi Yunus bersama para nabi lainnya"
+      }
+    },
+    "yusuf": {
+      "title": "Kisah Nabi Yusuf Menurut Urutan Kronologis",
+      "subtitle": "14 tahap, 113 ayat",
+      "intro": "Kisah Nabi Yusuf disusun berdasarkan urutan kronologis peristiwanya: mulai dari mimpinya dan tipu daya saudara-saudaranya, hingga sumur, Mesir, dan penjara, lalu pengukuhan kedudukan dan pertemuan dengan ayahnya.",
+      "stages": {
+        "stage-1": "Pendahuluan surah dan mimpi Nabi Yusuf",
+        "stage-2": "Tipu daya saudara-saudaranya dan pelemparannya ke dalam sumur",
+        "stage-3": "Sumur dan penjualannya di Mesir",
+        "stage-4": "Di rumah Al-'Aziz",
+        "stage-5": "Godaan dan terbuktinya kesucian dirinya",
+        "stage-6": "Penjara dan penakwilan mimpi",
+        "stage-7": "Mimpi raja dan keluarnya dari penjara",
+        "stage-8": "Pengukuhan kedudukan dan wewenangnya atas perbendaharaan negeri",
+        "stage-9": "Kedatangan saudara-saudaranya yang pertama",
+        "stage-10": "Saudara kandungnya dan piala raja",
+        "stage-11": "Kesedihan Nabi Ya'qub dan kembalinya saudara-saudaranya",
+        "stage-12": "Baju gamis, pertemuan kembali, dan doanya",
+        "stage-13": "Penutup surah dan pelajaran di dalamnya",
+        "stage-14": "Penyebutan Nabi Yusuf dalam surah-surah lainnya"
+      }
+    },
+    "zakariya": {
+      "title": "Kisah Nabi Zakariya Menurut Urutan Kronologis",
+      "subtitle": "3 tahap, 18 ayat",
+      "intro": "Kisah Nabi Zakariya disusun berdasarkan urutan kronologis peristiwanya, bukan urutan mushaf: mulai dari doanya kepada Rabbnya hingga kabar gembira tentang Nabi Yahya.",
+      "stages": {
+        "stage-1": "Pengasuhannya terhadap Maryam dan doanya kepada Rabbnya",
+        "stage-2": "Kabar gembira tentang Nabi Yahya dan tanda yang diberikan",
+        "stage-3": "Penyebutan Nabi Zakariya bersama para nabi lainnya"
+      }
+    }
+  },
+  "relationships": {
+    "title": "Hubungan dan Keterkaitan Antar-Nabi dan Rasul",
+    "intro": "Keterkaitan antara Nabi Ibrahim, Nabi Ismail, Nabi Ishaq, Nabi Ya'qub, dan Nabi Yusuf; Nabi Musa, Nabi Harun, dan Nabi Syu'aib; Nabi Dawud dan Nabi Sulaiman; Nabi Zakariya, Nabi Yahya, dan Nabi Isa; serta para nabi lainnya, disertai ayat-ayat yang menyebutkannya. Apabila suatu ayat tidak menyebutkan hubungan tersebut secara langsung, dicantumkan penjelasan dari kitab tafsir beserta penyebutan sumbernya.",
+    "sections": {
+      "rel-sec-1": "Keturunan Nabi Ibrahim: Para Leluhur dan Anak-Anak",
+      "rel-sec-2": "Dari Nabi Adam hingga Nabi Ibrahim",
+      "rel-sec-3": "Nabi Hud, Nabi Shalih, Nabi Luth, dan Nabi Syu'aib: Kaum-Kaum yang Silih Berganti",
+      "rel-sec-4": "Nabi Musa, Nabi Harun, dan Orang-Orang di Sekitar Keduanya",
+      "rel-sec-5": "Nabi Dawud dan Nabi Sulaiman",
+      "rel-sec-6": "Nabi Zakariya, Nabi Yahya, dan Nabi Isa",
+      "rel-sec-7": "Nabi Ilyas, Nabi Alyasa', Nabi Dzulkifli, Nabi Ayyub, dan Nabi Yunus",
+      "rel-sec-8": "Nabi Muhammad ﷺ dan Seluruh Para Nabi"
+    },
+    "entries": {
+      "rel-1": {
+        "title": "Nabi Ismail dan Nabi Ishaq Putra Nabi Ibrahim",
+        "summary": "Nabi Ibrahim berdoa dalam ayat: “yang telah menganugerahkan kepadaku di hari tua(ku) Ismail dan Ishaq”, sehingga keduanya adalah putra beliau yang dianugerahkan pada masa tuanya. Para malaikat juga menyampaikan kabar gembira kepadanya tentang kelahiran Nabi Ishaq dalam ayat-ayat yang lain.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-2": {
+        "title": "Nabi Ya'qub Putra Nabi Ishaq dan Cucu Nabi Ibrahim",
+        "summary": "Dalam kabar gembira para malaikat kepada istri Nabi Ibrahim: “Maka Kami sampaikan kepadanya berita gembira tentang (kelahiran) Ishaq dan dari belakang Ishaq (akan lahir putranya) Ya'qub”, yang menunjukkan bahwa Nabi Ya'qub lahir setelah Nabi Ishaq dalam garis keturunan. Dalam kisahnya, Nabi Yusuf berkata: “Dan aku mengikuti agama bapak-bapakku yaitu Ibrahim, Ishaq, dan Ya'qub”, serta ayahnya berkata bahwa Allah menyempurnakan nikmat-Nya kepadanya “sebagaimana Dia telah menyempurnakan nikmat-Nya kepada kedua orang tuamu sebelum itu, (yaitu) Ibrahim dan Ishaq”. Dalam Surah Al-'Ankabut disebutkan: “Dan Kami anugerahkan kepada Ibrahim, Ishaq dan Ya'qub, dan Kami jadikan kenabian dan Al-Kitab pada keturunannya”.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-3": {
+        "title": "Nabi Yusuf Putra Nabi Ya'qub",
+        "summary": "Kisah dimulai dengan firman Allah: “(Ingatlah), ketika Yusuf berkata kepada ayahnya”, saat ia bermimpi dan menceritakannya kepada ayahnya, Nabi Ya'qub. Di bagian akhirnya disebutkan: “ia merangkul kedua ibu bapaknya”. Jadi beliau adalah putra Nabi Ya'qub, sekaligus termasuk keturunan Nabi Ishaq dan Nabi Ibrahim sebagaimana dijelaskan pada poin sebelumnya.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-4": {
+        "title": "Keturunan Nabi Ibrahim yang Disebutkan dalam Surah Al-An'am",
+        "summary": "Setelah menyebut Nabi Ibrahim serta “Dan Kami telah menganugerahkan Ishaq dan Ya'qub kepadanya”, ayat tersebut melanjutkan dengan “dan kepada sebagian dari keturunannya” lalu menyebut: Nabi Dawud, Nabi Sulaiman, Nabi Ayyub, Nabi Yusuf, Nabi Musa, dan Nabi Harun; kemudian Nabi Zakariya, Nabi Yahya, Nabi Isa, dan Nabi Ilyas; lalu Nabi Ismail, Nabi Alyasa', Nabi Yunus, dan Nabi Luth. Pada dua poin berikutnya dijelaskan kedudukan Nabi Isa dan Nabi Luth dalam daftar ini.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-5": {
+        "title": "Nabi Isa Termasuk Keturunan Nabi Ibrahim Melalui Jalur Ibunya",
+        "summary": "Ayat tersebut menyebutkan Nabi Isa dalam jajaran keturunan Nabi Ibrahim, padahal Nabi Isa tidak memiliki ayah sebagaimana ditegaskan dalam ayat-ayat Al-Quran: “putra Maryam”. Dengan demikian, nasab beliau kepada Nabi Ibrahim berasal dari pihak ibunya. Hal ini ditegaskan oleh Ibnu Katsir dalam tafsirnya: penyebutan Nabi Isa di antara keturunan merupakan dalil bahwa anak-anak dari pihak anak perempuan termasuk dalam keturunan seorang laki-laki.",
+        "basisLabel": "Hubungan dari tafsir"
+      },
+      "rel-6": {
+        "title": "Nabi Luth Beriman kepada Nabi Ibrahim dan Hidup Sezaman Dengannya",
+        "summary": "Ayat menyatakan: “Maka Luth membenarkan (kenabian)nya”, sehingga beliau termasuk orang yang beriman kepadanya. Ayat-ayat lain menyebutkan: “Dan Kami selamatkan Ibrahim dan Luth ke sebuah negeri yang Kami telah memberkahinya”. Dalam Surah Hud, para malaikat datang membawa kabar gembira kepada Nabi Ibrahim saat mereka dalam perjalanan menuju kaum Nabi Luth.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-7": {
+        "title": "Nabi Luth Keponakan Nabi Ibrahim",
+        "summary": "Ayat-ayat Al-Quran menyebutkan keimanan dan hidupnya yang sezaman, tanpa menyebutkan hubungan kekerabatan darah secara langsung. Adapun hubungan kekerabatannya bersumber dari tafsir: Ibnu Katsir menyebutkan bahwa Nabi Luth adalah putra saudara laki-laki Nabi Ibrahim, dengan nasab “Luth bin Haran bin Azar”. Dalam tafsir Surah Al-An'am ia menjelaskan bahwa Nabi Luth adalah keponakannya dan dimasukkannya ke dalam sebutan “keturunan” menggunakan kaidah taghlib (pengikutsertaan mayoritas). Jadi, hubungan kekerabatan ini tidak termaktub secara tekstual dalam ayat.",
+        "basisLabel": "Hubungan dari tafsir"
+      },
+      "rel-8": {
+        "title": "Nabi Ismail Bersama Nabi Ibrahim dalam Membangun Baitullah",
+        "summary": "Ayat-ayat menyatukan keduanya dalam perbuatan tersebut: “Dan (ingatlah), ketika Ibrahim meninggikan (membina) dasar-dasar Baitullah bersama Ismail”, disertai doa Nabi Ibrahim bagi keturunannya yang ia tempatkan di dekat Baitulharam, serta pujian syukur atas anugerah Nabi Ismail dan Nabi Ishaq.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-9": {
+        "title": "Nabi Adam, Nabi Nuh, dan Nabi Ibrahim: Keterpilihan",
+        "summary": "Ayat menghimpun Nabi Adam, Nabi Nuh, keluarga Nabi Ibrahim, dan keluarga Imran dalam keterpilihan Allah, serta menyifati semuanya sebagai “satu keturunan yang sebagiannya (turunan) dari yang lain”.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-10": {
+        "title": "Nabi Ibrahim Termasuk Golongan Nabi Nuh",
+        "summary": "Setelah menyebut seruan doa Nabi Nuh dan keselamatannya, ayat menyatakan: “Dan sesungguhnya Ibrahim benar-benar termasuk golongannya (Nuh)”. Ibnu Katsir menafsirkan kata “syi'ah” (golongan) berdasarkan riwayat dari Ibnu Abbas dan Mujahid sebagai: berada di atas pokok agamanya serta mengikuti manhaj dan sunahnya. Ayat menyebutkan keterkaitan ini tanpa menentukan jarak waktu di antara keduanya.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-11": {
+        "title": "Nabi Nuh dan Nabi Ibrahim: Kenabian pada Keturunan Keduanya",
+        "summary": "Ayat menegaskan bahwa Nabi Nuh dan Nabi Ibrahim telah diutus dan bahwa kenabian serta Al-Kitab dijadikan pada keturunan keduanya, lalu ayat berikutnya menyusul dengan penyebutan Nabi Isa putra Maryam.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-12": {
+        "title": "Nabi Idris: Termasuk Keturunan Nabi Adam dan Orang-Orang yang Diangkat Bersama Nabi Nuh",
+        "summary": "Ayat-ayat menyebut Nabi Idris, kemudian menyatakan mengenai para nabi yang disebutkan bahwa mereka “dari keturunan Adam, dan dari orang-orang yang Kami angkat bersama Nuh, dan dari keturunan Ibrahim dan Israil”. Ibnu Katsir meriwayatkan dari As-Suddi dan Ibnu Jarir bahwa yang dimaksud dengan “dari keturunan Adam” adalah Nabi Idris, dan ia menyatakan bahwa pendapat yang lebih kuat adalah beliau berada dalam silsilah nenek moyang Nabi Nuh, sementara ada pula pendapat bahwa beliau termasuk nabi Bani Israil. Ayat-ayat sendiri tidak merinci hal tersebut.",
+        "basisLabel": "Hubungan dari tafsir"
+      },
+      "rel-13": {
+        "title": "Nabi Hud Setelah Kaum Nabi Nuh",
+        "summary": "Nabi Hud berkata kepada kaumnya: “Dan ingatlah oleh kamu sekalian di waktu Allah menjadikan kamu sebagai pengganti-pengganti (yang berkuasa) sesudah lenyapnya kaum Nuh”, sehingga mereka merupakan penerus setelah kaum Nabi Nuh.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-14": {
+        "title": "Nabi Shalih Setelah Kaum 'Ad",
+        "summary": "Nabi Shalih berkata kepada kaumnya: “Dan ingatlah olehmu di waktu Tuhan menjadikan kamu pengganti-pengganti (yang berkuasa) sesudah kaum 'Ad”, sehingga kaum Tsamud datang setelah kaum 'Ad.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-15": {
+        "title": "Nabi Syu'aib dan Kaum Nabi Luth",
+        "summary": "Dalam seruan Nabi Syu'aib kepada kaumnya: “Dan kaum Luth tidaklah jauh (tempat dan waktunya) dari kamu”. Ibnu Katsir menyebutkan dua pendapat tentang maknanya: jauh dari segi waktu, atau jauh dari segi jarak tempat.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-16": {
+        "title": "Urutan Kaum-Kaum dalam Ayat",
+        "summary": "Ayat-ayat Al-Quran menyebutkan umat-umat yang mendustakan para rasul dengan urutan yang hampir sama: kaum Nabi Nuh, kemudian kaum 'Ad, lalu kaum Tsamud, dan pada sebagian tempat ditambahkan kaum Nabi Ibrahim, kaum Nabi Luth, serta penduduk Madyan (kaum Nabi Syu'aib), lalu ditutup dengan pendustaan terhadap Nabi Musa.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-17": {
+        "title": "Nabi Harun Saudara Nabi Musa dan Pendampingnya",
+        "summary": "Nabi Musa memohon kepada Rabbnya seorang pembantu dari keluarganya: “(yaitu) Harun, saudaraku”, dan ayat lain menyatakan: “Dan Kami telah menganugerahkan kepadanya sebagian rahmat Kami, yaitu saudaranya, Harun menjadi seorang nabi”. Keduanya adalah saudara kandung sekaligus dua orang nabi.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-18": {
+        "title": "Pengutusan Keduanya Bersama kepada Fir'aun",
+        "summary": "Nabi Musa dan saudaranya diperintahkan pergi menghadap Fir'aun dan berbicara dengan lemah lembut, lalu keduanya bersama-sama berkata kepadanya: “Sesungguhnya kami berdua adalah utusan Tuhanmu”. Ayat lain menyebut pengutusan keduanya: “Kemudian sesudah rasul-rasul itu, Kami utus Musa dan Harun”.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-19": {
+        "title": "Nabi Harun Pengganti Sementara Nabi Musa di Tengah Kaumnya",
+        "summary": "Menjelang waktu pertemuan di gunung: “Dan berkata Musa kepada saudaranya yaitu Harun: Gantikanlah aku dalam (memimpin) kaumku”.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-20": {
+        "title": "Nabi Musa dan Nabi Syu'aib: Orang Tua di Madyan",
+        "summary": "Ayat-ayat menyebutkan bahwa Nabi Musa datang ke Madyan lalu berlindung kepada seorang syekh (orang tua) yang kemudian menikahkannya dengan salah seorang putrinya, tanpa menyebut nama orang tua tersebut. Pada tempat lain disebutkan bahwa Nabi Syu'aib diutus “kepada penduduk Madyan”. Adapun bahwa orang tua itu adalah Nabi Syu'aib bersumber dari tafsir: Ibnu Katsir menyebutkan bahwa pendapat inilah yang masyhur di kalangan banyak ulama dan dikemukakan oleh Al-Hasan Al-Bashri serta selainnya, namun ia juga mengingatkan bahwa para mufasir berbeda pendapat dalam menentukannya. Karena itu, ensiklopedia ini tidak memastikannya secara mutlak.",
+        "basisLabel": "Hubungan dari tafsir"
+      },
+      "rel-21": {
+        "title": "Nabi Yusuf Sebelum Nabi Musa",
+        "summary": "Melalui lisan seorang mukmin dari keluarga Fir'aun: “Dan sesungguhnya telah datang Yusuf kepadamu sebelum itu dengan membawa keterangan-keterangan yang nyata”, sehingga Nabi Yusuf datang kepada penduduk Mesir sebelum Nabi Musa.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-22": {
+        "title": "Suhuf Nabi Ibrahim dan Nabi Musa",
+        "summary": "Ayat-ayat menggandengkan Suhuf Nabi Musa dan Suhuf Nabi Ibrahim serta menyifati Nabi Ibrahim sebagai nabi yang selalu menyempurnakan janji.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-23": {
+        "title": "Nabi Ya'qub adalah Israil, dan Nabi Musa Termasuk Bani Israil",
+        "summary": "Ayat-ayat menyebutkan bahwa Israil mengharamkan atas dirinya suatu makanan, menyebut Nabi Ibrahim dan “Israil” dalam rangkaian para nabi, serta mengisahkan bahwa Nabi Musa meminta Fir'aun melepaskan Bani Israil bersamanya. Bahwa Israil adalah Nabi Ya'qub bersumber dari tafsir: Ibnu Katsir meriwayatkan dari Ibnu Abbas: “Israil itu adalah Ya'qub”.",
+        "basisLabel": "Hubungan dari tafsir"
+      },
+      "rel-24": {
+        "title": "Nabi Sulaiman Putra Nabi Dawud dan Pewarisnya",
+        "summary": "Ayat-ayat menyatakan: “Dan Kami karuniakan kepada Dawud, Sulaiman” serta “Dan Sulaiman telah mewarisi Dawud”. Ibnu Katsir menafsirkan pewarisan tersebut sebagai pewarisan kerajaan dan kenabian, bukan harta benda.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-25": {
+        "title": "Keputusan Hukum Keduanya Bersama",
+        "summary": "Ayat-ayat menyatukan keduanya dalam memutuskan perkara ladang tanaman: “Dan (ingatlah kisah) Dawud dan Sulaiman, di waktu keduanya memberikan keputusan mengenai tanaman”, serta menyatakan tentang masing-masing dari keduanya: “kepada masing-masing mereka telah Kami berikan hikmah dan ilmu”.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-26": {
+        "title": "Nabi Dawud Setelah Nabi Musa di Kalangan Bani Israil",
+        "summary": "Ayat pertama menyebutkan para pemuka Bani Israil “sesudah wafatnya Musa” dan permintaan mereka akan seorang raja, sedangkan ayat kedua menyebutkan bahwa Nabi Dawud membunuh Jalut dan Allah menganugerahkan kepadanya kerajaan dan hikmah. Dengan demikian, ayat-ayat menempatkan Nabi Dawud di kalangan Bani Israil setelah Nabi Musa tanpa menentukan rentang waktunya.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-27": {
+        "title": "Nabi Zakariya Mengasuh Maryam",
+        "summary": "“dan Allah menjadikan Zakariya sebagai pemeliharanya”, diikuti doa Nabi Zakariya memohon keturunan yang baik kepada Rabbnya saat melihat rezeki di sisi Maryam.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-28": {
+        "title": "Nabi Yahya Putra Nabi Zakariya",
+        "summary": "Para malaikat menyampaikan kabar gembira kepada Nabi Zakariya tentang “seorang anak yang namanya Yahya”, dan ayat-ayat menyebutkan Nabi Yahya sebagai karunia baginya. Nabi Zakariya pun memohon seorang penerus “yang akan mewarisi aku dan mewarisi sebagian keluarga Ya'qub”.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-29": {
+        "title": "Nabi Yahya dan Nabi Isa: Saudara Sepupu dari Pihak Ibu",
+        "summary": "Ayat-ayat menyebutkan bahwa Nabi Yahya membenarkan “kalimat (yang datang) dari Allah”. Adapun hubungannya dengan Nabi Isa bersumber dari tafsir: Ibnu Katsir menjelaskan bahwa yang dimaksud dengan kalimat tersebut menurut sejumlah ulama salaf adalah Nabi Isa putra Maryam, bahwa Nabi Yahya dan Nabi Isa adalah saudara sepupu (anak dua bersaudari), dan bahwa Nabi Zakariya adalah suami dari bibi Maryam sebagaimana disebutkan oleh Ibnu Ishaq dan Ibnu Jarir (dan menurut pendapat lain, suami saudara perempuan Maryam), lalu ia membawakan hadis: “Ternyata aku bertemu Yahya dan Isa, keduanya adalah saudara sepupu”.",
+        "basisLabel": "Hubungan dari tafsir"
+      },
+      "rel-30": {
+        "title": "Nabi Isa Putra Maryam",
+        "summary": "Ayat-ayat menisbatkannya kepada ibunya: “Al-Masih Isa putra Maryam”, dan Al-Quran berfirman: “Itulah Isa putra Maryam, yang mengatakan perkataan yang benar”.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-31": {
+        "title": "Nabi Isa Setelah Nabi Musa sebagai Pembenar Kitab Taurat",
+        "summary": "“Dan Kami iringkan jejak mereka (nabi-nabi Bani Israil) dengan Isa putra Maryam, membenarkan kitab yang sebelumnya, yaitu Taurat”, dan dalam Surah Al-Hadid: “Kemudian Kami iringi di belakang mereka dengan rasul-rasul Kami dan Kami iringi (pula) dengan Isa”. Dalam Surah Al-Baqarah juga disebutkan pemberian Al-Kitab kepada Nabi Musa dan pemberian keterangan-keterangan nyata kepada Nabi Isa.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-32": {
+        "title": "Nabi Isa Membawa Kabar Gembira tentang Nabi Muhammad ﷺ",
+        "summary": "Nabi Isa berkata kepada Bani Israil: “dan memberi kabar gembira dengan (datangnya) seorang rasul yang akan datang sesudahku, yang namanya Ahmad”. Pengaitan nama tersebut dengan Nabi Muhammad ﷺ bersumber dari tafsir: Ibnu Katsir menjelaskan bahwa Nabi Isa tinggal di tengah Bani Israil sembari memberi kabar gembira tentang kedatangan Nabi Muhammad ﷺ, yaitu Ahmad, serta membawakan hadis tentang nama-nama beliau.",
+        "basisLabel": "Hubungan dari tafsir"
+      },
+      "rel-33": {
+        "title": "Penyebutan Mereka dalam Daftar Para Nabi",
+        "summary": "Nabi Alyasa', Nabi Yunus, dan Nabi Ilyas disebutkan dalam daftar Surah Al-An'am; Nabi Ismail, Nabi Alyasa', dan Nabi Dzulkifli dalam Surah Shad; serta Nabi Ismail, Nabi Idris, dan Nabi Dzulkifli dalam Surah Al-Anbiya'. Ayat-ayat menghimpun mereka dalam penyebutan serta pujian atas kesabaran dan kesalehan, tanpa menyebutkan hubungan kekerabatan di antara mereka.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-34": {
+        "title": "Nabi Ayyub Termasuk Keturunan Nabi Ibrahim",
+        "summary": "Nabi Ayyub tercantum dalam daftar yang diawali dengan “dan kepada sebagian dari keturunannya”. Inilah satu-satunya kaitan nasab secara umum yang disebutkan baginya dalam ayat-ayat Al-Quran.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-35": {
+        "title": "Nabi Alyasa' dan Pembinaannya di Tangan Nabi Ilyas",
+        "summary": "Ayat-ayat menyebut Nabi Ilyas dan Nabi Alyasa' dalam satu daftar tanpa menyebutkan kaitan di antara keduanya. Dalam tafsir ayat-ayat Nabi Ilyas, Ibnu Katsir menyebutkan bahwa Nabi Alyasa' bin Akhtub dibina dan dididik di bawah asuhan Nabi Ilyas. Kaitan ini berasal dari tafsir, bukan dari teks ayat.",
+        "basisLabel": "Hubungan dari tafsir"
+      },
+      "rel-36": {
+        "title": "Satu Sumber Wahyu",
+        "summary": "“Sesungguhnya Kami telah memberikan wahyu kepadamu sebagaimana Kami telah memberikan wahyu kepada Nuh dan nabi-nabi yang kemudiannya”, lalu ayat tersebut menyebut Nabi Ibrahim, Nabi Ismail, Nabi Ishaq, Nabi Ya'qub dan anak cucunya, Nabi Isa, Nabi Ayyub, Nabi Yunus, Nabi Harun, Nabi Sulaiman, dan Nabi Dawud. Dalam Surah Asy-Syura: agama yang diwasiatkan kepada Nabi Nuh adalah agama yang sama yang diwahyukan kepada Nabi Muhammad ﷺ serta diwasiatkan kepada Nabi Ibrahim, Nabi Musa, dan Nabi Isa.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-37": {
+        "title": "Perjanjian Teguh Para Nabi",
+        "summary": "Ayat mengambil perjanjian teguh dari para nabi dengan memulai dari Nabi Muhammad ﷺ: “dan dari kamu (sendiri), dari Nuh, Ibrahim, Musa dan Isa putra Maryam”. Dalam Surah Ali Imran juga terdapat perjanjian agar mereka beriman kepada rasul yang membenarkan kitab yang ada pada mereka.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-38": {
+        "title": "Beriman kepada Seluruh Nabi Tanpa Membeda-bedakan",
+        "summary": "Orang-orang beriman berkata: “Kami tidak membeda-bedakan antara seseorang pun (dengan yang lain) dari rasul-rasul-Nya”, dan ayat-ayat menyebut nama Nabi Ibrahim, Nabi Ismail, Nabi Ishaq, Nabi Ya'qub dan anak cucunya, Nabi Musa, serta Nabi Isa.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-39": {
+        "title": "Meneladani Petunjuk Mereka",
+        "summary": "Setelah menyebutkan para nabi dari Nabi Nuh hingga Nabi Luth, ayat berfirman kepada Nabi Muhammad ﷺ: “maka ikutilah petunjuk mereka”.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-40": {
+        "title": "Millah Nabi Ibrahim",
+        "summary": "Ayat-ayat memerintahkan Nabi Muhammad ﷺ untuk mengikuti millah (agama yang lurus) Nabi Ibrahim, menegaskan bahwa orang yang paling dekat kepada Nabi Ibrahim ialah orang-orang yang mengikutinya serta Nabi ini (Muhammad ﷺ), dan menyebutkan wasiat Nabi Ibrahim serta Nabi Ya'qub kepada anak-anak mereka beserta pertanyaan Nabi Ya'qub kepada putra-putranya.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      },
+      "rel-41": {
+        "title": "Nabi Muhammad ﷺ Termasuk Keturunan Nabi Ibrahim",
+        "summary": "Dalam doa Nabi Ibrahim dan Nabi Ismail: “utuslah untuk mereka seorang rasul dari kalangan mereka”. Penjelasan tafsir: Ibnu Katsir menyebutkan bahwa yang dimaksud adalah seorang rasul dari keturunan Nabi Ibrahim, dan Allah mengabulkannya dengan mengutus Nabi Muhammad ﷺ sebagai rasul. Jadi, penisbatan ini berasal dari tafsir, bukan dari teks harfiah ayat.",
+        "basisLabel": "Hubungan dari tafsir"
+      },
+      "rel-42": {
+        "title": "Nabi Muhammad ﷺ Penutup Para Nabi dan Pembenar Kitab Sebelumnya",
+        "summary": "Ayat menyifatinya sebagai “penutup para nabi”, dan menyifati Kitab yang diturunkan kepadanya sebagai “yang membenarkan kitab-kitab yang diturunkan sebelumnya”, serta beliau diperintahkan menegaskan: “Aku bukanlah rasul yang pertama di antara rasul-rasul”.",
+        "basisLabel": "Hubungan disebutkan dalam ayat"
+      }
+    }
+  },
+  "legislations": {
+    "title": "Syariat Ilahi dalam Ayat-Ayat Al-Quran Berdasarkan Nabi Penerimanya",
+    "intro": "Hukum, perintah, dan larangan yang disebutkan dalam ayat-ayat Al-Quran bahwa Allah mengutusnya bersama Nabi Nuh, Nabi Ibrahim, Nabi Luth, Nabi Hud, Nabi Shalih, Nabi Syu'aib, Nabi Musa, Nabi Isa, Nabi Muhammad ﷺ, dan para nabi lainnya, masing-masing nabi dalam satu bagian, dengan teks ayat dari Quran.com.",
+    "sections": {
+      "leg-sec-1": "Nabi Adam",
+      "leg-sec-2": "Nabi Nuh",
+      "leg-sec-3": "Nabi Hud",
+      "leg-sec-4": "Nabi Shalih",
+      "leg-sec-5": "Nabi Ibrahim dan Nabi Ya'qub",
+      "leg-sec-6": "Nabi Luth",
+      "leg-sec-7": "Nabi Ismail",
+      "leg-sec-8": "Nabi Yusuf",
+      "leg-sec-9": "Nabi Ayyub",
+      "leg-sec-10": "Nabi Syu'aib",
+      "leg-sec-11": "Nabi Musa dan Bani Israil: Taurat",
+      "leg-sec-12": "Nabi Dawud",
+      "leg-sec-13": "Nabi Yahya",
+      "leg-sec-14": "Nabi Isa",
+      "leg-sec-15": "Nabi Ilyas",
+      "leg-sec-16": "Nabi Muhammad ﷺ: Al-Quran dan Syariatnya",
+      "leg-sec-17": "Para Nabi yang Tidak Memiliki Hukum yang Dinisbatkan Secara Eksplisit dalam Ayat"
+    },
+    "entries": {
+      "leg-1": {
+        "title": "Larangan Mendekati Pohon",
+        "summary": "Perintah dan larangan pertama yang disebutkan ayat: tinggal di surga dan makan darinya kecuali satu pohon tertentu, “dan janganlah kamu dekati pohon ini”. Seruan ini ditujukan khusus kepada Nabi Adam dan istrinya, sehingga merupakan ketetapan khusus bagi keduanya, bukan syariat untuk suatu kaum.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-2": {
+        "title": "Menyembah Allah Semata, Bertakwa, dan Taat",
+        "summary": "Melalui lisan Nabi Nuh: “Sembahlah Allah, bertakwalah kepada-Nya dan taatlah kepadaku”, serta “agar kamu tidak menyembah selain Allah”.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-3": {
+        "title": "Istighfar",
+        "summary": "“Mohonlah ampun kepada Tuhanmu, sesungguhnya Dia adalah Maha Pengampun”, beserta janji-janji Allah bagi orang yang memohon ampun.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-4": {
+        "title": "Apa yang Allah Syariatkan kepada Nabi Nuh",
+        "summary": "“Dia telah mensyariatkan bagi kamu tentang agama apa yang telah diwasiatkan-Nya kepada Nuh” lalu kepada Nabi Ibrahim, Nabi Musa, dan Nabi Isa: yaitu tegakkanlah agama dan janganlah kamu berpecah belah di dalamnya.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-5": {
+        "title": "Menyembah Allah, Istighfar, dan Tobat",
+        "summary": "“Sembahlah Allah, sekali-kali tidak ada bagimu Tuhan selain Dia”, “mohonlah ampun kepada Tuhanmu lalu bertobatlah kepada-Nya”.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-6": {
+        "title": "Larangan Berbuat Sia-Sia dan Bertindak Kejam",
+        "summary": "Nabi Hud menegur kaumnya karena membangun tanda-tanda kemegahan secara sia-sia, membuat benteng-benteng, dan menyiksa dengan kejam laksana penguasa lalim, seraya memerintahkan mereka untuk bertakwa dan taat.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-7": {
+        "title": "Menyembah Allah dan Larangan Mengganggu Unta Betina",
+        "summary": "“Sembahlah Allah, sekali-kali tidak ada bagimu Tuhan selain Dia”, dan “janganlah kamu mengganggunya dengan gangguan apa pun”. Unta betina itu merupakan mukjizat bagi mereka.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-8": {
+        "title": "Pembagian Giliran Air",
+        "summary": "“bahwa air itu terbagi antara mereka (dengan unta betina itu); tiap-tiap giliran minum dihadiri (oleh yang berhak)”: unta itu mendapat bagian minum pada satu hari dan mereka pada hari lain yang telah ditentukan.",
+        "topicCategory": "Perintah dan Larangan Khusus",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-9": {
+        "title": "Menyucikan Baitullah dan Menyerukan Haji",
+        "summary": "Perintah kepada Nabi Ibrahim: menyucikan Baitullah bagi orang-orang yang tawaf, iktikaf, rukuk, dan sujud, serta “Dan berserulah kepada manusia untuk mengerjakan haji”.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-10": {
+        "title": "Wasiat agar Tetap Berislam kepada Allah",
+        "summary": "“Dan Ibrahim telah mewasiatkan ucapan itu kepada anak-anaknya, demikian pula Ya'qub: Sesungguhnya Allah telah memilih agama ini bagimu, maka janganlah kamu mati kecuali dalam memeluk agama Islam”.",
+        "topicCategory": "Keluarga dan Warisan",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-11": {
+        "title": "Larangan Perbuatan Keji dan Merampok di Jalan",
+        "summary": "Nabi Luth mengecam kaumnya yang mendatangi sesama lelaki dengan syahwat tanpa mengindahkan perempuan serta melakukan pembegalan di jalan, sambil mengingatkan mereka pada pasangan-pasangan yang telah Allah ciptakan bagi mereka.",
+        "topicCategory": "Keluarga dan Warisan",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-12": {
+        "title": "Perintah Salat dan Zakat kepada Keluarga",
+        "summary": "“Dan ia menyuruh ahlinya untuk bersembahyang dan menunaikan zakat, dan ia adalah seorang yang diridhai di sisi Tuhannya”.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-13": {
+        "title": "Meninggalkan Syirik dan Penegasan bahwa Hukum Hanya Milik Allah",
+        "summary": "Beliau berkata kepada dua rekan sepenjaranya bahwa ia meninggalkan agama kaum yang tidak beriman kepada Allah: “Keputusan itu hanyalah kepunyaan Allah. Dia telah memerintahkan agar kamu tidak menyembah selain Dia”.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-14": {
+        "title": "Seikat Rumput untuk Menepati Sumpahnya",
+        "summary": "“Dan ambillah dengan tanganmu seikat (rumput), maka pukullah dengan itu dan janganlah kamu melanggar sumpah”: ketetapan khusus yang disebutkan bagi Nabi Ayyub.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-15": {
+        "title": "Tauhid serta Menyempurnakan Takaran dan Timbangan",
+        "summary": "“Sembahlah Allah, sekali-kali tidak ada Tuhan bagimu selain-Nya... maka sempurnakanlah takaran dan timbangan dan janganlah kamu kurangkan bagi manusia barang-barang takaran dan timbangannya, dan janganlah kamu membuat kerusakan di muka bumi”.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-16": {
+        "title": "Al-Kitab yang Diturunkan Kepadanya",
+        "summary": "Allah menganugerahkan kepada Nabi Musa Al-Kitab sebagai petunjuk bagi Bani Israil, menuliskan baginya pada lauh-lauh segala pelajaran dan penjelasan terperinci bagi segala sesuatu, serta menganugerahkan Al-Furqan kepada Nabi Musa dan Nabi Harun.",
+        "topicCategory": "Perintah dan Larangan Khusus",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-17": {
+        "title": "Perjanjian Bani Israil",
+        "summary": "Allah mengambil perjanjian teguh dari mereka: jangan menyembah selain Allah, berbuat baik kepada ibu bapak, kaum kerabat, anak-anak yatim, dan orang-orang miskin, bertutur kata yang baik kepada manusia, mendirikan salat, menunaikan zakat, dan tidak menumpahkan darah sesama mereka. Dalam Surah Al-Ma'idah: mendirikan salat, menunaikan zakat, beriman kepada rasul-rasul dan menolong mereka, serta meminjamkan pinjaman yang baik kepada Allah.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-18": {
+        "title": "Qishash dalam Kitab Taurat",
+        "summary": "“Dan Kami telah tetapkan terhadap mereka di dalamnya (At-Taurat) bahwasanya jiwa (dibalas) dengan jiwa, mata dengan mata... dan luka-luka (pun) ada qishashnya”. Ayat sebelumnya menyatakan: “Sesungguhnya Kami telah menurunkan Kitab Taurat di dalamnya (ada) petunjuk dan cahaya (yang menerangi), yang dengan Kitab itu diputuskan perkara oleh nabi-nabi”.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-19": {
+        "title": "Kehormatan Jiwa Manusia",
+        "summary": "“Oleh karena itu Kami tetapkan (suatu hukum) bagi Bani Israil, bahwa barangsiapa yang membunuh seorang manusia, bukan karena orang itu (membunuh) orang lain, atau bukan karena membuat kerusakan di muka bumi, maka seakan-akan dia telah membunuh manusia seluruhnya”.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-20": {
+        "title": "Hal-Hal yang Diharamkan atas Kaum Yahudi",
+        "summary": "Diharamkan atas orang-orang Yahudi segala binatang yang berkuku serta lemak sapi dan domba kecuali yang dikecualikan; dan diharamkan pula atas mereka makanan-makanan yang baik yang sebelumnya dihalalkan karena kezaliman mereka, di antaranya karena mereka memakan riba padahal telah dilarang darinya.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-21": {
+        "title": "Sapi Betina",
+        "summary": "Nabi Musa berkata kepada kaumnya: “Sesungguhnya Allah menyuruh kamu menyembelih seekor sapi betina”, lalu ayat-ayat merinci sifat-sifat sapi yang mereka tanyakan.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-22": {
+        "title": "Memasuki Negeri: Sujud dan Mengucapkan Hiththah",
+        "summary": "Perintah yang diberikan kepada mereka: masukilah pintu gerbangnya sambil bersujud dan katakanlah “hiththah” (bebaskanlah kami dari dosa), dan ayat menyebutkan bahwa orang-orang yang zalim mengganti perkataan tersebut.",
+        "topicCategory": "Perintah dan Larangan Khusus",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-23": {
+        "title": "Mengadili Manusia dengan Kebenaran",
+        "summary": "“Hai Dawud, sesungguhnya Kami menjadikan kamu khalifah (penguasa) di muka bumi, maka berilah keputusan (perkara) di antara manusia dengan adil dan janganlah kamu mengikuti hawa nafsu”.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-24": {
+        "title": "Pembuatan Baju Besi dan Amal Saleh",
+        "summary": "“Buatlah baju besi yang besar-besar dan ukurlah anyamannya; dan kerjakanlah amalan yang saleh”.",
+        "topicCategory": "Perintah dan Larangan Khusus",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-25": {
+        "title": "Mengambil Al-Kitab dengan Sungguh-Sungguh",
+        "summary": "“Hai Yahya, ambillah Al-Kitab (Taurat) itu dengan sungguh-sungguh”, dan ayat-ayat menyifatinya sebagai orang yang berbakti kepada kedua orang tuanya.",
+        "topicCategory": "Perintah dan Larangan Khusus",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-26": {
+        "title": "Tauhid, Takwa, dan Ketaatan",
+        "summary": "“Sesungguhnya Allah, Tuhanku dan Tuhanmu, karena itu sembahlah Dia. Inilah jalan yang lurus”, “bertakwalah kepada Allah dan taatlah kepadaku”, serta dalam Surah Al-Ma'idah: “Aku tidak pernah mengatakan kepada mereka kecuali apa yang Engkau perintahkan kepadaku (mengatakan)nya yaitu: Sembahlah Allah, Tuhanku dan Tuhanmu”.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-27": {
+        "title": "Penghalalan Sebagian yang Diharamkan atas Bani Israil",
+        "summary": "Melalui lisan Nabi Isa: “dan untuk menghalalkan bagimu sebagian yang telah diharamkan untukmu”.",
+        "topicCategory": "Perintah dan Larangan Khusus",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-28": {
+        "title": "Salat, Zakat, dan Berbakti kepada Ibu",
+        "summary": "“dan Dia memerintahkan kepadaku (mendirikan) salat dan (menunaikan) zakat selama aku hidup; dan berbakti kepada ibuku”.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-29": {
+        "title": "Berhukum dengan Apa yang Terdapat dalam Injil",
+        "summary": "“Dan hendaklah pengikut Injil memutuskan perkara menurut apa yang diturunkan Allah di dalamnya”. Ayat lain menyebutkan bahwa kerahiban (rahbaniyyah) itu mereka ada-adakan sendiri, “tidak Kami wajibkan kepada mereka”, sehingga bukan bagian dari yang disyariatkan atas mereka.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-30": {
+        "title": "Takwa dan Meninggalkan Penyembahan Ba'l",
+        "summary": "“Mengapa kamu tidak bertakwa? Patutkah kamu menyembah Ba'l dan kamu tinggalkan sebaik-baik Pencipta”.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-31": {
+        "title": "Salat",
+        "summary": "Waktu-waktu salat dan pemeliharaannya, salat khauf dan mengqasharnya saat safar, serta salat Jumat.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-32": {
+        "title": "Bersuci (Thaharah)",
+        "summary": "Wudu, mandi wajib, tayamum, serta menjauhi istri saat masa haid.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-33": {
+        "title": "Zakat dan Sedekah",
+        "summary": "Golongan penerima zakat, pengambilan zakat dari harta mereka, menginfakkan harta yang baik, dan menunaikan haknya pada hari panen.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-34": {
+        "title": "Puasa",
+        "summary": "Kewajiban puasa Ramadhan, keringanan bagi orang sakit dan musafir, serta ketentuan malam puasa dan iktikaf.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-35": {
+        "title": "Haji dan Umrah",
+        "summary": "Menyempurnakan ibadah haji dan umrah, sa'i antara Shafa dan Marwah, kewajiban haji bagi yang mampu, serta larangan ihram dan berburu.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-36": {
+        "title": "Makanan dan Minuman",
+        "summary": "Makanan-makanan yang diharamkan, halalnya makanan yang baik-baik, hasil buruan hewan terlatih, dan sembelihan Ahli Kitab, serta pengharaman khamar dan judi.",
+        "topicCategory": "Adab dan Norma Sosial",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-37": {
+        "title": "Pernikahan dan Wanita yang Haram Dinikahi",
+        "summary": "Wanita-wanita yang haram dinikahi karena nasab, pernikahan (mushaharah), dan persusuan; hukum nikah dan poligami dengan syarat adil; larangan menikahi orang musyrik; serta perintah menikahkan orang-orang yang masih lajang.",
+        "topicCategory": "Keluarga dan Warisan",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-38": {
+        "title": "Talak, Iddah, dan Penyusuan",
+        "summary": "Ketentuan ila', talak, rujuk, iddah, iddah wafat, penyusuan anak, serta talak sebelum berhubungan.",
+        "topicCategory": "Keluarga dan Warisan",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-39": {
+        "title": "Zhihar dan Li'an",
+        "summary": "Kafarat zhihar dan ketentuan bagi suami yang menuduh istrinya berzina.",
+        "topicCategory": "Keluarga dan Warisan",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-40": {
+        "title": "Warisan, Wasiat, dan Harta Anak Yatim",
+        "summary": "Bagian warisan anak-anak, kedua orang tua, dan pasangan suami istri, serta ketentuan kalalah.",
+        "topicCategory": "Keluarga dan Warisan",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-41": {
+        "title": "Transaksi Keuangan (Muamalah Maliyah)",
+        "summary": "Pengharaman riba, pencatatan utang-piutang dan persaksiannya, perniagaan atas dasar suka sama suka, menepati akad, menyempurnakan takaran dan timbangan, serta menjaga harta anak yatim.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-42": {
+        "title": "Peradilan, Kesaksian, dan Keadilan",
+        "summary": "Menunaikan amanah dan memutuskan perkara dengan adil, menegakkan keadilan dan bersaksi karena Allah meskipun terhadap diri sendiri, serta larangan membiarkan kebencian terhadap suatu kaum mendorong untuk tidak berlaku adil.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-43": {
+        "title": "Pembunuhan dan Hukum Hudud",
+        "summary": "Qishash, ketentuan pembunuhan tidak sengaja dan disengaja, serta hukum had bagi perampokan (hirabah), pencurian, zina, dan tuduhan zina (qadzaf).",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-44": {
+        "title": "Peperangan dan Perdamaian",
+        "summary": "Berperang di jalan Allah untuk membela diri dari penyerang disertai larangan melampaui batas, mempersiapkan kekuatan menghadapi musuh, serta condong kepada perdamaian apabila mereka condong kepadanya.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-45": {
+        "title": "Wasiat dan Adab Akhlak",
+        "summary": "Berbakti kepada kedua orang tua, menunaikan hak kerabat, larangan berbuat mubazir, membunuh anak, zina, membunuh jiwa, dan memakan harta anak yatim; menepati janji dan takaran; serta meninggalkan kesombongan. Dalam Surah Al-Hujurat: mendamaikan antara sesama mukmin serta larangan mengolok-olok dan menggunjing. Dalam Surah An-Nur: adab meminta izin.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-46": {
+        "title": "Hijab dan Menundukkan Pandangan",
+        "summary": "Menundukkan pandangan, menjaga kemaluan, menutup perhiasan, dan mengulurkan jilbab.",
+        "topicCategory": "Ibadah dan Syiar",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-47": {
+        "title": "Sumpah, Kafarat, dan Nazar",
+        "summary": "Kafarat sumpah yang disengaja dan tidak adanya sanksi atas sumpah yang tidak disengaja (laghw).",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-49": {
+        "title": "Menepati Janji dan Akad serta Larangan Berbuat Zalim",
+        "summary": "Perintah menepati akad dan janji serta menunaikan amanah, menegakkan keadilan dan ihsan, serta larangan berbuat aniaya dan membatalkan sumpah setelah dikukuhkan.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-50": {
+        "title": "Musyawarah, Tata Tertib Umum, dan Ketaatan dalam Kebaikan",
+        "summary": "Pensyariatan musyawarah dalam urusan bersama, mengembalikan perselisihan kepada ulil amri serta Al-Kitab dan Sunnah, serta meneliti berita dan memastikan kebenarannya sebelum menetapkan hukum.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-51": {
+        "title": "Pembebasan Budak, Mukatabah, dan Memerdekakan Hamba Sahaya",
+        "summary": "Pensyariatan memerdekakan hamba sahaya, perjanjian penebusan diri (mukatabah) dan memberi mereka sebagian harta Allah, serta menjadikan pembebasan budak sebagai kafarat dan jalan keluar dalam pembunuhan tidak sengaja, zhihar, dan pelanggaran sumpah.",
+        "topicCategory": "Muamalah, Peradilan, dan Syariat Umum",
+        "basisLabel": "Hukum disebutkan dalam ayat"
+      },
+      "leg-48": {
+        "title": "Nabi Idris, Nabi Dzulkifli, Nabi Alyasa', Nabi Yunus, Nabi Zakariya, Nabi Sulaiman, dan Nabi Harun",
+        "summary": "Tidak terdapat hukum atau syariat eksplisit dalam ayat-ayat Al-Quran yang dinisbatkan secara khusus kepada salah seorang dari mereka. Ayat 48 Surah Al-Anbiya' menyebutkan bahwa Nabi Musa dan Nabi Harun dianugerahi Al-Furqan, dan ayat tersebut telah dicantumkan pada bagian Nabi Musa. Adapun Nabi Sulaiman, ayat-ayat menyebutkan keputusannya bersama Nabi Dawud mengenai tanaman tanpa menyebutkan ketentuan hukum umum. Oleh karena itu, bagian khusus bagi mereka tidak dibuat agar tidak menisbatkan sesuatu yang tidak tercantum dalam ayat.",
+        "topicCategory": "Catatan Pembatasan Ayat",
+        "basisLabel": "Catatan"
+      }
+    }
+  }
+}

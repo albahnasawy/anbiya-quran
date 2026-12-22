@@ -1,0 +1,907 @@
+{
+  "prophets": {
+    "adam": {
+      "title": "Kronolojik Sırayla Hz. Âdem Kıssası",
+      "subtitle": "7 aşama, 82 ayet",
+      "intro": "Hz. Âdem'in kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: yaratılışı ve meleklerin secdesinden cennete, yeryüzüne indirilişine ve iki oğluna kadar.",
+      "stages": {
+        "stage-1": "Yaratılışı ve yeryüzünde halife kılınması",
+        "stage-2": "Kendisine isimlerin öğretilmesi",
+        "stage-3": "Meleklerin secde etmesi ve İblis'in yüz çevirmesi",
+        "stage-4": "Cennette yerleşmesi ve şeytanın vesvesesi",
+        "stage-5": "Tevbesi ve yeryüzüne indirilişi",
+        "stage-6": "Hz. Âdem'in iki oğlu",
+        "stage-7": "Hz. Âdem'in zikredilmesi ve fazileti"
+      }
+    },
+    "al-yasa": {
+      "title": "Kronolojik Sırayla Hz. Elyesa Kıssası",
+      "subtitle": "2 aşama, 6 ayet",
+      "intro": "Kur'an'da yer aldığı şekliyle Hz. Elyesa'nın kıssası: Yalnızca iki yerde geçtiği için bu bölüm kısadır.",
+      "stages": {
+        "stage-1": "Hayırlı kimselerle birlikte seçkin kılınması",
+        "stage-2": "Hz. Elyesa'nın zikredilmesi"
+      }
+    },
+    "ayyub": {
+      "title": "Kronolojik Sırayla Hz. Eyyub Kıssası",
+      "subtitle": "3 aşama, 8 ayet",
+      "intro": "Hz. Eyyub'un kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Rabbine niyazından sıkıntısının giderilmesine ve ailesinin kendisine geri verilmesine kadar.",
+      "stages": {
+        "stage-1": "Hz. Eyyub'un Rabbine niyazı",
+        "stage-2": "Duasının kabulü ve sıkıntısının giderilmesi",
+        "stage-3": "Diğer peygamberler arasında Hz. Eyyub'un zikredilmesi"
+      }
+    },
+    "dawud": {
+      "title": "Kronolojik Sırayla Hz. Davud Kıssası",
+      "subtitle": "7 aşama, 30 ayet",
+      "intro": "Hz. Davud'un kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Câlût'u öldürmesinden mülk ve hikmete, oradan da ailesine kadar.",
+      "stages": {
+        "stage-1": "Câlût'u öldürmesi ve kendisine mülk ile hikmet verilmesi",
+        "stage-2": "Dağların ve kuşların emrine verilmesi, demirin yumuşatılması",
+        "stage-3": "Hz. Süleyman ile birlikte ekin davasındaki hükmü",
+        "stage-4": "İki davacı ve imtihanı",
+        "stage-5": "Yeryüzünde halife kılınması",
+        "stage-6": "Hz. Davud'un ailesi ve Hz. Süleyman'ın ona varis olması",
+        "stage-7": "Hz. Davud'un başka ayetlerde zikredilmesi"
+      }
+    },
+    "dhul-kifl": {
+      "title": "Kronolojik Sırayla Hz. Zülkifl Kıssası",
+      "subtitle": "2 aşama, 7 ayet",
+      "intro": "Kur'an'da yer aldığı şekliyle Hz. Zülkifl'in kıssası: Yalnızca iki yerde geçtiği için bu bölüm kısadır.",
+      "stages": {
+        "stage-1": "Sabredenlerle birlikte anılması",
+        "stage-2": "Hayırlı kimselerle birlikte seçkin kılınması"
+      }
+    },
+    "harun": {
+      "title": "Kronolojik Sırayla Hz. Harun Kıssası",
+      "subtitle": "6 aşama, 69 ayet",
+      "intro": "Hz. Harun'un kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Hz. Musa'ya yardımcı kılınmasından Firavun, sihirbazlar ve buzağı hadisesine kadar.",
+      "stages": {
+        "stage-1": "Hz. Musa'nın, Hz. Harun'un kendisine yardımcı olmasını istemesi",
+        "stage-2": "Birlikte Firavun'a gitmeleri",
+        "stage-3": "Sihirbazlar ve iman etmeleri",
+        "stage-4": "Hz. Musa'nın ayrılışı ve buzağı hadisesi",
+        "stage-5": "İkisine verilen büyük nimet",
+        "stage-6": "Diğer peygamberler arasında Hz. Harun'un zikredilmesi"
+      }
+    },
+    "hud": {
+      "title": "Kronolojik Sırayla Hz. Hud Kıssası",
+      "subtitle": "4 aşama, 66 ayet",
+      "intro": "Hz. Hud'un kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Âd kavmine gönderilmesinden yüz çevirmelerine ve onları helak eden rüzgâra kadar.",
+      "stages": {
+        "stage-1": "Hz. Hud'un Âd kavmine gönderilmesi ve daveti",
+        "stage-2": "Kavminin inkârı ve ona meydan okumaları",
+        "stage-3": "Kasırga, Âd kavminin helakı ve müminlerin kurtuluşu",
+        "stage-4": "Hz. Hud ve kavminin zikredilmesi"
+      }
+    },
+    "ibrahim": {
+      "title": "Kronolojik Sırayla Hz. İbrahim Kıssası",
+      "subtitle": "12 aşama, 222 ayet",
+      "intro": "Hz. İbrahim'in kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Rüşde ermesinden ve babasını davetinden putlara, ateşe ve hicrete, oradan da Beytullah'a, kurban imtihanına ve müjdeye kadar.",
+      "stages": {
+        "stage-1": "Rüşde ermesi ve babasını hakka davet etmesi",
+        "stage-2": "Göklerin ve yerin melekûtuna bakıp tefekkür etmesi",
+        "stage-3": "Kavmini tevhide davet etmesi",
+        "stage-4": "Putları kırması ve kavmiyle tartışması",
+        "stage-5": "Ateşe atılması ve kurtuluşu",
+        "stage-6": "Hükümdarla tartışması ve ölülerin diriltilmesini sorması",
+        "stage-7": "Hz. Lut ile birlikte hicreti ve kendisine nesil ihsan edilmesi",
+        "stage-8": "Kelimelerle imtihan edilmesi ve zürriyetini Beytullah'ın yanına yerleştirmesi",
+        "stage-9": "Rüya, kurban imtihanı ve fidye",
+        "stage-10": "Misafirler ve Hz. İshak'ın müjdelenmesi",
+        "stage-11": "Milleti (dini) ve oğullarına vasiyeti",
+        "stage-12": "Hz. İbrahim'in zikredilmesi ve fazileti"
+      }
+    },
+    "idris": {
+      "title": "Kronolojik Sırayla Hz. İdris Kıssası",
+      "subtitle": "2 aşama, 4 ayet",
+      "intro": "Kur'an'da yer aldığı şekliyle Hz. İdris'in kıssası: Yalnızca iki yerde geçtiği için bu bölüm kısadır.",
+      "stages": {
+        "stage-1": "Allah'ın onu övmesi ve yüce bir makama yükseltmesi",
+        "stage-2": "Sabredenlerle birlikte anılması"
+      }
+    },
+    "ilyas": {
+      "title": "Kronolojik Sırayla Hz. İlyas Kıssası",
+      "subtitle": "2 aşama, 11 ayet",
+      "intro": "Hz. İlyas'ın kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Kavmini daveti ve onların kendisini yalanlaması.",
+      "stages": {
+        "stage-1": "Kavmini Ba'l putuna tapmaktan sakındırması",
+        "stage-2": "Diğer peygamberler arasında Hz. İlyas'ın zikredilmesi"
+      }
+    },
+    "isa": {
+      "title": "Kronolojik Sırayla Hz. İsa Kıssası",
+      "subtitle": "9 aşama, 101 ayet",
+      "intro": "Hz. İsa'nın kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Hz. Meryem ve doğum müjdesinden beşikte konuşmasına, risaletine ve havarilerine, oradan da ref' edilmesine ve kıyamet günü sorgulanmasına kadar.",
+      "stages": {
+        "stage-1": "Giriş: Hz. Meryem'in doğumu ve himaye altına alınması",
+        "stage-2": "Hz. İsa'nın müjdelenmesi",
+        "stage-3": "Gebelik, doğum ve beşikte konuşması",
+        "stage-4": "İsrailoğullarına gönderilmesi ve mucizeleri",
+        "stage-5": "Havariler ve gökten inen sofra",
+        "stage-6": "Kurulan tuzak ve Allah katına yükseltilmesi",
+        "stage-7": "Kıyamet günü kendisine sorulacak soru",
+        "stage-8": "Mesih'in kulluğu ve hakkındaki hakikatin beyanı",
+        "stage-9": "Diğer peygamberler arasında Hz. İsa'nın zikredilmesi"
+      }
+    },
+    "ishaq": {
+      "title": "Kronolojik Sırayla Hz. İshak Kıssası",
+      "subtitle": "5 aşama, 36 ayet",
+      "intro": "Hz. İshak'ın kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Müjdelenmesinden zürriyetine ve atalarının dinine kadar.",
+      "stages": {
+        "stage-1": "Meleklerin diliyle müjdelenmesi",
+        "stage-2": "Hz. İbrahim'e ihsan edilmesi",
+        "stage-3": "Peygamberliğinin müjdelenmesi ve mübarek kılınması",
+        "stage-4": "Zürriyeti ve atalarının milleti",
+        "stage-5": "Diğer peygamberler arasında Hz. İshak'ın zikredilmesi"
+      }
+    },
+    "ismail": {
+      "title": "Kronolojik Sırayla Hz. İsmail Kıssası",
+      "subtitle": "5 aşama, 24 ayet",
+      "intro": "Hz. İsmail'in kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir.",
+      "stages": {
+        "stage-1": "Zürriyetinin Beyt-i Haram yanına yerleştirilmesi",
+        "stage-2": "Hz. İbrahim ile birlikte Kâbe'nin temellerini yükseltmesi",
+        "stage-3": "Vaadine sadakati ve risaleti",
+        "stage-4": "Ataların vasiyeti ve indirilene iman",
+        "stage-5": "Diğer peygamberler arasında Hz. İsmail'in zikredilmesi"
+      }
+    },
+    "lut": {
+      "title": "Kronolojik Sırayla Hz. Lut Kıssası",
+      "subtitle": "5 aşama, 95 ayet",
+      "intro": "Hz. Lut'un kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Hz. İbrahim'e iman etmesinden kavmini davet etmesine, elçilerin gelişine ve azaba kadar.",
+      "stages": {
+        "stage-1": "Hz. İbrahim'e iman etmesi ve hicreti",
+        "stage-2": "Kavmini davet etmesi",
+        "stage-3": "Elçilerin gelişi ve onları misafir etmesi",
+        "stage-4": "Azabın inmesi ve ailesiyle birlikte kurtuluşu",
+        "stage-5": "Hz. Lut ve kavminin zikredilmesi"
+      }
+    },
+    "muhammad": {
+      "title": "Kronolojik Sırayla Kur'an'da Hz. Muhammed'in ﷺ Risalet Olayları",
+      "subtitle": "15 aşama, 82 ayet",
+      "intro": "Vahyin başlangıcından Tebük Gazvesi'ne kadar Hz. Muhammed'in ﷺ risalet olayları üzerine nazil olan ayetler, olayların kronolojik sırasına göre düzenlenmiştir. Ayet metinleri Quran.com'dan alınmış, her bölümün ilgili olayla bağlantısı İbn Kesir Tefsiri'ne dayandırılmıştır.",
+      "stages": {
+        "mission-events-stage-1": "Vahyin başlangıcı: Oku",
+        "mission-events-stage-2": "Uyarma ve tebliğ emri",
+        "mission-events-stage-3": "İsra",
+        "mission-events-stage-4": "Kureyş'in tuzağı ve Mekke'den çıkış planları",
+        "mission-events-stage-5": "Hicret ve mağara",
+        "mission-events-stage-6": "Kıblenin tahvili",
+        "mission-events-stage-7": "Bedir Gazvesi",
+        "mission-events-stage-8": "Uhud Gazvesi",
+        "mission-events-stage-9": "Hendek (Ahzâb) Gazvesi",
+        "mission-events-stage-10": "Benî Kurayza",
+        "mission-events-stage-11": "İfk Hadisesi",
+        "mission-events-stage-12": "Hudeybiye Antlaşması ve Rıdvan Biatı",
+        "mission-events-stage-13": "Fetih",
+        "mission-events-stage-14": "Huneyn Gazvesi",
+        "mission-events-stage-15": "Tebük Gazvesi"
+      },
+      "companion": {
+        "explicit-mentions": {
+          "title": "Kronolojik Sırayla Hz. Muhammed'in ﷺ İsmen Geçtiği Ayetler",
+          "subtitle": "5 aşama, 14 ayet",
+          "intro": "Kur'an'da Hz. Muhammed'in ﷺ isminin açıkça zikredildiği ayetler ve sure içindeki bağlamları, Quran.com'daki surelerin nüzul sırasına göre düzenlenmiştir.",
+          "stages": {
+            "explicit-mentions-stage-1": "Kendisinden önce nice resuller gelip geçmiş bir resul",
+            "explicit-mentions-stage-2": "Peygamberlerin sonuncusu (Hâtemü'n-Nebiyyîn)",
+            "explicit-mentions-stage-3": "Hz. Muhammed'e ﷺ indirilene iman",
+            "explicit-mentions-stage-4": "Kendisinden sonra gelecek Ahmed isimli resulün müjdelenmesi",
+            "explicit-mentions-stage-5": "Allah'ın Resulü ve onunla beraber olanlar"
+          }
+        }
+      }
+    },
+    "musa": {
+      "title": "Kronolojik Sırayla Hz. Musa Kıssası",
+      "subtitle": "17 aşama, 461 ayet",
+      "intro": "Hz. Musa'nın (a.s.) kıssası Mushaf tertibinden farklı olarak, doğumundan sonraki dönemlere kadar olayların kronolojik akışına göre düzenlenmiştir.",
+      "stages": {
+        "stage-1": "Firavun'un İsrailoğullarını ezmesi",
+        "stage-2": "Doğumu, nehre bırakılması ve annesine geri verilmesi",
+        "stage-3": "Kıptî'yi öldürmesi ve Medyen'e çıkışı",
+        "stage-4": "Mukaddes vadideki nida, risalet ve mucizeler",
+        "stage-5": "Firavun'un huzurunda davet ve karşılıklı konuşma",
+        "stage-6": "Sihirbazlar ve iman etmeleri",
+        "stage-7": "Firavun hanedanına gelen mucizeler, çıkış ve denizin yarılması",
+        "stage-8": "Geçişten sonra: Kudret helvası, bıldırcın, su ve şehir",
+        "stage-9": "Kırk gecelik vaat ve Tûr dağına çıkışı",
+        "stage-10": "Buzağı, Sâmirî ve Hz. Musa'nın dönüşü",
+        "stage-11": "Levhalar, yetmiş kişi ve tevbe",
+        "stage-12": "Mukaddes topraklar ve Tîh çölü",
+        "stage-13": "İsrailoğullarının ineği (Bakara)",
+        "stage-14": "Hz. Musa ve Hızır",
+        "stage-15": "Karun",
+        "stage-16": "Hz. Musa'dan sonra: Kitap ve İsrailoğulları",
+        "stage-17": "Zikir ve fazilet ayetleri"
+      }
+    },
+    "nuh": {
+      "title": "Kronolojik Sırayla Hz. Nuh Kıssası",
+      "subtitle": "8 aşama, 131 ayet",
+      "intro": "Hz. Nuh'un kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: kavmine gönderilmesinden gemi ve tufana, oradan da kurtuluş sonrasına kadar.",
+      "stages": {
+        "stage-1": "Hz. Nuh'un gönderilmesi ve kavmini davet etmesi",
+        "stage-2": "İleri gelenlerin yüz çevirmesi, tartışmaları ve onu tehdit etmeleri",
+        "stage-3": "Kavmi aleyhine duası ve yardım dilemesi",
+        "stage-4": "Gemi yapması emri ve kavminin alay etmesi",
+        "stage-5": "Tufan ve müminlerin kurtuluşu",
+        "stage-6": "Oğlu hakkındaki niyazı ve gemiden inişi",
+        "stage-7": "Zürriyeti ve kurtuluş sonrası mertebesi",
+        "stage-8": "Hz. Nuh'un zikredilmesi ve fazileti"
+      }
+    },
+    "salih": {
+      "title": "Kronolojik Sırayla Hz. Salih Kıssası",
+      "subtitle": "5 aşama, 66 ayet",
+      "intro": "Hz. Salih'in kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Semûd kavmine gönderilmesinden dişi deve ile kesilmesine ve korkunç sese kadar.",
+      "stages": {
+        "stage-1": "Hz. Salih'in Semûd kavmine gönderilmesi ve daveti",
+        "stage-2": "Onlara mucize olarak verilen deve ve meydan okumaları",
+        "stage-3": "Devenin boğazlanması ve dokuz kişilik çetenin tuzağı",
+        "stage-4": "Korkunç ses (sayha) ve müminlerin kurtuluşu",
+        "stage-5": "Hz. Salih ve kavminin zikredilmesi"
+      }
+    },
+    "shuayb": {
+      "title": "Kronolojik Sırayla Hz. Şuayb Kıssası",
+      "subtitle": "3 aşama, 41 ayet",
+      "intro": "Hz. Şuayb'ın kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Medyen ve Eyke halkına gönderilmesinden ileri gelenlerin tepkisine ve sarsıntıya kadar.",
+      "stages": {
+        "stage-1": "Hz. Şuayb'ın gönderilmesi ve ölçü ile tartıyı tam yapmaya davet etmesi",
+        "stage-2": "İleri gelenlerin karşılığı ve onu tehdit etmeleri",
+        "stage-3": "Sarsıntı ve müminlerin kurtuluşu"
+      }
+    },
+    "sulayman": {
+      "title": "Kronolojik Sırayla Hz. Süleyman Kıssası",
+      "subtitle": "7 aşama, 51 ayet",
+      "intro": "Hz. Süleyman'ın kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: mülke varis olmasından rüzgâra, karıncalara, Sebe'ye ve vefatına kadar.",
+      "stages": {
+        "stage-1": "Hz. Davud'un ardından mülke varis olması",
+        "stage-2": "Rüzgârın ve cinlerin emrine verilmesi",
+        "stage-3": "Karınca vadisi ve orduları",
+        "stage-4": "Hüdhüd ve Sebe Melikesi",
+        "stage-5": "İmtihanı ve Allah'a yönelmesi",
+        "stage-6": "Vefatı",
+        "stage-7": "Hz. Süleyman'ın başka ayetlerde zikredilmesi"
+      }
+    },
+    "yahya": {
+      "title": "Kronolojik Sırayla Hz. Yahya Kıssası",
+      "subtitle": "3 aşama, 10 ayet",
+      "intro": "Hz. Yahya'nın kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: müjdelenmesinden Allah'ın kendisine verdiği hüküm ve vasıflara kadar.",
+      "stages": {
+        "stage-1": "Hz. Yahya'nın müjdelenmesi",
+        "stage-2": "Kitaba sımsıkı sarılması ve vasıfları",
+        "stage-3": "Diğer peygamberler arasında Hz. Yahya'nın zikredilmesi"
+      }
+    },
+    "yaqub": {
+      "title": "Kronolojik Sırayla Hz. Yakub Kıssası",
+      "subtitle": "7 aşama, 54 ayet",
+      "intro": "Hz. Yakub'un kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: müjdelenmesinden Hz. Yusuf'u kaybetmesine, kavuşmalarına ve vasiyetine kadar.",
+      "stages": {
+        "stage-1": "Müjdelenmesi ve Hz. İbrahim'e ihsan edilmesi",
+        "stage-2": "Hz. Yusuf'un rüyası ve ona uyarısı",
+        "stage-3": "Hz. Yusuf'u kaybetmesi ve hüznü",
+        "stage-4": "Oğullarını Mısır'a göndermesi ve sabrı",
+        "stage-5": "Gömlek ve kavuşma",
+        "stage-6": "Ölüm döşeğinde oğullarına vasiyeti",
+        "stage-7": "Diğer peygamberler arasında Hz. Yakub'un zikredilmesi"
+      }
+    },
+    "yunus": {
+      "title": "Kronolojik Sırayla Hz. Yunus Kıssası",
+      "subtitle": "4 aşama, 18 ayet",
+      "intro": "Hz. Yunus'un kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: öfkelenerek ayrılmasından balığa, sahile atılmasına ve kavminin iman etmesine kadar.",
+      "stages": {
+        "stage-1": "Öfkelenerek ayrılması ve gemiye binmesi",
+        "stage-2": "Balık ve karanlıklar içindeki niyazı",
+        "stage-3": "Çıplak bir sahile atılması ve yüz bin kişiye gönderilmesi",
+        "stage-4": "Diğer peygamberler arasında Hz. Yunus'un zikredilmesi"
+      }
+    },
+    "yusuf": {
+      "title": "Kronolojik Sırayla Hz. Yusuf Kıssası",
+      "subtitle": "14 aşama, 113 ayet",
+      "intro": "Hz. Yusuf'un kıssası olayların kronolojik akışına göre düzenlenmiştir: rüyasından ve kardeşlerinin tuzağından kuyuya, Mısır'a ve zindana, oradan da iktidara ve babasına kavuşmasına kadar.",
+      "stages": {
+        "stage-1": "Surenin girişi ve Hz. Yusuf'un rüyası",
+        "stage-2": "Kardeşlerinin tuzağı ve kuyuya atılması",
+        "stage-3": "Kuyu ve Mısır'da satılması",
+        "stage-4": "Aziz'in evinde",
+        "stage-5": "Kötü niyetli teklif ve masumiyetinin ortaya çıkması",
+        "stage-6": "Zindan ve rüya tabirleri",
+        "stage-7": "Hükümdarın rüyası ve zindandan çıkışı",
+        "stage-8": "İktidara kavuşması ve yeryüzünün hazinelerinin başına geçmesi",
+        "stage-9": "Kardeşlerinin ilk gelişi",
+        "stage-10": "Kardeşi ve su kabı hadisesi",
+        "stage-11": "Hz. Yakub'un hüznü ve kardeşlerin dönüşü",
+        "stage-12": "Gömlek, kavuşma ve duası",
+        "stage-13": "Surenin hatimesi ve ibreti",
+        "stage-14": "Hz. Yusuf'un diğer surelerde zikredilmesi"
+      }
+    },
+    "zakariya": {
+      "title": "Kronolojik Sırayla Hz. Zekeriya Kıssası",
+      "subtitle": "3 aşama, 18 ayet",
+      "intro": "Hz. Zekeriya'nın kıssası Mushaf tertibine göre değil, olayların kronolojik akışına göre düzenlenmiştir: Rabbine duasından Hz. Yahya ile müjdelenmesine kadar.",
+      "stages": {
+        "stage-1": "Hz. Meryem'in himayesini üstlenmesi ve Rabbine duası",
+        "stage-2": "Hz. Yahya'nın müjdelenmesi ve verilen işaret",
+        "stage-3": "Diğer peygamberler arasında Hz. Zekeriya'nın zikredilmesi"
+      }
+    }
+  },
+  "relationships": {
+    "title": "Peygamberler ve Resuller Arasındaki İlişkiler ve Bağlar",
+    "intro": "Hz. İbrahim, Hz. İsmail, Hz. İshak, Hz. Yakub ve Hz. Yusuf; Hz. Musa, Hz. Harun ve Hz. Şuayb; Hz. Davud ve Hz. Süleyman; Hz. Zekeriya, Hz. Yahya ve Hz. İsa ile diğer peygamberler arasındaki bağlar ve bunları zikreden ayetler. Ayette bağın açıkça belirtilmediği yerlerde tefsirlerin aktardığı bilgi kaynağa nispet edilerek kaydedilmiştir.",
+    "sections": {
+      "rel-sec-1": "Hz. İbrahim'in Zürriyeti: Babalar ve Oğullar",
+      "rel-sec-2": "Hz. Âdem'den Hz. İbrahim'e",
+      "rel-sec-3": "Hz. Hud, Hz. Salih, Hz. Lut ve Hz. Şuayb: Ardışık Kavimler",
+      "rel-sec-4": "Hz. Musa, Hz. Harun ve Çevrelerindeki Peygamberler",
+      "rel-sec-5": "Hz. Davud ve Hz. Süleyman",
+      "rel-sec-6": "Hz. Zekeriya, Hz. Yahya ve Hz. İsa",
+      "rel-sec-7": "Hz. İlyas, Hz. Elyesa, Hz. Zülkifl, Hz. Eyyub ve Hz. Yunus",
+      "rel-sec-8": "Hz. Muhammed ﷺ ve Diğer Tüm Peygamberler"
+    },
+    "entries": {
+      "rel-1": {
+        "title": "Hz. İsmail ve Hz. İshak, Hz. İbrahim'in oğullarıdır",
+        "summary": "Hz. İbrahim ayette «İhtiyarlık çağımda bana İsmail'i ve İshak'ı ihsan eden» buyurmaktadır; dolayısıyla ikisi de kendisine yaşlılığında verilen oğullarıdır. Diğer ayetlerde ise melekler onu Hz. İshak ile müjdelemiştir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-2": {
+        "title": "Hz. Yakub, Hz. İshak'ın oğlu ve Hz. İbrahim'in torunudur",
+        "summary": "Meleklerin Hz. İbrahim'in hanımına verdiği müjdede «Ona İshak'ı, İshak'ın ardından da Yakub'u müjdeledik» buyrulur; yani Hz. Yakub nesilde Hz. İshak'tan sonra gelir. Kıssada Hz. Yusuf «Atalarım İbrahim, İshak ve Yakub'un dinine uydum» der; babası da ona Allah'ın nimetini «daha önce ataların İbrahim ve İshak'a tamamladığı gibi» tamamlayacağını söyler. Ankebût suresinde ise «Ona İshak'ı ve Yakub'u bağışladık; peygamberliği ve kitabı onun soyuna verdik» buyrulur.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-3": {
+        "title": "Hz. Yusuf, Hz. Yakub'un oğludur",
+        "summary": "Kıssa «Hani Yusuf babasına demişti ki» sözüyle başlar; rüyasını görüp babası Hz. Yakub'a anlatır. Sonunda ise «Anne ve babasını bağrına bastı» denir. Dolayısıyla o Hz. Yakub'un oğludur ve önceki maddeye göre Hz. İshak ile Hz. İbrahim'in zürriyetindendir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-4": {
+        "title": "En'âm suresinde sayılan Hz. İbrahim zürriyeti",
+        "summary": "Hz. İbrahim ve «Ona İshak'ı ve Yakub'u bağışladık» ifadesinin ardından ayet «ve onun soyundan da» diyerek şu peygamberleri sayar: Hz. Davud, Hz. Süleyman, Hz. Eyyub, Hz. Yusuf, Hz. Musa ve Hz. Harun; ardından Hz. Zekeriya, Hz. Yahya, Hz. İsa ve Hz. İlyas; sonra Hz. İsmail, Hz. Elyesa, Hz. Yunus ve Hz. Lut. Sonraki iki maddede Hz. İsa ve Hz. Lut'un bu listedeki yeri açıklanmaktadır.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-5": {
+        "title": "Hz. İsa, annesi tarafından Hz. İbrahim'in zürriyetindendir",
+        "summary": "Ayet Hz. İsa'yı zürriyet içinde zikreder; ayetlerin «Meryem oğlu» şeklinde belirttiği üzere Hz. İsa'nın babası yoktur. Dolayısıyla Hz. İbrahim'e nispeti annesi cihetindendir. İbn Kesir de tefsirinde bunu açıkça belirtmiş ve Hz. İsa'nın zürriyet içinde anılmasının, kız çocuklarının evlatlarının da kişinin zürriyetine dâhil olduğuna delil teşkil ettiğini söylemiştir.",
+        "basisLabel": "Bağ tefsirden aktarılmıştır"
+      },
+      "rel-6": {
+        "title": "Hz. Lut, Hz. İbrahim'e iman etmiş ve onunla aynı dönemde yaşamıştır",
+        "summary": "Ayet «Bunun üzerine Lut ona iman etti» buyurur; yani ona ilk iman edenlerdendir. Ayetlerde ayrıca «Onu da Lut'u da kurtarıp bereketli kıldığımız yere ulaştırdık» denir. Hûd suresinde ise melekler Hz. Lut'un kavmine giderken Hz. İbrahim'e müjdeyle gelirler.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-7": {
+        "title": "Hz. Lut, Hz. İbrahim'in kardeşinin oğludur",
+        "summary": "Ayetler iman ve muasırlığı (aynı dönemde yaşamayı) zikreder, akrabalık derecesini belirtmez. Akrabalık bilgisi tefsirdendir: İbn Kesir, Hz. Lut'un Hz. İbrahim'in yeğeni (kardeşinin oğlu) olduğunun söylendiğini, nesebinin «Lut b. Hârân b. Âzer» olduğunu zikretmiş; En'âm suresi tefsirinde de onun kardeşinin oğlu olduğunu ve «zürriyet» lafzına dâhil edilmesinin tağlib (çoğunluğa tabi kılma) yoluyla gerçekleştiğini belirtmiştir. Dolayısıyla bu bağ ayetlerde lafzen geçmez.",
+        "basisLabel": "Bağ tefsirden aktarılmıştır"
+      },
+      "rel-8": {
+        "title": "Hz. İsmail, Beytullah'ın inşasında Hz. İbrahim ile birliktedir",
+        "summary": "Ayetler ikisini aynı fiilde bir araya getirir: «Hani İbrahim, İsmail ile birlikte Beyt'in temellerini yükseltiyordu». Ayrıca Hz. İbrahim'in Beyt-i Haram yanına yerleştirdiği zürriyeti için yaptığı dua ve hemen ardından kendisine Hz. İsmail ile Hz. İshak'ın ihsan edilmesine şükretmesi zikredilir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-9": {
+        "title": "Hz. Âdem, Hz. Nuh ve Hz. İbrahim: Seçkin kılınmaları",
+        "summary": "Ayet Hz. Âdem'i, Hz. Nuh'u, Hz. İbrahim ailesini ve İmrân ailesini seçkin kılmada bir araya getirir ve hepsini «birbirinden türemiş birer nesil olarak» şeklinde niteler.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-10": {
+        "title": "Hz. İbrahim, Hz. Nuh'un yolundan gidenlerdendir",
+        "summary": "Hz. Nuh'un yakarışı ve kurtuluşunun ardından ayet «Şüphesiz İbrahim de onun yolundan gidenlerdendi» buyurur. İbn Kesir «şîa» kelimesini İbn Abbas ve Mücahid'den naklederek «onun dininin aslından, onun yolu ve sünneti üzere olan» şeklinde tefsir etmiştir. Ayet bu bağı belirtir ancak aralarındaki zaman aralığını tayin etmez.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-11": {
+        "title": "Hz. Nuh ve Hz. İbrahim: Peygamberliğin zürriyetlerinde kılınması",
+        "summary": "Ayet Hz. Nuh ve Hz. İbrahim'in gönderildiğini, peygamberliğin ve kitabın onların soyuna verildiğini bildirir; hemen sonraki ayet de Meryem oğlu Hz. İsa ile devam eder.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-12": {
+        "title": "Hz. İdris: Hz. Âdem'in zürriyetinden ve Hz. Nuh ile gemide taşınanların soyundan olması",
+        "summary": "Ayetler Hz. İdris'i zikrettikten sonra adı geçen peygamberler hakkında «Âdem'in soyundan, Nuh ile beraber (gemide) taşıdıklarımızdan, İbrahim ve İsrail'in neslinden» buyurur. İbn Kesir, Süddî ve İbn Cerîr'den «Âdem'in soyundan» ifadesiyle Hz. İdris'in kastedildiğini nakletmiş; en zahir görüşün onun Hz. Nuh'un soy silsilesinde ve dedesi olduğunu, ayrıca İsrailoğulları peygamberlerinden olduğuna dair bir görüşün de bulunduğunu belirtmiştir. Ayetler bunu kesin olarak tayin etmez.",
+        "basisLabel": "Bağ tefsirden aktarılmıştır"
+      },
+      "rel-13": {
+        "title": "Hz. Hud, Nuh kavminden sonradır",
+        "summary": "Hz. Hud kavmine «Düşünün ki O, sizi Nuh kavminden sonra halifeler (onların yerine geçenler) kıldı» der; dolayısıyla onlar Nuh kavminin ardından gelenlerdir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-14": {
+        "title": "Hz. Salih, Âd kavminden sonradır",
+        "summary": "Hz. Salih kavmine «Düşünün ki O, sizi Âd kavminden sonra halifeler kıldı» der; dolayısıyla Semûd kavmi Âd kavminden sonra gelmiştir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-15": {
+        "title": "Hz. Şuayb ve Lut kavmi",
+        "summary": "Hz. Şuayb'ın kavmine hitabında «Lut kavmi de sizden pek uzak değildir» buyrulur. İbn Kesir bunun anlamına dair iki görüşü zikretmiştir: zaman bakımından uzak olmadığı veya mekân bakımından uzak olmadığı.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-16": {
+        "title": "Ayetlerde kavimlerin sıralanışı",
+        "summary": "Ayetler peygamberleri yalanlayan ümmetleri neredeyse aynı sırayla sayar: Nuh kavmi, ardından Âd, ardından Semûd; bir ayette buna Hz. İbrahim kavmi, Hz. Lut kavmi ve Medyen halkı (Hz. Şuayb'ın kavmi) eklenir ve Hz. Musa'nın yalanlanmasıyla son bulur.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-17": {
+        "title": "Hz. Harun, Hz. Musa'nın kardeşi ve yardımcısıdır",
+        "summary": "Hz. Musa Rabbinden ailesinden bir yardımcı diler: «Kardeşim Harun'u»; ayetlerde ise «Ona rahmetimizden kardeşi Harun'u bir peygamber olarak bağışladık» buyrulur. Dolayısıyla ikisi kardeş ve peygamberdirler.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-18": {
+        "title": "İkisinin birlikte Firavun'a gönderilmesi",
+        "summary": "Hz. Musa ve kardeşine Firavun'a gidip yumuşak söz söylemeleri emredilir; ikisi birlikte ona «Şüphesiz biz Rabbinin elçileriyiz» derler. Ayetler de onların gönderilişini «Sonra onların ardından Musa ve Harun'u gönderdik» şeklinde anar.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-19": {
+        "title": "Hz. Harun, Hz. Musa'nın kavmi arasındaki vekilidir",
+        "summary": "Dağdaki buluşma (mîkât) vaktinde: «Musa kardeşi Harun'a: Kavmimin arasında benim yerime geç, dedi.»",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-20": {
+        "title": "Hz. Musa ve Hz. Şuayb: Medyen'deki yaşlı zat",
+        "summary": "Ayetler Hz. Musa'nın Medyen'e gidip kendisine iki kızından birini nikâhlayan yaşlı bir zata sığındığını zikreder ancak bu zatın adını vermez. Başka bir yerde ise Hz. Şuayb'ın «Medyen'e» gönderildiğini bildirir. Bu yaşlı zatın Hz. Şuayb olduğu bilgisi tefsirdendir: İbn Kesir pek çok âlimin yanında meşhur olan görüşün bu olduğunu ve Hasan-ı Basrî ile başkalarının da bunu söylediğini naklettikten sonra müfessirlerin onun kimliği konusunda farklı görüşler ileri sürdüğüne dikkat çekmiştir. Bu sebeple dosya bunu kesin olarak hükme bağlamaz.",
+        "basisLabel": "Bağ tefsirden aktarılmıştır"
+      },
+      "rel-21": {
+        "title": "Hz. Yusuf, Hz. Musa'dan öncedir",
+        "summary": "Firavun hanedanından iman eden zatın dilinden: «Andolsun, daha önce Yusuf da size apaçık deliller getirmişti». Dolayısıyla Hz. Yusuf Mısır halkına Hz. Musa'dan önce gelmiştir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-22": {
+        "title": "Hz. İbrahim ve Hz. Musa'nın sahifeleri",
+        "summary": "Ayetler Hz. Musa'nın sahifeleri ile Hz. İbrahim'in sahifelerini birlikte zikreder ve Hz. İbrahim'i ahdine tam vefa gösteren olarak niteler.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-23": {
+        "title": "Hz. Yakub İsrail'dir ve Hz. Musa İsrailoğullarındandır",
+        "summary": "Ayetler İsrail'in kendisine bir yiyeceği haram kıldığını söyler, peygamberler silsilesinde Hz. İbrahim ve «İsrail»i zikreder ve Hz. Musa'nın Firavun'dan İsrailoğullarını kendisiyle birlikte göndermesini istediğini anlatır. İsrail'in Hz. Yakub olduğu bilgisi tefsirdendir: İbn Kesir, İbn Abbas'tan «İsrail, Yakub idi» rivayetini nakletmiştir.",
+        "basisLabel": "Bağ tefsirden aktarılmıştır"
+      },
+      "rel-24": {
+        "title": "Hz. Süleyman, Hz. Davud'un oğlu ve varisidir",
+        "summary": "Ayetlerde «Davud'a Süleyman'ı bağışladık» ve «Süleyman, Davud'a varis oldu» buyrulur. İbn Kesir bu veraseti mal mirasçılığı değil, mülk ve peygamberlikte varis olma şeklinde tefsir etmiştir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-25": {
+        "title": "İkisinin birlikte hüküm vermesi",
+        "summary": "Ayetler ikisini ekin davasında hüküm verirken bir arada zikreder: «Davud ve Süleyman'ı da (an); hani ekin hakkında hüküm veriyorlardı» ve her biri hakkında «Her birine hüküm ve ilim verdik» buyurur.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-26": {
+        "title": "İsrailoğullarında Hz. Davud'un Hz. Musa'dan sonra gelmesi",
+        "summary": "İlk ayet «Musa'dan sonra» İsrailoğullarının ileri gelenlerini ve bir hükümdar istemelerini zikreder; ikinci ayet ise Hz. Davud'un Câlût'u öldürdüğünü ve Allah'ın ona mülk ile hikmet verdiğini bildirir. Dolayısıyla ayetler aradaki süreyi belirlemeden Hz. Davud'u İsrailoğulları içinde Hz. Musa'dan sonraya yerleştirir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-27": {
+        "title": "Hz. Zekeriya'nın Hz. Meryem'i himaye etmesi",
+        "summary": "«Onun bakımını Zekeriya üstlendi» ve ardından onun yanında rızık gördüğünde Rabbine hayırlı bir nesil için dua etmesi zikredilir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-28": {
+        "title": "Hz. Yahya, Hz. Zekeriya'nın oğludur",
+        "summary": "Melekler Hz. Zekeriya'yı «ismi Yahya olan bir oğulla» müjdelemiş, ayetler de Hz. Yahya'nın kendisine bağışlandığını zikretmiştir. Hz. Zekeriya «bana ve Yakub hanedanına varis olacak» bir veli istemektedir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-29": {
+        "title": "Hz. Yahya ve Hz. İsa: Teyze çocuklarıdır",
+        "summary": "Ayetler Hz. Yahya'nın «Allah'tan bir kelimeyi» tasdik edici olduğunu bildirir. Hz. İsa ile olan bağı ise tefsirdendir: İbn Kesir selef ulemasından bir topluluktan naklen «kelime»den maksadın Meryem oğlu Hz. İsa olduğunu, Hz. Yahya ile Hz. İsa'nın teyze çocukları olduklarını, Hz. Zekeriya'nın İbn İshak ve İbn Cerîr'in belirttiğine göre Hz. Meryem'in teyzesinin (bir görüşe göre ise kız kardeşinin) kocası olduğunu kaydetmiş ve «Yahya ve İsa ile karşılaştım, ikisi teyze çocuklarıdır» hadisini aktarmıştır.",
+        "basisLabel": "Bağ tefsirden aktarılmıştır"
+      },
+      "rel-30": {
+        "title": "Hz. İsa, Meryem'in oğludur",
+        "summary": "Ayetler onu annesine nispet eder: «Meryem oğlu Mesih İsa»; Kur'an ayrıca «İşte hakkında şüpheye düştükleri hak söz olan Meryem oğlu İsa budur» buyurur.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-31": {
+        "title": "Hz. İsa'nın Hz. Musa'dan sonra ve Tevrat'ı tasdik edici olarak gelmesi",
+        "summary": "«Onların izleri üzere, kendisinden önce gelen Tevrat'ı doğrulayıcı olarak Meryem oğlu İsa'yı gönderdik»; Hadîd suresinde ise «Sonra onların izleri üzere resullerimizi ve ardından İsa'yı gönderdik» buyrulur. Bakara suresinde de Hz. Musa'ya kitabın, Hz. İsa'ya ise açık delillerin verilmesi zikredilir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-32": {
+        "title": "Hz. İsa'nın, Hz. Muhammed'i ﷺ müjdelemesi",
+        "summary": "Hz. İsa İsrailoğullarına «benden sonra gelecek Ahmed adında bir resulü müjdeleyici olarak» der. Bu ismin Hz. Muhammed ﷺ ile bağlantısı tefsirdendir: İbn Kesir, Hz. İsa'nın İsrailoğulları arasında Ahmed olan Hz. Muhammed'i ﷺ müjdeleyerek yaşadığını söylemiş ve Peygamberimizin isimleriyle ilgili hadisi aktarmıştır.",
+        "basisLabel": "Bağ tefsirden aktarılmıştır"
+      },
+      "rel-33": {
+        "title": "Peygamber listelerinde zikredilmeleri",
+        "summary": "Hz. Elyesa, Hz. Yunus ve Hz. İlyas En'âm suresi listesinde; Hz. İsmail, Hz. Elyesa ve Hz. Zülkifl Sâd suresinde; Hz. İsmail, Hz. İdris ve Hz. Zülkifl ise Enbiyâ suresinde yer alır. Ayetler onları zikirde ve sabır ile salâh sıfatlarında bir araya getirir, ancak aralarında bir akrabalık bağı zikretmez.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-34": {
+        "title": "Hz. Eyyub, Hz. İbrahim'in zürriyetindendir",
+        "summary": "Hz. Eyyub «ve onun soyundan da» ifadesiyle başlayan listede yer alır. Ayetlerde onun hakkında zikredilen tek genel soy bağı budur.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-35": {
+        "title": "Hz. Elyesa ve Hz. İlyas'ın yanında yetişmesi",
+        "summary": "Ayetler Hz. İlyas ve Hz. Elyesa'yı aralarında bir bağ zikretmeden aynı listede anar. İbn Kesir ise Hz. İlyas ayetlerinin tefsirinde Ahtûb oğlu Hz. Elyesa'nın onun elinde yetiştiğini zikretmiştir. Bu bilgi tefsirden olup ayetlerde geçmemektedir.",
+        "basisLabel": "Bağ tefsirden aktarılmıştır"
+      },
+      "rel-36": {
+        "title": "Tek bir vahiy",
+        "summary": "«Şüphesiz biz Nuh'a ve ondan sonraki peygamberlere vahyettiğimiz gibi sana da vahyettik» buyrulur; ardından ayet Hz. İbrahim, Hz. İsmail, Hz. İshak, Hz. Yakub, torunları (Esbât), Hz. İsa, Hz. Eyyub, Hz. Yunus, Hz. Harun, Hz. Süleyman ve Hz. Davud'u sayar. Şûrâ suresinde ise Hz. Nuh'a tavsiye edilen dinin Hz. Muhammed'e ﷺ vahyedildiği; Hz. İbrahim, Hz. Musa ve Hz. İsa'ya da tavsiye edildiği bildirilir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-37": {
+        "title": "Peygamberlerden alınan misak (söz)",
+        "summary": "Ayet peygamberlerden misak alındığını bildirir ve Hz. Muhammed ﷺ ile başlar: «Senden, Nuh'tan, İbrahim'den, Musa'dan ve Meryem oğlu İsa'dan». Âl-i İmrân suresinde ise yanlarındaki kitabı tasdik eden resule iman edeceklerine dair misak yer alır.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-38": {
+        "title": "Tüm peygamberlere iman ve aralarında ayrım yapmama",
+        "summary": "Müminler «O'nun resullerinden hiçbirini diğerinden ayırmayız» derler; ayetler Hz. İbrahim, Hz. İsmail, Hz. İshak, Hz. Yakub, Esbât, Hz. Musa ve Hz. İsa'yı isimleriyle zikreder.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-39": {
+        "title": "Onların hidayetine uymak",
+        "summary": "Ayetler Hz. Nuh'tan Hz. Lut'a kadar peygamberleri saydıktan sonra Hz. Muhammed'e ﷺ şöyle hitap eder: «Sen de onların hidayetine uy.»",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-40": {
+        "title": "Hz. İbrahim'in milleti (dini)",
+        "summary": "Ayetler Hz. Muhammed'e Hz. İbrahim'in milletine uymasını emreder, Hz. İbrahim'e en yakın insanların ona uyanlar ile bu peygamber olduğunu söyler ve Hz. İbrahim ile Hz. Yakub'un oğullarına vasiyetini ve Hz. Yakub'un oğullarına sorusunu zikreder.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      },
+      "rel-41": {
+        "title": "Hz. Muhammed ﷺ, Hz. İbrahim'in zürriyetindendir",
+        "summary": "Hz. İbrahim ve Hz. İsmail'in duasında «İçlerinden onlara bir resul gönder» buyrulur. Tefsir: İbn Kesir bundan maksadın Hz. İbrahim'in zürriyetinden bir resul olduğunu ve Allah'ın Hz. Muhammed'i ﷺ resul olarak tayin etmekle bu duayı kabul ettiğini zikretmiştir. Bu nispet ayet lafzından değil tefsirdendir.",
+        "basisLabel": "Bağ tefsirden aktarılmıştır"
+      },
+      "rel-42": {
+        "title": "Hz. Muhammed ﷺ peygamberlerin sonuncusu ve kendinden öncekileri tasdik edicidir",
+        "summary": "Ayet onu «Hâtemü'n-Nebiyyîn» (peygamberlerin sonuncusu) olarak niteler, ona indirilen kitabı ise «kendisinden önceki kitabı tasdik edici» olarak tanımlar; o da «Ben peygamberlerin ilki (türedi biri) değilim» diyendir.",
+        "basisLabel": "Bağ ayetlerde zikredilmiştir"
+      }
+    }
+  },
+  "legislations": {
+    "title": "Kendilerine İndirildiği Peygambere Göre Ayetlerdeki İlahi Hükümler",
+    "intro": "Ayetlerin Allah tarafından Hz. Nuh, Hz. İbrahim, Hz. Lut, Hz. Hud, Hz. Salih, Hz. Şuayb, Hz. Musa, Hz. İsa, Hz. Muhammed ﷺ ve diğer peygamberlerle gönderdiğini zikrettiği hükümler, emirler ve yasaklar; her peygamber ayrı bir bölümde, ayet metinleri Quran.com'dan alınmıştır.",
+    "sections": {
+      "leg-sec-1": "Hz. Âdem",
+      "leg-sec-2": "Hz. Nuh",
+      "leg-sec-3": "Hz. Hud",
+      "leg-sec-4": "Hz. Salih",
+      "leg-sec-5": "Hz. İbrahim ve Hz. Yakub",
+      "leg-sec-6": "Hz. Lut",
+      "leg-sec-7": "Hz. İsmail",
+      "leg-sec-8": "Hz. Yusuf",
+      "leg-sec-9": "Hz. Eyyub",
+      "leg-sec-10": "Hz. Şuayb",
+      "leg-sec-11": "Hz. Musa ve İsrailoğulları: Tevrat",
+      "leg-sec-12": "Hz. Davud",
+      "leg-sec-13": "Hz. Yahya",
+      "leg-sec-14": "Hz. İsa",
+      "leg-sec-15": "Hz. İlyas",
+      "leg-sec-16": "Hz. Muhammed ﷺ: Kur'an ve Şeriatı",
+      "leg-sec-17": "Ayetlerde Kendilerine Açıkça Hüküm Nispet Edilmeyen Peygamberler"
+    },
+    "entries": {
+      "leg-1": {
+        "title": "Ağacın yasaklanması",
+        "summary": "Ayetlerin zikrettiği ilk emir ve yasaktır: Cennette yerleşmek ve belirlenen ağaç dışında oradan yemek, «Şu ağaca yaklaşmayın». Hitap Hz. Âdem ve eşine yöneliktir; dolayısıyla bir kavme yönelik teşri değil, ikisine mahsus bir tekliftir.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-2": {
+        "title": "Yalnızca Allah'a kulluk, takva ve itaat",
+        "summary": "Hz. Nuh'un dilinden: «Allah'a kulluk edin, O'ndan sakının ve bana itaat edin» ve «Allah'tan başkasına kulluk etmeyin».",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-3": {
+        "title": "İstiğfar (bağışlanma dileme)",
+        "summary": "«Rabbinizden bağışlanma dileyin; şüphesiz O çok bağışlayıcıdır» ve Allah'ın istiğfar edene vaat ettikleri.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-4": {
+        "title": "Allah'ın Hz. Nuh'a tavsiye ettiği din",
+        "summary": "«O, Nuh'a tavsiye ettiği şeyi sizin için de din kıldı» ve ardından Hz. İbrahim, Hz. Musa ile Hz. İsa'ya: Dini dosdoğru tutun ve onda ayrılığa düşmeyin.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-5": {
+        "title": "Allah'a kulluk, istiğfar ve tevbe",
+        "summary": "«Allah'a kulluk edin, sizin O'ndan başka ilahınız yoktur», «Rabbinizden bağışlanma dileyin, sonra O'na tevbe edin».",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-6": {
+        "title": "Boş işlerle uğraşmanın ve zorbalığın yasaklanması",
+        "summary": "Hz. Hud kavminin boş yere yüksek anıtlar inşa etmesini, kaleler edinmesini ve zorbalar gibi yakalayıp cezalandırmasını kınar; onlara takva ve itaati emreder.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-7": {
+        "title": "Allah'a kulluk ve deveye dokunmama",
+        "summary": "«Allah'a kulluk edin, sizin O'ndan başka ilahınız yoktur» ve «Ona bir kötülükle dokunmayın». Deve onlar için bir mucizedir.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-8": {
+        "title": "Suyun paylaştırılması",
+        "summary": "«Su aralarında paylaştırılmıştır; her su içme sırası gözetilir»: Devenin belli bir gün içme hakkı vardır, onların da belli bir gün içme hakkı vardır.",
+        "topicCategory": "Özel Emir ve Yasaklar",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-9": {
+        "title": "Beytullah'ın temizlenmesi ve hacca çağrı",
+        "summary": "Hz. İbrahim'e verilen emir: Tavaf edenler, kıyama duranlar, rükû ve secde edenler için Beytullah'ı temizlemek ve «İnsanlar içinde haccı ilan et».",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-10": {
+        "title": "Allah'a teslimiyet (İslam) vasiyeti",
+        "summary": "«İbrahim bunu oğullarına vasiyet etti, Yakub da: Allah sizin için bu dini seçti, o hâlde ancak Müslümanlar olarak can verin.»",
+        "topicCategory": "Aile Hukuku ve Miras",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-11": {
+        "title": "Hayâsızlığın ve yol kesmenin yasaklanması",
+        "summary": "Hz. Lut, kavminin kadınları bırakıp şehvetle erkeklere yaklaşmasını ve yol kesmesini kınar; Rablerinin kendileri için yarattığı eşlerini hatırlatır.",
+        "topicCategory": "Aile Hukuku ve Miras",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-12": {
+        "title": "Ailesine namaz ve zekâtı emretmesi",
+        "summary": "«Ailesine namazı ve zekâtı emrederdi ve Rabbi katında rızaya ermişti.»",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-13": {
+        "title": "Şirki terk etmek ve hükmün yalnız Allah'a ait olması",
+        "summary": "Zindandaki iki arkadaşına Allah'a inanmayan bir kavmin dinini terk ettiğini söyler: «Hüküm yalnızca Allah'ındır. O, kendisinden başkasına kulluk etmemenizi emretmiştir.»",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-14": {
+        "title": "Yeminini bozmaması için bir demet çubuk",
+        "summary": "«Eline bir demet sap al da onunla vur ve yeminini bozma»: Hz. Eyyub hakkında varid olmuş özel bir hükümdür.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-15": {
+        "title": "Tevhid ve ölçü ile tartıyı tam yapmak",
+        "summary": "«Allah'a kulluk edin, sizin O'ndan başka ilahınız yoktur... Ölçüyü ve tartıyı tam yapın, insanların eşyalarını eksik vermeyin ve yeryüzünde bozgunculuk yapmayın.»",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-16": {
+        "title": "Kendisine indirilen Kitap",
+        "summary": "Allah, Hz. Musa'ya İsrailoğulları için hidayet olarak Kitab'ı vermiş, levhalarda onun için her şeye dair öğüt ve ayrıntılı açıklama yazmış; Hz. Musa ve Hz. Harun'a da Furkan'ı vermiştir.",
+        "topicCategory": "Özel Emir ve Yasaklar",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-17": {
+        "title": "İsrailoğullarının misakı",
+        "summary": "Allah onlardan şu sözü almıştır: Yalnızca Allah'a kulluk etmek, anne-babaya, yakınlara, yetimlere ve yoksullara iyilik etmek, insanlara güzel söz söylemek, namazı kılmak, zekâtı vermek ve birbirlerinin kanını dökmemek. Mâide suresinde ise namaz kılmak, zekât vermek, peygamberlere iman edip onları desteklemek ve Allah'a güzel bir borç vermek yer alır.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-18": {
+        "title": "Tevrat'ta kısas",
+        "summary": "«Onda (Tevrat'ta) onların üzerine cana can, göze göz... ve yaralamalara kısas yazdık.» Ondan önceki ayette ise «Şüphesiz biz içinde hidayet ve nur bulunan Tevrat'ı indirdik; peygamberler onunla hükmederler» buyrulur.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-19": {
+        "title": "Canın dokunulmazlığı",
+        "summary": "«Bundan dolayı İsrailoğullarına şunu yazdık: Kim bir cana kıymamış veya yeryüzünde bozgunculuk yapmamış bir kimseyi öldürürse, sanki bütün insanları öldürmüş gibidir.»",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-20": {
+        "title": "Yahudilere haram kılınanlar",
+        "summary": "Yahudilere bütün tırnaklı hayvanlar ile istisna edilenler dışında sığır ve koyunların iç yağları haram kılınmış; zulümleri sebebiyle kendilerine helal kılınmış temiz şeyler ve yasaklandıkları hâlde aldıkları faiz (riba) haram kılınmıştır.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-21": {
+        "title": "İnek (Bakara) emri",
+        "summary": "Hz. Musa kavmine «Şüphesiz Allah size bir inek boğazlamanızı emrediyor» der ve ayetler sordukları nitelikleri ayrıntılı olarak açıklar.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-22": {
+        "title": "Şehre giriş: Secde ve Hıtta",
+        "summary": "Kendilerine verilen emir: Kapıdan secde ederek girin ve «Hıtta (bizi bağışla)» deyin. Ayet, zalimlerin bu sözü değiştirdiklerini zikreder.",
+        "topicCategory": "Özel Emir ve Yasaklar",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-23": {
+        "title": "İnsanlar arasında hak ile hükmetmek",
+        "summary": "«Ey Davud! Şüphesiz biz seni yeryüzünde halife kıldık; o hâlde insanlar arasında hak ile hükmet ve nefsin arzusuna uyma.»",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-24": {
+        "title": "Zırh yapımı ve salih amel",
+        "summary": "«Geniş ve tam zırhlar yap, halkalarını ölçülü ör ve salih amel işleyin.»",
+        "topicCategory": "Özel Emir ve Yasaklar",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-25": {
+        "title": "Kitaba sımsıkı sarılmak",
+        "summary": "«Ey Yahya! Kitaba sımsıkı sarıl»; ayetler onu anne ve babasına iyilik eden biri olarak niteler.",
+        "topicCategory": "Özel Emir ve Yasaklar",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-26": {
+        "title": "Tevhid, takva ve itaat",
+        "summary": "«Şüphesiz Allah benim de Rabbim, sizin de Rabbinizdir; O'na kulluk edin, dosdoğru yol budur», «Allah'tan sakının ve bana itaat edin»; Mâide suresinde ise «Ben onlara yalnızca senin bana emrettiğin 'Benim de Rabbim, sizin de Rabbiniz olan Allah'a kulluk edin' sözünü söyledim» buyrulur.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-27": {
+        "title": "İsrailoğullarına haram kılınan bazı şeylerin helal kılınması",
+        "summary": "Hz. İsa'nın dilinden: «Size haram kılınmış olanların bir kısmını helal kılmak için (geldim).»",
+        "topicCategory": "Özel Emir ve Yasaklar",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-28": {
+        "title": "Namaz, zekât ve anneye iyilik",
+        "summary": "«Yaşadığım sürece bana namazı, zekâtı ve anneme iyilik etmeyi emretti.»",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-29": {
+        "title": "İncil'de bulunanlarla hükmetmek",
+        "summary": "«İncil ehli Allah'ın onda indirdiğiyle hükmetsin.» Diğer ayet ise ruhbanlığı kendilerinin uydurduğunu, «onu üzerlerine biz farz kılmadık» diyerek kendilerine farz kılınanlardan olmadığını belirtir.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-30": {
+        "title": "Takva ve Ba'l'a tapmayı terk etmek",
+        "summary": "«Sakınmaz mısınız? Yaratıcıların en güzelini bırakıp da Ba'l'a mı yalvarıyorsunuz?»",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-31": {
+        "title": "Namaz",
+        "summary": "Namaz vakitleri, namazlara devam edilmesi, korku namazı, yolculukta namazın kısaltılması ve Cuma namazı.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-32": {
+        "title": "Taharet (Temizlik)",
+        "summary": "Abdest, gusül, teyemmüm ve hayız hâlinde kadınlardan uzak durmak.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-33": {
+        "title": "Zekât ve sadakalar",
+        "summary": "Sadakaların sarf yerleri, mallarından zekât alınması, temiz ve helal olanlardan infak edilmesi ve hasat günü hakkının verilmesi.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-34": {
+        "title": "Oruç",
+        "summary": "Ramazan orucunun farz kılınması, hasta ve yolcu ruhsatı, oruç gecesinin hükümleri ve itikâf.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-35": {
+        "title": "Hac ve umre",
+        "summary": "Hac ve umrenin tamamlanması, Safâ ile Merve arasında sa'y, gücü yetenlere haccın farz olması, ihram yasakları ve avlanma hükümleri.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-36": {
+        "title": "Yiyecekler ve içecekler",
+        "summary": "Haram kılınan yiyecekler, temiz ve helal rızıklar, eğitilmiş av hayvanlarının avı ve Ehl-i Kitab'ın yemeği; içkinin ve kumarın haram kılınması.",
+        "topicCategory": "Âdâb ve Toplumsal Kurallar",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-37": {
+        "title": "Nikâh ve evlenilmesi haram olan kadınlar",
+        "summary": "Soy, sıhriyet ve süt emme yoluyla evlenilmesi haram olanlar; nikâh ve adalet şartıyla birden fazla evlilik; müşrik kadınlarla evlenme yasağı ve bekârların evlendirilmesi emri.",
+        "topicCategory": "Aile Hukuku ve Miras",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-38": {
+        "title": "Boşanma (talak), iddet ve süt emzirme",
+        "summary": "Îlâ, talak, ric'at (dönüş), iddet, vefat iddeti, süt emzirme ve zifaf öncesi boşanma hükümleri.",
+        "topicCategory": "Aile Hukuku ve Miras",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-39": {
+        "title": "Zıhar ve liân",
+        "summary": "Zıhar kefareti ve eşine zina isnadında bulunan kimseyle ilgili hükümler.",
+        "topicCategory": "Aile Hukuku ve Miras",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-40": {
+        "title": "Miras, vasiyet ve yetim malları",
+        "summary": "Çocukların, anne-babanın ve eşlerin miras payları ile kelâle (ana-baba ve çocuğu olmayan kimsenin mirası) hükümleri.",
+        "topicCategory": "Aile Hukuku ve Miras",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-41": {
+        "title": "Mali muameleler",
+        "summary": "Faizin (ribanın) haram kılınması, borcun yazılması ve şahit tutulması, karşılıklı rızaya dayalı ticaret, akitlere vefa, ölçü ve tartı ile yetim malının korunması.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-42": {
+        "title": "Yargı, şahitlik ve adalet",
+        "summary": "Emanetlerin ehline verilmesi, adaletle hükmedilmesi, kişinin kendi aleyhine bile olsa adaleti ayakta tutup Allah için şahitlik etmesi ve bir topluluğa duyulan öfkenin adaletten sapmaya yol açmaması.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-43": {
+        "title": "Öldürme ve had cezaları",
+        "summary": "Kısas, hataen ve kasten öldürme hükümleri ile yol kesme (hirabe), hırsızlık, zina ve iffete iftira (kazf) hadleri.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-44": {
+        "title": "Savaş ve barış",
+        "summary": "Allah yolunda savaşmak, saldırganları defederken aşırı gitmemek, düşmana karşı hazırlık yapmak ve onlar barışa yöneldiğinde barışa yönelmek.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-45": {
+        "title": "Öğütler ve ahlaki ilkeler",
+        "summary": "Anne-babaya iyilik, akraba hakkı; israfın, çocukları öldürmenin, zinanın, haksız yere cana kıymanın ve yetim malı yemenin yasaklanması; ahde ve ölçüye vefa, kibirden uzak durmak. Hucurât suresinde müminlerin arasını düzeltmek, alay ve gıybeti yasaklamak; Nûr suresinde ise izin istemek yer alır.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-46": {
+        "title": "Tesettür ve gözü haramdan sakınmak",
+        "summary": "Gözleri haramdan sakınmak, iffeti korumak, ziyneti örtmek ve dış örtüleri (cilbabları) üzerine almak.",
+        "topicCategory": "İbadetler ve Şeair",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-47": {
+        "title": "Yeminler, kefaretler ve adaklar",
+        "summary": "Bağlayıcı yeminin kefareti ve kasıtsız (lağv) yeminlerden sorumlu tutulmamak.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-49": {
+        "title": "Ahitlere ve akitlere vefa ile zulmün haram kılınması",
+        "summary": "Akitlere ve ahitlere vefa gösterme, emanetleri yerine getirme, adalet ve ihsanı ikame etme emri; azgınlığın ve pekiştirildikten sonra yeminlerin bozulmasının haram kılınması.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-50": {
+        "title": "Şûra, kamu düzeni ve marufta itaat",
+        "summary": "Kamuya dair işlerde şûranın meşru kılınması, meselelerin ulü'l-emre ve Kitap ile Sünnet'e götürülmesi, haberlerin araştırılması ve hüküm vermeden önce doğruluğunun teyit edilmesi.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-51": {
+        "title": "Köle azadı ve mükâtebe (özgürlük sözleşmesi)",
+        "summary": "Köleleri azat etmenin, mükâtebe yapmanın ve onlara Allah'ın verdiği maldan vermenin meşru kılınması; hataen öldürme, zıhar ve yemin kefaretlerinde köle azadının kefaret ve çıkış yolu kılınması.",
+        "topicCategory": "Muamelat, Yargı ve Genel Hükümler",
+        "basisLabel": "Hüküm ayetlerde zikredilmiştir"
+      },
+      "leg-48": {
+        "title": "Hz. İdris, Hz. Zülkifl, Hz. Elyesa, Hz. Yunus, Hz. Zekeriya, Hz. Süleyman ve Hz. Harun",
+        "summary": "Ayetlerde bunlardan herhangi birine açıkça nispet edilmiş özel bir hüküm veya teşri yer almamaktadır. Enbiyâ suresinin 48. ayetinde Hz. Musa ve Hz. Harun'a Furkan'ın verildiği zikredilir ve bu husus Hz. Musa bölümünde yer almaktadır. Hz. Süleyman hakkında ise ayetler genel bir hüküm belirtmeksizin Hz. Davud ile birlikte ekin davasındaki hükmünü zikreder. Ayetlerde bulunmayan bir şeyi onlara nispet etmemek için kendilerine ayrı bölümler açılmamıştır.",
+        "topicCategory": "Ayetlerin Kapsamına Dair Açıklama",
+        "basisLabel": "Not"
+      }
+    }
+  }
+}

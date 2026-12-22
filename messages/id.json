@@ -299,7 +299,14 @@
     "backHome": "Kembali ke Beranda",
     "errorTitle": "Terjadi Kesalahan",
     "errorBody": "Terjadi gangguan tak terduga saat memuat halaman ini. Silakan coba lagi.",
-    "retry": "Coba Lagi"
+    "retry": "Coba Lagi",
+    "expandAll": "Buka semua",
+    "collapseAll": "Tutup semua",
+    "openStagesStatus": "{open} dari {total} tahap terbuka",
+    "versesCount": "ayat",
+    "noSearchResultsTitle": "Tidak ada nabi yang cocok",
+    "noSearchResultsHint": "Coba cari dengan nama nabi atau surah lain, atau reset filter.",
+    "clearSearch": "Hapus pencarian"
   },
   "pwa": {
     "installBtn": "Pasang Aplikasi",

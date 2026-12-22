@@ -1,0 +1,907 @@
+{
+  "prophets": {
+    "adam": {
+      "title": "Récit du prophète Adam par ordre chronologique",
+      "subtitle": "7 étapes, 82 versets",
+      "intro": "Le récit du prophète Adam ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de sa création et la prosternation au Paradis, puis la descente sur terre et ses deux fils.",
+      "stages": {
+        "stage-1": "Sa création et sa désignation comme vicaire sur terre",
+        "stage-2": "L'enseignement des noms",
+        "stage-3": "La prosternation des anges et le refus d'Iblis",
+        "stage-4": "Son séjour au Paradis et la suggestion du Chaytan",
+        "stage-5": "Le repentir et la descente sur terre",
+        "stage-6": "Les deux fils du prophète Adam",
+        "stage-7": "Évocation du prophète Adam et de son mérite"
+      }
+    },
+    "al-yasa": {
+      "title": "Récit du prophète Al-Yasa par ordre chronologique",
+      "subtitle": "2 étapes, 6 versets",
+      "intro": "Le récit du prophète Al-Yasa tel qu'il figure dans le Coran : deux passages seulement, d'où la brièveté du dossier.",
+      "stages": {
+        "stage-1": "Son élection parmi les vertueux",
+        "stage-2": "Évocation du prophète Al-Yasa"
+      }
+    },
+    "ayyub": {
+      "title": "Récit du prophète Ayyub par ordre chronologique",
+      "subtitle": "3 étapes, 8 versets",
+      "intro": "Le récit du prophète Ayyub ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de son invocation adressée à son Seigneur à la dissipation du mal et la restitution de sa famille.",
+      "stages": {
+        "stage-1": "L'invocation du prophète Ayyub à son Seigneur",
+        "stage-2": "L'exaucement et la dissipation du mal",
+        "stage-3": "Évocation du prophète Ayyub parmi d'autres prophètes"
+      }
+    },
+    "dawud": {
+      "title": "Récit du prophète Dawoud par ordre chronologique",
+      "subtitle": "7 étapes, 30 versets",
+      "intro": "Le récit du prophète Dawoud ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de Djalout à la royauté et au jugement, puis sa descendance.",
+      "stages": {
+        "stage-1": "La mise à mort de Djalout et le don de la royauté et de la sagesse",
+        "stage-2": "La soumission des montagnes et des oiseaux, et l'assouplissement du fer",
+        "stage-3": "Son jugement au sujet du champ cultivé avec le prophète Souleymane",
+        "stage-4": "Les deux plaideurs et l'épreuve",
+        "stage-5": "Sa désignation comme vicaire sur terre",
+        "stage-6": "La famille du prophète Dawoud et la succession du prophète Souleymane",
+        "stage-7": "Évocation du prophète Dawoud en d'autres passages"
+      }
+    },
+    "dhul-kifl": {
+      "title": "Récit du prophète Dhoul-Kifl par ordre chronologique",
+      "subtitle": "2 étapes, 7 versets",
+      "intro": "Le récit du prophète Dhoul-Kifl tel qu'il figure dans le Coran : deux passages seulement, d'où la brièveté du dossier.",
+      "stages": {
+        "stage-1": "Son évocation parmi les endurants",
+        "stage-2": "Son élection parmi les vertueux"
+      }
+    },
+    "harun": {
+      "title": "Récit du prophète Haroun par ordre chronologique",
+      "subtitle": "6 étapes, 69 versets",
+      "intro": "Le récit du prophète Haroun ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de sa charge d'assistant du prophète Moussa à la rencontre avec Pharaon, les magiciens et l'épisode du veau.",
+      "stages": {
+        "stage-1": "La demande du prophète Moussa que le prophète Haroun soit son assistant",
+        "stage-2": "Leur départ ensemble vers Pharaon",
+        "stage-3": "Les magiciens et leur foi",
+        "stage-4": "L'absence du prophète Moussa et le veau",
+        "stage-5": "La grâce accordée à tous deux",
+        "stage-6": "Évocation du prophète Haroun parmi d'autres prophètes"
+      }
+    },
+    "hud": {
+      "title": "Récit du prophète Houd par ordre chronologique",
+      "subtitle": "4 étapes, 66 versets",
+      "intro": "Le récit du prophète Houd ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de son envoi aux 'Ad à leur détournement, puis le vent qui les anéantit.",
+      "stages": {
+        "stage-1": "L'envoi du prophète Houd aux 'Ad et sa prédication",
+        "stage-2": "La négation de son peuple et leur défi à son encontre",
+        "stage-3": "Le vent, la perte des 'Ad et le salut des croyants",
+        "stage-4": "Évocation du prophète Houd et de son peuple"
+      }
+    },
+    "ibrahim": {
+      "title": "Récit du prophète Ibrahim par ordre chronologique",
+      "subtitle": "12 étapes, 222 versets",
+      "intro": "Le récit du prophète Ibrahim ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de sa droiture et son appel à son père aux idoles, au feu et à l'émigration, puis la Maison sacrée, le sacrifice et la bonne nouvelle.",
+      "stages": {
+        "stage-1": "Sa droiture et son appel adressé à son père",
+        "stage-2": "Sa méditation sur le royaume des cieux et de la terre",
+        "stage-3": "Son appel à son peuple vers le monothéisme",
+        "stage-4": "Le bris des idoles et son argumentation face à son peuple",
+        "stage-5": "Son jet dans le feu et son salut",
+        "stage-6": "La controverse avec le roi et la question de la résurrection des morts",
+        "stage-7": "Son émigration avec le prophète Lout et le don d'une descendance",
+        "stage-8": "Ses épreuves par des commandements et l'établissement de sa descendance près de la Maison sacrée",
+        "stage-9": "La vision, le sacrifice et la rançon",
+        "stage-10": "Les hôtes et l'annonce de la naissance du prophète Ishaq",
+        "stage-11": "Sa voie et ses recommandations à ses fils",
+        "stage-12": "Évocation du prophète Ibrahim et de son mérite"
+      }
+    },
+    "idris": {
+      "title": "Récit du prophète Idris par ordre chronologique",
+      "subtitle": "2 étapes, 4 versets",
+      "intro": "Le récit du prophète Idris tel qu'il figure dans le Coran : deux passages seulement, d'où la brièveté du dossier.",
+      "stages": {
+        "stage-1": "L'éloge divin à son égard et son élévation à un rang supérieur",
+        "stage-2": "Son évocation parmi les endurants"
+      }
+    },
+    "ilyas": {
+      "title": "Récit du prophète Ilyas par ordre chronologique",
+      "subtitle": "2 étapes, 11 versets",
+      "intro": "Le récit du prophète Ilyas ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : son appel à son peuple et leur démenti à son égard.",
+      "stages": {
+        "stage-1": "Son appel à son peuple pour qu'il délaisse le culte de Ba'l",
+        "stage-2": "Évocation du prophète Ilyas parmi d'autres prophètes"
+      }
+    },
+    "isa": {
+      "title": "Récit du prophète Issa par ordre chronologique",
+      "subtitle": "9 étapes, 101 versets",
+      "intro": "Le récit du prophète Issa ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de Maryam et l'annonce de sa naissance au berceau, à la mission prophétique et aux apôtres, puis son élévation et l'interrogation au Jour de la Résurrection.",
+      "stages": {
+        "stage-1": "Prélude : la naissance de Maryam et sa prise en charge",
+        "stage-2": "L'annonce de la naissance du prophète Issa",
+        "stage-3": "La grossesse, la naissance et sa parole au berceau",
+        "stage-4": "Sa mission auprès des Fils d'Israël et ses miracles",
+        "stage-5": "Les apôtres et la table servie",
+        "stage-6": "Le stratagème et l'élévation",
+        "stage-7": "Son interrogation au Jour de la Résurrection",
+        "stage-8": "La servitude du Messie et l'exposé de la vérité à son sujet",
+        "stage-9": "Évocation du prophète Issa parmi d'autres prophètes"
+      }
+    },
+    "ishaq": {
+      "title": "Récit du prophète Ishaq par ordre chronologique",
+      "subtitle": "5 étapes, 36 versets",
+      "intro": "Le récit du prophète Ishaq ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de l'annonce de sa naissance à sa descendance et à la voie de ses pères.",
+      "stages": {
+        "stage-1": "L'annonce de sa naissance par la bouche des anges",
+        "stage-2": "Son don accordé au prophète Ibrahim",
+        "stage-3": "L'annonce de sa prophétie et la bénédiction sur lui",
+        "stage-4": "Sa descendance et la voie des pères",
+        "stage-5": "Évocation du prophète Ishaq parmi d'autres prophètes"
+      }
+    },
+    "ismail": {
+      "title": "Récit du prophète Ismaïl par ordre chronologique",
+      "subtitle": "5 étapes, 24 versets",
+      "intro": "Le récit du prophète Ismaïl ordonné selon la chronologie des événements et non selon l'ordre du Mushaf.",
+      "stages": {
+        "stage-1": "L'établissement de sa descendance près de la Maison sacrée",
+        "stage-2": "L'élévation des fondations de la Maison avec le prophète Ibrahim",
+        "stage-3": "La fidélité à la promesse et la mission prophétique",
+        "stage-4": "La recommandation des pères et la foi en ce qui a été révélé",
+        "stage-5": "Évocation du prophète Ismaïl parmi d'autres prophètes"
+      }
+    },
+    "lut": {
+      "title": "Récit du prophète Lout par ordre chronologique",
+      "subtitle": "5 étapes, 95 versets",
+      "intro": "Le récit du prophète Lout ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de sa foi en le prophète Ibrahim à la prédication auprès de son peuple, puis les messagers angéliques et le châtiment.",
+      "stages": {
+        "stage-1": "Sa foi en le prophète Ibrahim et son émigration",
+        "stage-2": "Sa prédication auprès de son peuple",
+        "stage-3": "L'arrivée des messagers et l'hospitalité qu'il leur accorda",
+        "stage-4": "Le châtiment et son salut avec les siens",
+        "stage-5": "Évocation du prophète Lout et de son peuple"
+      }
+    },
+    "muhammad": {
+      "title": "Les événements de la mission du prophète Muhammad ﷺ dans le Coran par ordre chronologique",
+      "subtitle": "15 étapes, 82 versets",
+      "intro": "Les versets révélés lors des événements de la mission du prophète Muhammad ﷺ, du début de la révélation à l'expédition de Tabouk, classés selon l'ordre chronologique des faits. Le texte des versets provient de Quran.com, et le rattachement de chaque passage à son événement s'appuie sur le Tafsir Ibn Kathir.",
+      "stages": {
+        "mission-events-stage-1": "Le début de la révélation : Lis !",
+        "mission-events-stage-2": "L'ordre d'avertir et de transmettre le message",
+        "mission-events-stage-3": "Le Voyage nocturne (Al-Isra)",
+        "mission-events-stage-4": "Le complot de Quraych et leur plan contre lui avant le départ de La Mecque",
+        "mission-events-stage-5": "L'Hégire et la grotte",
+        "mission-events-stage-6": "Le changement de la Qibla",
+        "mission-events-stage-7": "La bataille de Badr",
+        "mission-events-stage-8": "La bataille d'Ouhoud",
+        "mission-events-stage-9": "La bataille du Fossé (les Coalisés)",
+        "mission-events-stage-10": "Les Banou Qurayza",
+        "mission-events-stage-11": "L'affaire de la calomnie (Al-Ifk)",
+        "mission-events-stage-12": "Le pacte d'Al-Houdaybiya et le serment d'allégeance d'Ar-Ridwan",
+        "mission-events-stage-13": "La conquête de La Mecque",
+        "mission-events-stage-14": "La bataille de Hounayn",
+        "mission-events-stage-15": "L'expédition de Tabouk"
+      },
+      "companion": {
+        "explicit-mentions": {
+          "title": "Les versets mentionnant le prophète Muhammad ﷺ par ordre chronologique",
+          "subtitle": "5 étapes, 14 versets",
+          "intro": "Les versets où figure explicitement le nom du prophète Muhammad ﷺ dans le Coran, accompagnés de leur contexte dans la sourate et classés selon l'ordre de révélation des sourates sur Quran.com.",
+          "stages": {
+            "explicit-mentions-stage-1": "Un messager avant lequel d'autres messagers ont passé",
+            "explicit-mentions-stage-2": "Le Sceau des prophètes",
+            "explicit-mentions-stage-3": "La foi en ce qui a été révélé au prophète Muhammad ﷺ",
+            "explicit-mentions-stage-4": "L'annonce d'un messager qui viendra après, nommé Ahmad",
+            "explicit-mentions-stage-5": "Le Messager de Dieu et ceux qui sont avec lui"
+          }
+        }
+      }
+    },
+    "musa": {
+      "title": "Récit du prophète Moussa par ordre chronologique",
+      "subtitle": "17 étapes, 461 versets",
+      "intro": "Le récit du prophète Moussa (paix sur lui) ordonné selon la chronologie des événements, de sa naissance jusqu'après son départ, contrairement à l'ordre du Mushaf.",
+      "stages": {
+        "stage-1": "L'oppression des Fils d'Israël par Pharaon",
+        "stage-2": "Sa naissance, sa mise à l'eau et sa restitution à sa mère",
+        "stage-3": "Le meurtre de l'Égyptien et le départ vers Madyan",
+        "stage-4": "L'appel dans la vallée sacrée, la mission et les signes",
+        "stage-5": "La prédication devant Pharaon et le dialogue",
+        "stage-6": "Les magiciens et leur foi",
+        "stage-7": "Les plaies sur les gens de Pharaon, l'Exode et la fente de la mer",
+        "stage-8": "Après la traversée : la manne, les cailles, l'eau et la cité",
+        "stage-9": "Le rendez-vous de quarante nuits et l'ascension du mont Tour",
+        "stage-10": "Le veau, le Samiri et le retour du prophète Moussa",
+        "stage-11": "Les Tablettes, les soixante-dix hommes et le repentir",
+        "stage-12": "La Terre sainte et l'errance",
+        "stage-13": "La vache des Fils d'Israël",
+        "stage-14": "Le prophète Moussa et Al-Khidr",
+        "stage-15": "Qaroun",
+        "stage-16": "Après le prophète Moussa : le Livre et les Fils d'Israël",
+        "stage-17": "Versets d'évocation et de mérite"
+      }
+    },
+    "nuh": {
+      "title": "Récit du prophète Nouh par ordre chronologique",
+      "subtitle": "8 étapes, 131 versets",
+      "intro": "Le récit du prophète Nouh ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de son envoi à son peuple à l'arche et au déluge, puis après le salut.",
+      "stages": {
+        "stage-1": "L'envoi du prophète Nouh et sa prédication auprès de son peuple",
+        "stage-2": "Le détournement des notables, leurs disputes et leurs menaces",
+        "stage-3": "Son invocation contre son peuple et sa demande de secours",
+        "stage-4": "L'ordre de construire l'arche et les moqueries de son peuple",
+        "stage-5": "Le déluge et le salut des croyants",
+        "stage-6": "Sa question au sujet de son fils et la descente de l'arche",
+        "stage-7": "Sa descendance et son rang après le salut",
+        "stage-8": "Évocation du prophète Nouh et de son mérite"
+      }
+    },
+    "salih": {
+      "title": "Récit du prophète Salih par ordre chronologique",
+      "subtitle": "5 étapes, 66 versets",
+      "intro": "Le récit du prophète Salih ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de son envoi aux Thamoud à la chamelle et à sa mise à mort, puis le Cri.",
+      "stages": {
+        "stage-1": "L'envoi du prophète Salih aux Thamoud et sa prédication",
+        "stage-2": "La chamelle comme signe pour eux et leur défi à son encontre",
+        "stage-3": "L'abattage de la chamelle et le complot des neuf meneurs",
+        "stage-4": "Le Cri et le salut des croyants",
+        "stage-5": "Évocation du prophète Salih et de son peuple"
+      }
+    },
+    "shuayb": {
+      "title": "Récit du prophète Chouayb par ordre chronologique",
+      "subtitle": "3 étapes, 41 versets",
+      "intro": "Le récit du prophète Chouayb ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de son envoi aux gens de Madyan et d'Al-Ayka à la réplique des notables, puis le tremblement de terre.",
+      "stages": {
+        "stage-1": "L'envoi du prophète Chouayb et son appel à l'équité dans la mesure et le poids",
+        "stage-2": "La réplique des notables et leurs menaces à son encontre",
+        "stage-3": "Le tremblement de terre et le salut des croyants"
+      }
+    },
+    "sulayman": {
+      "title": "Récit du prophète Souleymane par ordre chronologique",
+      "subtitle": "7 étapes, 51 versets",
+      "intro": "Le récit du prophète Souleymane ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de l'héritage de la royauté au vent, aux fourmis et à Saba, puis sa mort.",
+      "stages": {
+        "stage-1": "L'héritage de la royauté reçu du prophète Dawoud",
+        "stage-2": "La soumission du vent et des djinns",
+        "stage-3": "La vallée des fourmis et ses armées",
+        "stage-4": "La huppe et la reine de Saba",
+        "stage-5": "Son épreuve et son repentir",
+        "stage-6": "Sa mort",
+        "stage-7": "Évocation du prophète Souleymane en d'autres passages"
+      }
+    },
+    "yahya": {
+      "title": "Récit du prophète Yahya par ordre chronologique",
+      "subtitle": "3 étapes, 10 versets",
+      "intro": "Le récit du prophète Yahya ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de l'annonce de sa naissance à la sagesse et aux qualités que Dieu lui accorda.",
+      "stages": {
+        "stage-1": "L'annonce de la naissance du prophète Yahya",
+        "stage-2": "Son attachement ferme au Livre et ses qualités",
+        "stage-3": "Évocation du prophète Yahya parmi d'autres prophètes"
+      }
+    },
+    "yaqub": {
+      "title": "Récit du prophète Yaqoub par ordre chronologique",
+      "subtitle": "7 étapes, 54 versets",
+      "intro": "Le récit du prophète Yaqoub ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de l'annonce de sa naissance à la perte du prophète Youssouf et aux retrouvailles, puis son testament.",
+      "stages": {
+        "stage-1": "L'annonce de sa naissance et son don au prophète Ibrahim",
+        "stage-2": "La vision du prophète Youssouf et la mise en garde qu'il lui adressa",
+        "stage-3": "La perte du prophète Youssouf et son chagrin",
+        "stage-4": "L'envoi de ses fils en Égypte et sa patience",
+        "stage-5": "La tunique et les retrouvailles",
+        "stage-6": "Ses recommandations à ses fils à l'approche de la mort",
+        "stage-7": "Évocation du prophète Yaqoub parmi d'autres prophètes"
+      }
+    },
+    "yunus": {
+      "title": "Récit du prophète Younous par ordre chronologique",
+      "subtitle": "4 étapes, 18 versets",
+      "intro": "Le récit du prophète Younous ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de son départ courroucé au poisson, puis son rejet sur la terre nue et la foi de son peuple.",
+      "stages": {
+        "stage-1": "Son départ courroucé et son embarquement sur le navire",
+        "stage-2": "Le poisson et l'invocation dans les ténèbres",
+        "stage-3": "Son rejet sur la terre nue et son envoi auprès de cent mille personnes",
+        "stage-4": "Évocation du prophète Younous parmi d'autres prophètes"
+      }
+    },
+    "yusuf": {
+      "title": "Récit du prophète Youssouf par ordre chronologique",
+      "subtitle": "14 étapes, 113 versets",
+      "intro": "Le récit du prophète Youssouf ordonné selon la chronologie des événements : de sa vision et la ruse de ses frères au puits, à l'Égypte et à la prison, puis l'établissement en autorité et les retrouvailles avec son père.",
+      "stages": {
+        "stage-1": "Prélude de la sourate et vision du prophète Youssouf",
+        "stage-2": "La ruse de ses frères et son jet dans la citerne",
+        "stage-3": "Le puits et sa vente en Égypte",
+        "stage-4": "Dans la demeure d'Al-Aziz",
+        "stage-5": "La tentative de séduction et son innocence",
+        "stage-6": "La prison et l'interprétation des songes",
+        "stage-7": "Le songe du roi et sa sortie de prison",
+        "stage-8": "L'élévation en autorité et l'intendance des dépôts de la terre",
+        "stage-9": "La première venue de ses frères",
+        "stage-10": "Son frère et la coupe à boire",
+        "stage-11": "Le chagrin du prophète Yaqoub et le retour des frères",
+        "stage-12": "La tunique, les retrouvailles et son invocation",
+        "stage-13": "Conclusion de la sourate et sa leçon",
+        "stage-14": "Évocation du prophète Youssouf dans d'autres sourates"
+      }
+    },
+    "zakariya": {
+      "title": "Récit du prophète Zakariya par ordre chronologique",
+      "subtitle": "3 étapes, 18 versets",
+      "intro": "Le récit du prophète Zakariya ordonné selon la chronologie des événements et non selon l'ordre du Mushaf : de son invocation à son Seigneur à l'annonce de la naissance du prophète Yahya.",
+      "stages": {
+        "stage-1": "La prise en charge de Maryam et son invocation à son Seigneur",
+        "stage-2": "L'annonce de la naissance du prophète Yahya et le signe",
+        "stage-3": "Évocation du prophète Zakariya parmi d'autres prophètes"
+      }
+    }
+  },
+  "relationships": {
+    "title": "Relations et lignées entre les prophètes et messagers",
+    "intro": "Les liens unissant le prophète Ibrahim, le prophète Ismaïl, le prophète Ishaq, le prophète Yaqoub et le prophète Youssouf ; le prophète Moussa, le prophète Haroun et le prophète Chouayb ; le prophète Dawoud et le prophète Souleymane ; le prophète Zakariya, le prophète Yahya et le prophète Issa, ainsi que les autres prophètes, accompagnés des versets qui les mentionnent. Lorsque le lien n'est pas explicité dans le verset, l'explication du Tafsir est citée avec attribution à son auteur.",
+    "sections": {
+      "rel-sec-1": "La descendance du prophète Ibrahim : pères et fils",
+      "rel-sec-2": "Du prophète Adam au prophète Ibrahim",
+      "rel-sec-3": "Le prophète Houd, le prophète Salih, le prophète Lout et le prophète Chouayb : peuples successifs",
+      "rel-sec-4": "Le prophète Moussa, le prophète Haroun et leur entourage",
+      "rel-sec-5": "Le prophète Dawoud et le prophète Souleymane",
+      "rel-sec-6": "Le prophète Zakariya, le prophète Yahya et le prophète Issa",
+      "rel-sec-7": "Le prophète Ilyas, le prophète Al-Yasa, le prophète Dhoul-Kifl, le prophète Ayyub et le prophète Younous",
+      "rel-sec-8": "Le prophète Muhammad ﷺ et l'ensemble des prophètes"
+    },
+    "entries": {
+      "rel-1": {
+        "title": "Le prophète Ismaïl et le prophète Ishaq, fils du prophète Ibrahim",
+        "summary": "Dans le verset, le prophète Ibrahim dit : « qui, malgré ma vieillesse, m'a fait don d'Ismaïl et d'Ishaq » ; ce sont donc deux fils qui lui ont été donnés dans son grand âge. Et les anges lui ont annoncé la naissance du prophète Ishaq dans les autres versets.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-2": {
+        "title": "Le prophète Yaqoub, fils du prophète Ishaq et petit-fils du prophète Ibrahim",
+        "summary": "Dans l'annonce des anges à l'épouse du prophète Ibrahim : « Nous lui annonçâmes Ishaq, et après Ishaq, Yaqoub », ce qui indique que le prophète Yaqoub vient après le prophète Ishaq dans la lignée. Dans le récit, le prophète Youssouf dit : « J'ai suivi la religion de mes ancêtres Ibrahim, Ishaq et Yaqoub », et son père lui déclare que Dieu parachèvera Son bienfait sur lui « comme Il l'a parachevé auparavant sur tes deux ancêtres Ibrahim et Ishaq ». Et dans la sourate Al-Ankabout : « Nous lui fîmes don d'Ishaq et de Yaqoub, et Nous établîmes dans sa descendance la prophétie et le Livre ».",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-3": {
+        "title": "Le prophète Youssouf, fils du prophète Yaqoub",
+        "summary": "Le récit s'ouvre par ces mots : « Quand Youssouf dit à son père », tandis qu'il voit le songe et s'adresse à son père, le prophète Yaqoub. À la fin du récit : « Il accueillit auprès de lui ses père et mère ». Il est donc le fils du prophète Yaqoub, et issu de la descendance du prophète Ishaq et du prophète Ibrahim conformément à l'entrée précédente.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-4": {
+        "title": "La descendance du prophète Ibrahim énumérée dans la sourate Al-An'am",
+        "summary": "Après avoir mentionné le prophète Ibrahim et « Nous lui fîmes don d'Ishaq et de Yaqoub », le verset dit « et parmi sa descendance » puis énumère : le prophète Dawoud, le prophète Souleymane, le prophète Ayyub, le prophète Youssouf, le prophète Moussa et le prophète Haroun ; puis le prophète Zakariya, le prophète Yahya, le prophète Issa et le prophète Ilyas ; puis le prophète Ismaïl, le prophète Al-Yasa, le prophète Younous et le prophète Lout. Les deux entrées suivantes précisent la place du prophète Issa et du prophète Lout dans cette liste.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-5": {
+        "title": "Le prophète Issa issu de la descendance du prophète Ibrahim par sa mère",
+        "summary": "Le verset cite le prophète Issa parmi la descendance, alors que le prophète Issa n'a pas de père comme l'énoncent les versets : « fils de Maryam ». Son rattachement au prophète Ibrahim se fait donc par sa mère. Ibn Kathir l'a explicitement indiqué dans son Tafsir : la mention du prophète Issa parmi la descendance prouve que les enfants des filles entrent dans la descendance d'un homme.",
+        "basisLabel": "Lien issu du Tafsir"
+      },
+      "rel-6": {
+        "title": "Le prophète Lout crut au prophète Ibrahim et fut son contemporain",
+        "summary": "Le verset dit : « Alors Lout crut en lui » ; il compte donc parmi ceux qui crurent en lui. Les versets disent également : « Nous le sauvâmes, ainsi que Lout, vers la terre que Nous avons bénie ». Et dans la sourate Houd, les anges viennent apporter la bonne nouvelle au prophète Ibrahim alors qu'ils sont en route vers le peuple du prophète Lout.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-7": {
+        "title": "Le prophète Lout, neveu du prophète Ibrahim",
+        "summary": "Les versets mentionnent sa foi et sa contemporanéité, sans indiquer de lien de parenté. Quant à la parenté, elle provient du Tafsir : Ibn Kathir rapporte qu'on dit que le prophète Lout est le neveu (fils du frère) du prophète Ibrahim, avec la généalogie « Lout ibn Haran ibn Azar », et il précise dans le commentaire d'Al-An'am qu'il est le fils de son frère et que son inclusion dans la « descendance » relève d'une extension par prépondérance. Ce lien ne figure donc pas littéralement dans les versets.",
+        "basisLabel": "Lien issu du Tafsir"
+      },
+      "rel-8": {
+        "title": "Le prophète Ismaïl aux côtés du prophète Ibrahim dans la construction de la Maison",
+        "summary": "Les versets les associent dans l'action : « Et quand Ibrahim élevait les assises de la Maison avec Ismaïl », dans l'invocation du prophète Ibrahim pour sa descendance qu'il établit près de la Maison sacrée, puis dans la louange pour le don du prophète Ismaïl et du prophète Ishaq.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-9": {
+        "title": "Le prophète Adam, le prophète Nouh et le prophète Ibrahim : l'élection",
+        "summary": "Le verset réunit dans l'élection le prophète Adam, le prophète Nouh, la famille du prophète Ibrahim et la famille d'Imran, et les décrit tous comme « descendants les uns des autres ».",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-10": {
+        "title": "Le prophète Ibrahim parmi les adeptes de la voie du prophète Nouh",
+        "summary": "Après avoir mentionné l'appel du prophète Nouh et son salut, le verset déclare : « Et parmi ses adeptes (chi'atihi) fut certes Ibrahim ». Ibn Kathir a expliqué le terme selon ce qu'il rapporte d'Ibn Abbas et de Moudjahid : issu des fondements de sa religion, suivant sa voie et sa tradition. Le verset énonce donc ce lien sans préciser l'intervalle de temps entre eux.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-11": {
+        "title": "Le prophète Nouh et le prophète Ibrahim : la prophétie dans leur descendance",
+        "summary": "Le verset affirme que le prophète Nouh et le prophète Ibrahim furent envoyés et que la prophétie et le Livre furent établis dans leur descendance, et le verset suivant enchaîne avec le prophète Issa fils de Maryam.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-12": {
+        "title": "Le prophète Idris : de la descendance du prophète Adam et parmi ceux embarqués avec le prophète Nouh",
+        "summary": "Les versets mentionnent le prophète Idris puis disent à propos des prophètes cités qu'ils sont « parmi la descendance d'Adam, et parmi ceux que Nous avons portés avec Nouh, et parmi la descendance d'Ibrahim et d'Israël ». Ibn Kathir rapporte d'As-Souddi et d'Ibn Djarir que celui qui est visé par « parmi la descendance d'Adam » est le prophète Idris ; il indique que l'avis le plus manifeste est qu'il se situe dans la lignée ascendante du prophète Nouh comme son aïeul, tout en mentionnant un avis selon lequel il serait des prophètes des Fils d'Israël. Les versets ne le précisent pas.",
+        "basisLabel": "Lien issu du Tafsir"
+      },
+      "rel-13": {
+        "title": "Le prophète Houd après le peuple du prophète Nouh",
+        "summary": "Le prophète Houd dit à son peuple : « Et rappelez-vous quand Il a fait de vous des successeurs après le peuple de Nouh » ; ils succédèrent donc au peuple du prophète Nouh.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-14": {
+        "title": "Le prophète Salih après les 'Ad",
+        "summary": "Le prophète Salih dit à son peuple : « Et rappelez-vous quand Il a fait de vous des successeurs après 'Ad » ; les Thamoud vinrent donc après les 'Ad.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-15": {
+        "title": "Le prophète Chouayb et le peuple du prophète Lout",
+        "summary": "Dans le discours du prophète Chouayb à son peuple : « Et le peuple de Lout n'est pas loin de vous ». Ibn Kathir cite les deux interprétations de cette proximité : proche dans le temps ou proche dans l'espace.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-16": {
+        "title": "Succession des peuples dans les versets",
+        "summary": "Les versets énumèrent les peuples négateurs presque toujours dans le même ordre : le peuple du prophète Nouh, puis les 'Ad, puis les Thamoud, en ajoutant en un passage le peuple du prophète Ibrahim, le peuple du prophète Lout et les gens de Madyan (le peuple du prophète Chouayb), et concluent par le démenti opposé au prophète Moussa.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-17": {
+        "title": "Le prophète Haroun, frère et assistant du prophète Moussa",
+        "summary": "Le prophète Moussa demande à son Seigneur un assistant pris parmi les siens : « Haroun, mon frère », et les versets disent : « Nous lui accordâmes par Notre miséricorde son frère Haroun comme prophète ». Ils sont donc frères et tous deux prophètes.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-18": {
+        "title": "Leur envoi conjoint auprès de Pharaon",
+        "summary": "Le prophète Moussa et son frère reçoivent l'ordre d'aller auprès de Pharaon et de lui parler avec douceur ; ils lui disent ensemble : « Nous sommes les deux messagers de ton Seigneur », et les versets évoquent leur mission en ces termes : « Puis Nous envoyâmes après eux Moussa et Haroun ».",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-19": {
+        "title": "Le prophète Haroun, remplaçant du prophète Moussa auprès de son peuple",
+        "summary": "Lors du rendez-vous de la montagne : « Et Moussa dit à son frère Haroun : Remplace-moi auprès de mon peuple ».",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-20": {
+        "title": "Le prophète Moussa et le prophète Chouayb : le vieillard de Madyan",
+        "summary": "Les versets relatent que le prophète Moussa arriva à Madyan et trouva refuge auprès d'un vieillard âgé qui lui donna l'une de ses deux filles en mariage, sans nommer ce vieillard. Ailleurs, ils indiquent que le prophète Chouayb fut envoyé « vers Madyan ». Quant à identifier ce vieillard au prophète Chouayb, cela relève du Tafsir : Ibn Kathir rapporte que c'est l'avis répandu chez beaucoup de savants, énoncé par Al-Hassan Al-Basri et d'autres, puis il souligne que les exégètes ont divergé sur son identité selon plusieurs avis. Le dossier ne tranche donc pas la question.",
+        "basisLabel": "Lien issu du Tafsir"
+      },
+      "rel-21": {
+        "title": "Le prophète Youssouf avant le prophète Moussa",
+        "summary": "Par la bouche du croyant de la famille de Pharaon : « Certes, Youssouf vous était venu auparavant avec les preuves évidentes » ; le prophète Youssouf vint donc aux habitants de l'Égypte avant le prophète Moussa.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-22": {
+        "title": "Les feuillets du prophète Ibrahim et du prophète Moussa",
+        "summary": "Les versets associent les feuillets du prophète Moussa et ceux du prophète Ibrahim, et qualifient le prophète Ibrahim de celui qui a fidèlement accompli ses engagements.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-23": {
+        "title": "Le prophète Yaqoub est Israël, et le prophète Moussa est issu des Fils d'Israël",
+        "summary": "Les versets déclarent qu'Israël s'était interdit une nourriture à lui-même, mentionnent le prophète Ibrahim et « Israël » dans la lignée des prophètes, et rapportent que le prophète Moussa demanda à Pharaon de laisser partir avec lui les Fils d'Israël. Le fait qu'Israël soit le prophète Yaqoub provient du Tafsir : Ibn Kathir rapporte d'Ibn Abbas : « Israël, c'était Yaqoub ».",
+        "basisLabel": "Lien issu du Tafsir"
+      },
+      "rel-24": {
+        "title": "Le prophète Souleymane, fils et héritier du prophète Dawoud",
+        "summary": "Les versets déclarent : « Et Nous fîmes don à Dawoud de Souleymane » et « Et Souleymane hérita de Dawoud ». Ibn Kathir a expliqué cet héritage comme étant celui de la royauté et de la prophétie, et non celui des biens matériels.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-25": {
+        "title": "Leur jugement rendu ensemble",
+        "summary": "Les versets les réunissent dans le jugement relatif au champ cultivé : « Et Dawoud et Souleymane, quand ils rendirent jugement au sujet du champ », et disent de chacun d'eux : « Nous accordâmes sagesse et science ».",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-26": {
+        "title": "Le prophète Dawoud après le prophète Moussa chez les Fils d'Israël",
+        "summary": "Le premier verset mentionne les notables des Fils d'Israël « après Moussa » et leur demande d'un roi, et le second relate que le prophète Dawoud tua Djalout et que Dieu lui accorda la royauté et la sagesse. Les versets situent ainsi le prophète Dawoud parmi les Fils d'Israël après le prophète Moussa sans en préciser la durée intermédiaire.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-27": {
+        "title": "Le prophète Zakariya prend Maryam en charge",
+        "summary": "« Et Zakariya se chargea d'elle », puis son invocation adressée à son Seigneur pour obtenir une descendance vertueuse lorsqu'il vit auprès d'elle une subsistance.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-28": {
+        "title": "Le prophète Yahya, fils du prophète Zakariya",
+        "summary": "Les anges annoncèrent au prophète Zakariya « un garçon nommé Yahya », et les versets présentent le prophète Yahya comme un don qui lui fut accordé. Le prophète Zakariya demande également un héritier « qui hérite de moi et hérite de la famille de Yaqoub ».",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-29": {
+        "title": "Le prophète Yahya et le prophète Issa : cousins maternels",
+        "summary": "Les versets mentionnent que le prophète Yahya confirme « une Parole venant de Dieu ». Son lien avec le prophète Issa provient du Tafsir : Ibn Kathir rapporte, d'après un groupe des pieux prédécesseurs, que cette Parole désigne le prophète Issa fils de Maryam, que le prophète Yahya et le prophète Issa étaient cousins maternels (fils de deux sœurs), et que le prophète Zakariya était l'époux de la tante maternelle de Maryam selon Ibn Ishaq et Ibn Djarir — tandis que d'autres ont dit l'époux de sa sœur —, et il cite le hadith : « Voici Yahya et Issa, qui sont cousins maternels ».",
+        "basisLabel": "Lien issu du Tafsir"
+      },
+      "rel-30": {
+        "title": "Le prophète Issa, fils de Maryam",
+        "summary": "Les versets le rattachent à sa mère : « Le Messie Issa, fils de Maryam », et le Coran dit : « Tel est Issa, fils de Maryam : parole de vérité ».",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-31": {
+        "title": "Le prophète Issa après le prophète Moussa, confirmant la Tawrat",
+        "summary": "« Et Nous fîmes suivre leurs traces par Issa, fils de Maryam, confirmant ce qui était avant lui de la Tawrat », et dans la sourate Al-Hadid : « Puis Nous fîmes suivre leurs traces par Nos messagers et Nous fîmes suivre par Issa ». Dans la sourate Al-Baqara également figurent le don du Livre au prophète Moussa et le don des preuves évidentes au prophète Issa.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-32": {
+        "title": "Le prophète Issa annonçant la venue du prophète Muhammad ﷺ",
+        "summary": "Le prophète Issa dit aux Fils d'Israël : « et annonciateur d'un messager qui viendra après moi et dont le nom est Ahmad ». Le rattachement de ce nom au prophète Muhammad ﷺ provient du Tafsir : Ibn Kathir indique que le prophète Issa demeura parmi les Fils d'Israël en annonçant la venue du prophète Muhammad ﷺ, qui est Ahmad, et cite le hadith des Noms.",
+        "basisLabel": "Lien issu du Tafsir"
+      },
+      "rel-33": {
+        "title": "Leur mention dans les listes de prophètes",
+        "summary": "Le prophète Al-Yasa, le prophète Younous et le prophète Ilyas figurent dans la liste de la sourate Al-An'am ; le prophète Ismaïl, le prophète Al-Yasa et le prophète Dhoul-Kifl dans la sourate Sad ; et le prophète Ismaïl, le prophète Idris et le prophète Dhoul-Kifl dans la sourate Al-Anbiya. Les versets les réunissent dans l'évocation et l'éloge de leur patience et de leur vertu, sans mentionner de parenté entre eux.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-34": {
+        "title": "Le prophète Ayyub issu de la descendance du prophète Ibrahim",
+        "summary": "Le prophète Ayyub figure dans la liste qui commence par « et parmi sa descendance ». C'est le seul lien généalogique général mentionné à son sujet dans les versets.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-35": {
+        "title": "Le prophète Al-Yasa et sa formation auprès du prophète Ilyas",
+        "summary": "Les versets mentionnent le prophète Ilyas et le prophète Al-Yasa dans une même liste sans établir de lien entre eux. Dans le commentaire des versets relatifs au prophète Ilyas, Ibn Kathir mentionne que le prophète Al-Yasa ibn Akhtoub grandit sous sa direction. C'est un lien issu du Tafsir, et non des versets.",
+        "basisLabel": "Lien issu du Tafsir"
+      },
+      "rel-36": {
+        "title": "Une même révélation",
+        "summary": "« En vérité, Nous t'avons révélé comme Nous avons révélé à Nouh et aux prophètes après lui », puis le verset énumère le prophète Ibrahim, le prophète Ismaïl, le prophète Ishaq, le prophète Yaqoub, les Tribus, le prophète Issa, le prophète Ayyub, le prophète Younous, le prophète Haroun, le prophète Souleymane et le prophète Dawoud. Et dans la sourate Ach-Choura : la religion qu'Il prescrivit au prophète Nouh est celle-là même qu'Il a révélée au prophète Muhammad ﷺ et qu'Il a prescrite au prophète Ibrahim, au prophète Moussa et au prophète Issa.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-37": {
+        "title": "Le pacte conclu avec les prophètes",
+        "summary": "Le verset relate le pacte pris des prophètes en commençant par le prophète Muhammad ﷺ : « et de toi, de Nouh, d'Ibrahim, de Moussa et d'Issa fils de Maryam ». Et dans la sourate Al Imran figure le pacte de croire au Messager venu confirmer ce qu'ils avaient déjà.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-38": {
+        "title": "La foi en tous les prophètes sans distinction",
+        "summary": "Les croyants disent : « Nous ne faisons aucune distinction entre aucun de Ses messagers », et les versets nomment le prophète Ibrahim, le prophète Ismaïl, le prophète Ishaq, le prophète Yaqoub, les Tribus, le prophète Moussa et le prophète Issa.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-39": {
+        "title": "Suivre leur guidée",
+        "summary": "Après avoir énuméré les prophètes du prophète Nouh jusqu'au prophète Lout, les versets s'adressent au prophète Muhammad ﷺ : « Suis donc leur guidée ».",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-40": {
+        "title": "La voie du prophète Ibrahim",
+        "summary": "Les versets ordonnent au prophète Muhammad ﷺ de suivre la voie du prophète Ibrahim, déclarent que les hommes les plus dignes de se réclamer du prophète Ibrahim sont ceux qui l'ont suivi ainsi que ce Prophète, et rappellent la recommandation du prophète Ibrahim et du prophète Yaqoub à leurs fils ainsi que la question du prophète Yaqoub à ses fils.",
+        "basisLabel": "Lien mentionné dans les versets"
+      },
+      "rel-41": {
+        "title": "Le prophète Muhammad ﷺ issu de la descendance du prophète Ibrahim",
+        "summary": "Dans l'invocation du prophète Ibrahim et du prophète Ismaïl : « Et suscite parmi eux un messager issu d'eux-mêmes ». Selon le Tafsir, Ibn Kathir précise qu'il s'agit d'un messager issu de la descendance du prophète Ibrahim et que Dieu exauça cette prière en désignant le prophète Muhammad ﷺ comme messager. Ce rattachement provient donc du Tafsir et non de la lettre du verset.",
+        "basisLabel": "Lien issu du Tafsir"
+      },
+      "rel-42": {
+        "title": "Le prophète Muhammad ﷺ, Sceau des prophètes et confirmateur de ce qui l'a précédé",
+        "summary": "Le verset le qualifie de « Sceau des prophètes », décrit le Livre qui lui a été révélé comme « confirmant ce qui était avant lui du Livre », et il déclare lui-même : « Je ne suis pas une innovation parmi les messagers ».",
+        "basisLabel": "Lien mentionné dans les versets"
+      }
+    }
+  },
+  "legislations": {
+    "title": "Les législations divines dans les versets selon le prophète qui les a reçues",
+    "intro": "Les prescriptions, commandements et interdits que les versets mentionnent comme ayant été envoyés par Dieu avec le prophète Nouh, le prophète Ibrahim, le prophète Lout, le prophète Houd, le prophète Salih, le prophète Chouayb, le prophète Moussa, le prophète Issa, le prophète Muhammad ﷺ et d'autres encore — chaque prophète dans une section dédiée, avec le texte des versets issu de Quran.com.",
+    "sections": {
+      "leg-sec-1": "Le prophète Adam",
+      "leg-sec-2": "Le prophète Nouh",
+      "leg-sec-3": "Le prophète Houd",
+      "leg-sec-4": "Le prophète Salih",
+      "leg-sec-5": "Le prophète Ibrahim et le prophète Yaqoub",
+      "leg-sec-6": "Le prophète Lout",
+      "leg-sec-7": "Le prophète Ismaïl",
+      "leg-sec-8": "Le prophète Youssouf",
+      "leg-sec-9": "Le prophète Ayyub",
+      "leg-sec-10": "Le prophète Chouayb",
+      "leg-sec-11": "Le prophète Moussa et les Fils d'Israël : la Tawrat",
+      "leg-sec-12": "Le prophète Dawoud",
+      "leg-sec-13": "Le prophète Yahya",
+      "leg-sec-14": "Le prophète Issa",
+      "leg-sec-15": "Le prophète Ilyas",
+      "leg-sec-16": "Le prophète Muhammad ﷺ : le Coran et sa législation",
+      "leg-sec-17": "Prophètes auxquels aucune prescription explicite n'est attribuée dans les versets"
+    },
+    "entries": {
+      "leg-1": {
+        "title": "L'interdiction concernant l'arbre",
+        "summary": "Premier ordre et premier interdit mentionnés dans les versets : demeurer au Paradis et y manger librement sauf de l'arbre désigné : « et n'approchez point cet arbre ». Le discours s'adresse au prophète Adam et à son épouse ; il s'agit donc d'une prescription particulière à eux deux et non d'une législation destinée à un peuple.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-2": {
+        "title": "L'adoration de Dieu seul, la piété et l'obéissance",
+        "summary": "Par la bouche du prophète Nouh : « Adorez Dieu, craignez-Le et obéissez-moi », et « N'adorez que Dieu ».",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-3": {
+        "title": "La demande de pardon",
+        "summary": "« Implorez le pardon de votre Seigneur, car Il est grand Pardonneur », et ce que Dieu promet à celui qui demande pardon.",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-4": {
+        "title": "Ce que Dieu a enjoint au prophète Nouh",
+        "summary": "« Il vous a légiféré en matière de religion ce qu'Il avait enjoint à Nouh », puis au prophète Ibrahim, au prophète Moussa et au prophète Issa : « Établissez la religion et ne vous y divisez pas ».",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-5": {
+        "title": "L'adoration de Dieu, la demande de pardon et le repentir",
+        "summary": "« Adorez Dieu, vous n'avez point d'autre divinité que Lui », « Implorez le pardon de votre Seigneur puis revenez à Lui repentants ».",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-6": {
+        "title": "L'interdiction de la vanité et de la tyrannie",
+        "summary": "Le prophète Houd réprouve chez son peuple le fait de bâtir des monuments par pure vanité, d'ériger des forteresses et de sévir en tyrans, et il leur ordonne la piété et l'obéissance.",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-7": {
+        "title": "L'adoration de Dieu et l'interdiction de nuire à la chamelle",
+        "summary": "« Adorez Dieu, vous n'avez point d'autre divinité que Lui », et « ne lui faites aucun mal ». La chamelle constituait un signe pour eux.",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-8": {
+        "title": "Le partage de l'eau",
+        "summary": "« L'eau est partagée entre eux : chaque tour de boisson est fixé » : à elle un jour d'abreuvement, et à eux un jour déterminé.",
+        "topicCategory": "Injonctions et interdits particuliers",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-9": {
+        "title": "La purification de la Maison et l'appel au pèlerinage",
+        "summary": "L'ordre adressé au prophète Ibrahim : purifier la Maison pour ceux qui tournent autour, ceux qui s'y tiennent en dévotion et ceux qui s'inclinent et se prosternent, ainsi que : « Et proclame parmi les gens le pèlerinage ».",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-10": {
+        "title": "La recommandation de mourir soumis à Dieu",
+        "summary": "« Et c'est ce qu'Ibrahim recommanda à ses fils, de même que Yaqoub : Ô mes fils, Dieu vous a choisi la religion ; ne mourez donc qu'en étant soumis (musulmans) ».",
+        "topicCategory": "Famille et successions",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-11": {
+        "title": "L'interdiction de la turpitude et du brigandage sur les routes",
+        "summary": "Le prophète Lout réprouve chez son peuple le fait d'approcher les hommes par concupiscence en dehors des femmes et de couper les routes, et leur rappelle les épouses que leur Seigneur a créées pour eux.",
+        "topicCategory": "Famille et successions",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-12": {
+        "title": "L'ordre d'accomplir la prière et la zakat adressé à sa famille",
+        "summary": "« Et il enjoignait à sa famille la prière et l'aumône légale (zakat), et il était agréé auprès de son Seigneur ».",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-13": {
+        "title": "L'abandon du polythéisme et la souveraineté exclusive de Dieu",
+        "summary": "Il dit à ses deux compagnons de prison qu'il a délaissé la voie d'un peuple qui ne croit pas en Dieu : « Le jugement n'appartient qu'à Dieu ; Il a ordonné que vous n'adoriez que Lui ».",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-14": {
+        "title": "La poignée de brindilles pour tenir son serment",
+        "summary": "« Et prends dans ta main une poignée d'herbes, frappes-en et ne viole pas ton serment » : une règle particulière mentionnée au sujet du prophète Ayyub.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-15": {
+        "title": "Le monothéisme et la justesse dans la mesure et le poids",
+        "summary": "« Adorez Dieu, vous n'avez point d'autre divinité que Lui... Donnez donc la pleine mesure et le juste poids, ne lésez pas les gens dans leurs biens et ne semez pas le désordre sur terre ».",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-16": {
+        "title": "Le Livre qui lui fut révélé",
+        "summary": "Dieu accorda au prophète Moussa le Livre comme guidée pour les Fils d'Israël, écrivit pour lui sur les Tablettes une exhortation et un exposé détaillé de toute chose, et accorda au prophète Moussa et au prophète Haroun le Discernement (Al-Fourqan).",
+        "topicCategory": "Injonctions et interdits particuliers",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-17": {
+        "title": "Le pacte des Fils d'Israël",
+        "summary": "Dieu reçut leur engagement : n'adorer que Dieu, agir avec bienfaisance envers les parents, les proches, les orphelins et les indigents, tenir de bonnes paroles aux gens, accomplir la prière, acquitter la zakat et ne pas répandre leur sang. Et dans la sourate Al-Ma'ida : accomplir la prière, acquitter la zakat, croire aux messagers, les soutenir et faire à Dieu un beau prêt.",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-18": {
+        "title": "La loi du talion dans la Tawrat",
+        "summary": "« Et Nous y avons prescrit pour eux : vie pour vie, œil pour œil... et pour les blessures, le talion ». Et le verset précédent : « Nous avons fait descendre la Tawrat dans laquelle il y a guidée et lumière ; par elle jugent les prophètes ».",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-19": {
+        "title": "L'inviolabilité de la vie humaine",
+        "summary": "« C'est pourquoi Nous avons prescrit aux Fils d'Israël que quiconque tue une âme sans qu'elle ait commis de meurtre ou semé le désordre sur terre, c'est comme s'il avait tué l'humanité tout entière ».",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-20": {
+        "title": "Ce qui fut interdit à ceux qui pratiquent le judaïsme",
+        "summary": "Furent interdits aux Juifs tout animal à ongle non fendu ainsi que les graisses de bovins et d'ovins sauf exception, et de bonnes nourritures qui leur étaient licites leur furent interdites en raison de leur injustice, notamment leur pratique de l'usure alors qu'elle leur avait été défendue.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-21": {
+        "title": "La vache",
+        "summary": "Le prophète Moussa dit à son peuple : « En vérité, Dieu vous ordonne d'immoler une vache », puis les versets détaillent les caractéristiques sur lesquelles ils l'interrogèrent.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-22": {
+        "title": "L'entrée dans la cité : la prosternation et le mot « Hitta »",
+        "summary": "Un ordre qui leur fut donné : entrez par la porte en vous prosternant et dites « Hitta » (rémission), et le verset rapporte que les injustes altérèrent cette parole.",
+        "topicCategory": "Injonctions et interdits particuliers",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-23": {
+        "title": "Juger entre les hommes selon la vérité",
+        "summary": "« Ô Dawoud, Nous avons fait de toi un vicaire sur terre ; juge donc entre les hommes selon la vérité et ne suis pas la passion ».",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-24": {
+        "title": "La confection des cottes de mailles et l'action vertueuse",
+        "summary": "« Confectionne des cottes amples et ajuste bien les mailles, et œuvrez vertueusement ».",
+        "topicCategory": "Injonctions et interdits particuliers",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-25": {
+        "title": "Tenir le Livre avec fermeté",
+        "summary": "« Ô Yahya, prends le Livre avec fermeté », et les versets le décrivent comme empli de piété filiale envers ses parents.",
+        "topicCategory": "Injonctions et interdits particuliers",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-26": {
+        "title": "Le monothéisme, la piété et l'obéissance",
+        "summary": "« En vérité, Dieu est mon Seigneur et votre Seigneur ; adorez-Le donc, voilà un droit chemin », « Craignez donc Dieu et obéissez-moi », et dans la sourate Al-Ma'ida : « Je ne leur ai dit que ce que Tu m'as ordonné : Adorez Dieu, mon Seigneur et votre Seigneur ».",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-27": {
+        "title": "Rendre licite une partie de ce qui avait été interdit aux Fils d'Israël",
+        "summary": "Par la bouche du prophète Issa : « et pour vous rendre licite une partie de ce qui vous avait été interdit ».",
+        "topicCategory": "Injonctions et interdits particuliers",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-28": {
+        "title": "La prière, la zakat et la piété envers sa mère",
+        "summary": "« Et Il m'a enjoint la prière et la zakat tant que je vivrai, ainsi que la bonté envers ma mère ».",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-29": {
+        "title": "Juger selon ce qui est dans l'Injil",
+        "summary": "« Que les gens de l'Injil jugent donc d'après ce que Dieu y a révélé ». Et l'autre verset rappelle qu'ils ont eux-mêmes innové le monachisme : « Nous ne le leur avions pas prescrit » ; il ne fait donc pas partie de ce qui leur fut imposé.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-30": {
+        "title": "La piété et l'abandon du culte de Ba'l",
+        "summary": "« Ne craindrez-vous donc pas Dieu ? Invoquez-vous Ba'l et délaissez-vous le Meilleur des créateurs ? »",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-31": {
+        "title": "La prière (Salat)",
+        "summary": "Les horaires de la prière et l'assiduité à son accomplissement, la prière en situation de crainte, son raccourcissement en voyage et la prière du vendredi.",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-32": {
+        "title": "La purification rituelle",
+        "summary": "Les ablutions mineures (woudou), les ablutions majeures (ghousl), les ablutions sèches (tayammoum) et l'éloignement des femmes durant les menstrues.",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-33": {
+        "title": "La zakat et les aumônes",
+        "summary": "Les ayants droit aux aumônes, le prélèvement de l'aumône sur leurs biens, la dépense des biens purs et l'acquittement du dû au jour de la récolte.",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-34": {
+        "title": "Le jeûne (Siyam)",
+        "summary": "L'obligation du jeûne de Ramadan, la dispense pour le malade et le voyageur, ainsi que les règles de la nuit du jeûne et de la retraite spirituelle (i'tikaf).",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-35": {
+        "title": "Le grand et le petit pèlerinage (Hajj et Omra)",
+        "summary": "L'accomplissement parfait du Hajj et de la Omra, le parcours entre Safa et Marwa, l'obligation du Hajj pour qui en a la capacité, ainsi que les interdits de l'état de sacralisation (ihram) et la chasse.",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-36": {
+        "title": "Les aliments et les boissons",
+        "summary": "Les aliments illicites, les nourritures licites et saines, le gibier pris par les animaux dressés, la nourriture des Gens du Livre, ainsi que l'interdiction du vin et des jeux de hasard.",
+        "topicCategory": "Bienséance et règles sociales",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-37": {
+        "title": "Le mariage et les femmes interdites au mariage",
+        "summary": "Les prohibitions par filiation, alliance et allaitement, le mariage et la polygynie sous condition d'équité, le mariage avec les polythéistes et l'incitation à marier les célibataires.",
+        "topicCategory": "Famille et successions",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-38": {
+        "title": "Le divorce, le délai de viduité et l'allaitement",
+        "summary": "Les règles du serment d'abstinence (ila'), du divorce, du retour conjugal, du délai de viduité, du délai de veuvage, de l'allaitement et du divorce avant la consommation.",
+        "topicCategory": "Famille et successions",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-39": {
+        "title": "Le zihar et le serment d'anathème (li'an)",
+        "summary": "L'expiation du zihar et les dispositions applicables à celui qui accuse son épouse d'adultère.",
+        "topicCategory": "Famille et successions",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-40": {
+        "title": "L'héritage, le testament et les biens des orphelins",
+        "summary": "Les parts successorales des enfants, des parents et des conjoints, ainsi que les dispositions relatives à la kalala (défunt sans ascendant ni descendant).",
+        "topicCategory": "Famille et successions",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-41": {
+        "title": "Les transactions financières",
+        "summary": "L'interdiction de l'usure (riba), la mise par écrit des dettes avec témoins, le commerce par consentement mutuel, le respect des contrats, l'équité dans la mesure et le poids, et la protection des biens de l'orphelin.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-42": {
+        "title": "La justice, le témoignage et l'équité",
+        "summary": "La restitution des dépôts et le jugement équitable, l'observation de la justice et le témoignage pour Dieu fût-ce contre soi-même, sans que la haine envers un peuple n'incite à manquer d'équité.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-43": {
+        "title": "L'homicide et les peines légales (houdoud)",
+        "summary": "La loi du talion, les règles de l'homicide involontaire et volontaire, ainsi que les peines du brigandage, du vol, de la fornication et de la diffamation.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-44": {
+        "title": "Le combat et la paix",
+        "summary": "Le combat dans le sentier de Dieu et la riposte aux agresseurs avec l'interdiction de transgresser, la préparation face à l'ennemi et l'inclination vers la paix s'ils s'y inclinent.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-45": {
+        "title": "Les commandements moraux et la bienséance",
+        "summary": "La piété filiale, le droit des proches, l'interdiction du gaspillage, de l'infanticide, de la fornication, du meurtre et de la spoliation du bien de l'orphelin, le respect des engagements et de la mesure, et l'abandon de l'orgueil. Dans Al-Houjourat : la réconciliation entre croyants, l'interdiction de la raillerie et de la médisance. Dans An-Nour : la demande de permission avant d'entrer.",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-46": {
+        "title": "La pudeur vestimentaire et le fait de baisser le regard",
+        "summary": "Baisser le regard, préserver sa chasteté, voiler ses atours et rabattre les capes (jalabib) sur soi.",
+        "topicCategory": "Adorations et rites",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-47": {
+        "title": "Les serments, les expiations et les vœux",
+        "summary": "L'expiation du serment délibérément contracté et l'absence de grief pour les serments prononcés à la légère.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-49": {
+        "title": "Le respect des pactes et contrats et l'interdiction de l'injustice",
+        "summary": "L'ordre de respecter les contrats et les pactes et de restituer les dépôts, d'établir la justice et la bienfaisance, et l'interdiction de l'iniquité et de la rupture des serments après leur confirmation.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-50": {
+        "title": "La concertation (choura), l'ordre public et l'obéissance dans le bien",
+        "summary": "L'institution de la concertation dans les affaires publiques, le renvoi des affaires aux détenteurs de l'autorité ainsi qu'au Livre et à la Sunna, et la vérification scrupuleuse des informations avant tout jugement.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-51": {
+        "title": "L'affranchissement, le contrat d'émancipation et la libération des captifs",
+        "summary": "La prescription d'affranchir les esclaves, de conclure avec eux un contrat d'affranchissement et de leur donner une part des biens que Dieu a accordés, et l'institution de l'affranchissement comme expiation et issue dans l'homicide involontaire, le zihar et les serments.",
+        "topicCategory": "Transactions, justice et législation générale",
+        "basisLabel": "Prescription mentionnée dans les versets"
+      },
+      "leg-48": {
+        "title": "Le prophète Idris, le prophète Dhoul-Kifl, le prophète Al-Yasa, le prophète Younous, le prophète Zakariya, le prophète Souleymane et le prophète Haroun",
+        "summary": "Aucune règle ni législation explicite attribuée spécifiquement à l'un d'eux ne figure dans les versets. Le verset 48 d'Al-Anbiya mentionne que le prophète Moussa et le prophète Haroun reçurent Al-Fourqan, ce qui a été inclus dans la section du prophète Moussa. Quant au prophète Souleymane, les versets mentionnent son jugement avec le prophète Dawoud au sujet du champ cultivé sans énoncer de règle générale. Je ne leur ai donc pas créé de sections propres afin de ne pas leur attribuer ce qui ne figure pas dans les versets.",
+        "topicCategory": "Précision sur le périmètre des versets",
+        "basisLabel": "Note"
+      }
+    }
+  }
+}

@@ -94,7 +94,7 @@ export function RelationshipsClient({
             <h1 className="font-calligraphy text-3xl font-bold text-[var(--ink)] sm:text-4xl">
               {data.title}
             </h1>
-            <p className="arabic-prose text-[var(--ink-muted)]" lang="ar" dir="rtl">
+            <p className="arabic-prose text-[var(--ink-muted)]">
               {data.intro}
             </p>
           </div>
@@ -336,8 +336,6 @@ export function RelationshipsClient({
         {filteredSections.map((sec) => (
           <div key={sec.id} className="space-y-4">
             <h2
-              lang="ar"
-              dir="rtl"
               className="border-b border-[var(--border)] pb-2 text-xl font-bold text-[var(--ink)]"
             >
               <span className="text-[var(--accent)]">{toArabicIndicDigits(sec.order)}. </span>

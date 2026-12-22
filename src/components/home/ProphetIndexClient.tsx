@@ -268,14 +268,10 @@ export function ProphetIndexClient({
           <div className="editorial-card flex flex-col items-center justify-center gap-3 rounded-2xl px-6 py-12 text-center">
             <Search className="h-7 w-7 text-[var(--ink-muted)] opacity-60" />
             <p className="text-base font-semibold text-[var(--ink)]">
-              {locale === "ar"
-                ? "لا توجد نتائج مطابقة لبحثك"
-                : "No matching prophets found"}
+              {messages.ui.noSearchResultsTitle}
             </p>
             <p className="text-sm text-[var(--ink-muted)]">
-              {locale === "ar"
-                ? "جرّب البحث باسم نبي أو سورة أخرى، أو امسح عامل التصفية."
-                : "Try searching by another prophet or surah name, or reset the filters."}
+              {messages.ui.noSearchResultsHint}
             </p>
             <button
               type="button"
@@ -285,7 +281,7 @@ export function ProphetIndexClient({
               }}
               className="mt-1 inline-flex min-h-[40px] items-center justify-center rounded-xl bg-[var(--accent)] px-5 py-2 text-sm font-semibold text-[var(--accent-ink)] transition-opacity hover:opacity-90"
             >
-              {locale === "ar" ? "مسح البحث" : "Clear search"}
+              {messages.ui.clearSearch}
             </button>
           </div>
         ) : viewMode === "cards" ? (

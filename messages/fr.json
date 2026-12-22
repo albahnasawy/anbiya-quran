@@ -299,7 +299,14 @@
     "backHome": "Retour à l'accueil",
     "errorTitle": "Erreur inattendue",
     "errorBody": "Une erreur est survenue lors du chargement de la page. Vous pouvez réessayer.",
-    "retry": "Réessayer"
+    "retry": "Réessayer",
+    "expandAll": "Tout déplier",
+    "collapseAll": "Tout replier",
+    "openStagesStatus": "{open} sur {total} étapes ouvertes",
+    "versesCount": "versets",
+    "noSearchResultsTitle": "Aucun prophète correspondant trouvé",
+    "noSearchResultsHint": "Essayez un autre nom de prophète ou de sourate, ou réinitialisez les filtres.",
+    "clearSearch": "Effacer la recherche"
   },
   "pwa": {
     "installBtn": "Installer l'app",

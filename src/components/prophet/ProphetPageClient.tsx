@@ -464,9 +464,9 @@ export function ProphetPageClient({
               {/* Expand / Collapse All controls */}
               <div className="no-print flex flex-wrap items-center justify-between gap-2 pb-1">
                 <p className="text-xs font-medium text-[var(--ink-muted)]">
-                  {locale === "ar"
-                    ? `${openStageIds.size} من ${activeDoc.stages.length} مراحل مفتوحة`
-                    : `${openStageIds.size} of ${activeDoc.stages.length} stages open`}
+                  {messages.ui.openStagesStatus
+                    .replace("{open}", String(openStageIds.size))
+                    .replace("{total}", String(activeDoc.stages.length))}
                 </p>
                 <div className="flex items-center gap-2">
                   <button
@@ -474,14 +474,14 @@ export function ProphetPageClient({
                     onClick={() => setOpenStageIds(new Set(activeDoc.stages.map((s) => s.id)))}
                     className="inline-flex min-h-[36px] items-center justify-center rounded-xl bg-[var(--accent)] px-3.5 py-1.5 text-xs font-semibold text-[var(--accent-ink)] transition-opacity hover:opacity-90"
                   >
-                    {locale === "ar" ? "فتح الكل" : "Expand all"}
+                    {messages.ui.expandAll}
                   </button>
                   <button
                     type="button"
                     onClick={() => setOpenStageIds(new Set())}
                     className="inline-flex min-h-[36px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-1.5 text-xs font-semibold text-[var(--ink-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
                   >
-                    {locale === "ar" ? "طيّ الكل" : "Collapse all"}
+                    {messages.ui.collapseAll}
                   </button>
                 </div>
               </div>
@@ -522,17 +522,12 @@ export function ProphetPageClient({
                           {toArabicIndicDigits(st.order)}
                         </span>
                         <div className="min-w-0">
-                          <h2
-                            lang="ar"
-                            dir="rtl"
-                            className="text-base font-bold text-[var(--ink)] sm:text-lg"
-                          >
+                          <h2 className="text-base font-bold text-[var(--ink)] sm:text-lg">
                             {st.title}
                           </h2>
                           <div className="mt-1 flex flex-wrap items-center gap-1.5 text-[11px] font-medium text-[var(--ink-muted)]">
                             <span className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5">
-                              {formatNum(verseCount)}{" "}
-                              {locale === "ar" ? "آية" : "verses"}
+                              {formatNum(verseCount)} {messages.ui.versesCount}
                             </span>
                             {uniqueSurahs.length > 0 && (
                               <span
@@ -639,7 +634,7 @@ export function ProphetPageClient({
           ) : (
             relationships.map((entry) => (
               <article key={entry.id} className="editorial-card space-y-4 rounded-2xl p-6">
-                <div lang="ar" dir="rtl" className="space-y-2">
+                <div className="space-y-2">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="text-xs font-medium text-[var(--ink-muted)]">
                       {entry.sectionTitle}
@@ -720,7 +715,7 @@ export function ProphetPageClient({
                     {messages.prophet.noRulingsNotice}
                   </div>
                 )}
-                <div lang="ar" dir="rtl" className="space-y-2">
+                <div className="space-y-2">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="rounded-full bg-[var(--accent-soft)] px-2.5 py-0.5 text-xs font-semibold text-[var(--accent)]">
                       {entry.topicCategory}

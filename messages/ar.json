@@ -299,7 +299,14 @@
     "backHome": "العودة إلى الصفحة الرئيسية",
     "errorTitle": "حدث خطأ غير متوقع",
     "errorBody": "نعتذر عن هذا الخلل العارض. يمكنك إعادة المحاولة أو العودة إلى بوابة الموسوعة.",
-    "retry": "إعادة المحاولة"
+    "retry": "إعادة المحاولة",
+    "expandAll": "فتح الكل",
+    "collapseAll": "طيّ الكل",
+    "openStagesStatus": "{open} من {total} مراحل مفتوحة",
+    "versesCount": "آية",
+    "noSearchResultsTitle": "لا توجد نتائج مطابقة لبحثك",
+    "noSearchResultsHint": "جرّب البحث باسم نبي أو سورة أخرى، أو امسح عامل التصفية.",
+    "clearSearch": "مسح البحث"
   },
   "pwa": {
     "installBtn": "تثبيت التطبيق",

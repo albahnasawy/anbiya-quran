@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAnalytics, getRelationships } from "@/lib/corpus";
+import { localizeRelationshipsData } from "@/lib/corpus-i18n";
 import { getMessages, isValidLocale } from "@/lib/i18n";
 import { RelationshipsClient } from "@/components/relationships/RelationshipsClient";
 
@@ -28,7 +29,7 @@ export default async function RelationshipsPage({
   if (!isValidLocale(locale)) notFound();
 
   const messages = getMessages(locale);
-  const data = getRelationships();
+  const data = localizeRelationshipsData(getRelationships(), locale);
   const analytics = getAnalytics();
 
   return (

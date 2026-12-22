@@ -299,7 +299,14 @@
     "backHome": "صفحہ اول پر واپس جائیں",
     "errorTitle": "غیر متوقع خرابی",
     "errorBody": "صفحہ کھولنے میں عارضی مسئلہ پیش آیا۔ دوبارہ کوشش کریں یا ہوم پیج پر جائیں۔",
-    "retry": "دوبارہ کوشش کریں"
+    "retry": "دوبارہ کوشش کریں",
+    "expandAll": "سب کھولیں",
+    "collapseAll": "سب سمیٹیں",
+    "openStagesStatus": "{total} میں سے {open} مراحل کھلے ہیں",
+    "versesCount": "آیات",
+    "noSearchResultsTitle": "کوئی مماثل نبی نہیں ملا",
+    "noSearchResultsHint": "کسی دوسرے نبی یا سورہ کے نام سے تلاش کریں یا فلٹر صاف کریں۔",
+    "clearSearch": "تلاش صاف کریں"
   },
   "pwa": {
     "installBtn": "ایپ انسٹال کریں",

@@ -299,7 +299,14 @@
     "backHome": "Return to Home",
     "errorTitle": "Something Went Wrong",
     "errorBody": "An unexpected error occurred while loading this page. You can retry or return home.",
-    "retry": "Try Again"
+    "retry": "Try Again",
+    "expandAll": "Expand all",
+    "collapseAll": "Collapse all",
+    "openStagesStatus": "{open} of {total} stages open",
+    "versesCount": "verses",
+    "noSearchResultsTitle": "No matching prophets found",
+    "noSearchResultsHint": "Try searching by another prophet or surah name, or reset the filters.",
+    "clearSearch": "Clear search"
   },
   "pwa": {
     "installBtn": "Install App",

@@ -1,0 +1,907 @@
+{
+  "prophets": {
+    "adam": {
+      "title": "The Story of Prophet of Allah Adam in Chronological Order",
+      "subtitle": "7 stages, 82 verses",
+      "intro": "The story of Prophet of Allah Adam arranged in the sequence of its events rather than the order of the Mushaf: from his creation and the prostration to Paradise, the descent to earth, and his two sons.",
+      "stages": {
+        "stage-1": "His Creation and Appointment as Successor on Earth",
+        "stage-2": "Teaching Him the Names",
+        "stage-3": "The Prostration of the Angels and the Refusal of Iblis",
+        "stage-4": "Dwelling in Paradise and the Whispering of Shaytan",
+        "stage-5": "Repentance and Descent to Earth",
+        "stage-6": "The Two Sons of Prophet of Allah Adam",
+        "stage-7": "Mention of Prophet of Allah Adam and His Virtue"
+      }
+    },
+    "al-yasa": {
+      "title": "The Story of Prophet of Allah Al-Yasa in Chronological Order",
+      "subtitle": "2 stages, 6 verses",
+      "intro": "The story of Prophet of Allah Al-Yasa as mentioned in the Quran: only two passages, making this a brief compilation.",
+      "stages": {
+        "stage-1": "His Selection Among the Righteous",
+        "stage-2": "Mention of Prophet of Allah Al-Yasa"
+      }
+    },
+    "ayyub": {
+      "title": "The Story of Prophet of Allah Ayyub in Chronological Order",
+      "subtitle": "3 stages, 8 verses",
+      "intro": "The story of Prophet of Allah Ayyub arranged in the sequence of its events rather than the order of the Mushaf: from calling upon his Lord to the removal of affliction and the restoration of his family.",
+      "stages": {
+        "stage-1": "Prophet of Allah Ayyub Calling Upon His Lord",
+        "stage-2": "The Response and Removal of Affliction",
+        "stage-3": "Mention of Prophet of Allah Ayyub Among Other Prophets"
+      }
+    },
+    "dawud": {
+      "title": "The Story of Prophet of Allah Dawud in Chronological Order",
+      "subtitle": "7 stages, 30 verses",
+      "intro": "The story of Prophet of Allah Dawud arranged in the sequence of its events rather than the order of the Mushaf: from Jalut to kingship and judgment, and then his family.",
+      "stages": {
+        "stage-1": "Slaying Jalut and Being Granted Kingship and Wisdom",
+        "stage-2": "Subjugating the Mountains and Birds and Softening Iron",
+        "stage-3": "His Judgment Concerning the Field with Prophet of Allah Sulayman",
+        "stage-4": "The Two Disputants and the Trial",
+        "stage-5": "Appointing Him Vicegerent on Earth",
+        "stage-6": "The Family of Prophet of Allah Dawud and Prophet of Allah Sulayman's Succession",
+        "stage-7": "Mention of Prophet of Allah Dawud in Other Passages"
+      }
+    },
+    "dhul-kifl": {
+      "title": "The Story of Prophet of Allah Dhul-Kifl in Chronological Order",
+      "subtitle": "2 stages, 7 verses",
+      "intro": "The story of Prophet of Allah Dhul-Kifl as mentioned in the Quran: only two passages, making this a brief compilation.",
+      "stages": {
+        "stage-1": "His Mention Among the Patient",
+        "stage-2": "His Selection Among the Righteous"
+      }
+    },
+    "harun": {
+      "title": "The Story of Prophet of Allah Harun in Chronological Order",
+      "subtitle": "6 stages, 69 verses",
+      "intro": "The story of Prophet of Allah Harun arranged in the sequence of its events rather than the order of the Mushaf: from his appointment as helper to Prophet of Allah Musa, to Pharaoh, the magicians, and the calf.",
+      "stages": {
+        "stage-1": "Prophet of Allah Musa's Request for Prophet of Allah Harun to Be His Helper",
+        "stage-2": "Going Together to Pharaoh",
+        "stage-3": "The Magicians and Their Faith",
+        "stage-4": "The Absence of Prophet of Allah Musa and the Calf",
+        "stage-5": "The Favor Bestowed Upon Both of Them",
+        "stage-6": "Mention of Prophet of Allah Harun Among Other Prophets"
+      }
+    },
+    "hud": {
+      "title": "The Story of Prophet of Allah Hud in Chronological Order",
+      "subtitle": "4 stages, 66 verses",
+      "intro": "The story of Prophet of Allah Hud arranged in the sequence of its events rather than the order of the Mushaf: from his mission to 'Ad, to their turning away, and then the wind that destroyed them.",
+      "stages": {
+        "stage-1": "Sending Prophet of Allah Hud to 'Ad and His Call",
+        "stage-2": "His People's Rejection and Challenge to Him",
+        "stage-3": "The Wind, the Destruction of 'Ad, and the Salvation of the Believers",
+        "stage-4": "Mention of Prophet of Allah Hud and His People"
+      }
+    },
+    "ibrahim": {
+      "title": "The Story of Prophet of Allah Ibrahim in Chronological Order",
+      "subtitle": "12 stages, 222 verses",
+      "intro": "The story of Prophet of Allah Ibrahim arranged in the sequence of its events rather than the order of the Mushaf: from his sound guidance and calling his father, to the idols, the fire, and migration, then the Sacred House, the sacrifice, and the glad tidings.",
+      "stages": {
+        "stage-1": "His Sound Guidance and Calling His Father",
+        "stage-2": "Contemplating the Dominion of the Heavens and the Earth",
+        "stage-3": "Calling His People to Pure Monotheism (Tawhid)",
+        "stage-4": "Breaking the Idols and Debating His People",
+        "stage-5": "Being Cast into the Fire and His Deliverance",
+        "stage-6": "Debating the King and Asking How the Dead Are Revived",
+        "stage-7": "His Migration with Prophet of Allah Lut and the Gift of Offspring",
+        "stage-8": "His Trial with Commands and Settling His Offspring by the Sacred House",
+        "stage-9": "The Vision, the Sacrifice, and the Ransom",
+        "stage-10": "The Guests and the Glad Tidings of Prophet of Allah Ishaq",
+        "stage-11": "His Way (Millah) and His Counsel to His Sons",
+        "stage-12": "Mention of Prophet of Allah Ibrahim and His Virtue"
+      }
+    },
+    "idris": {
+      "title": "The Story of Prophet of Allah Idris in Chronological Order",
+      "subtitle": "2 stages, 4 verses",
+      "intro": "The story of Prophet of Allah Idris as mentioned in the Quran: only two passages, making this a brief compilation.",
+      "stages": {
+        "stage-1": "Allah's Praise of Him and Raising Him to a High Station",
+        "stage-2": "His Mention Among the Patient"
+      }
+    },
+    "ilyas": {
+      "title": "The Story of Prophet of Allah Ilyas in Chronological Order",
+      "subtitle": "2 stages, 11 verses",
+      "intro": "The story of Prophet of Allah Ilyas arranged in the sequence of its events rather than the order of the Mushaf: his call to his people and their denial of him.",
+      "stages": {
+        "stage-1": "Calling His People Away from Worshipping Ba'l",
+        "stage-2": "Mention of Prophet of Allah Ilyas Among Other Prophets"
+      }
+    },
+    "isa": {
+      "title": "The Story of Prophet of Allah Isa in Chronological Order",
+      "subtitle": "9 stages, 101 verses",
+      "intro": "The story of Prophet of Allah Isa arranged in the sequence of its events rather than the order of the Mushaf: from Maryam and the glad tidings of him, to the cradle, the mission, and the disciples, then his raising and being questioned on the Day of Resurrection.",
+      "stages": {
+        "stage-1": "Prelude: The Birth and Guardianship of Maryam",
+        "stage-2": "The Glad Tidings of Prophet of Allah Isa",
+        "stage-3": "Conception, Birth, and Speaking in the Cradle",
+        "stage-4": "His Mission to the Children of Israel and His Miracles",
+        "stage-5": "The Disciples and the Table Spread (Al-Ma'idah)",
+        "stage-6": "The Plot and the Raising Up",
+        "stage-7": "Questioning Him on the Day of Resurrection",
+        "stage-8": "The Servitude of the Messiah and Clarifying the Truth About Him",
+        "stage-9": "Mention of Prophet of Allah Isa Among Other Prophets"
+      }
+    },
+    "ishaq": {
+      "title": "The Story of Prophet of Allah Ishaq in Chronological Order",
+      "subtitle": "5 stages, 36 verses",
+      "intro": "The story of Prophet of Allah Ishaq arranged in the sequence of its events rather than the order of the Mushaf: from the glad tidings of him to his offspring and the way of his forefathers.",
+      "stages": {
+        "stage-1": "The Glad Tidings of Him Through the Angels",
+        "stage-2": "Granting Him to Prophet of Allah Ibrahim",
+        "stage-3": "Glad Tidings of His Prophethood and Blessing Upon Him",
+        "stage-4": "His Offspring and the Way of the Forefathers",
+        "stage-5": "Mention of Prophet of Allah Ishaq Among Other Prophets"
+      }
+    },
+    "ismail": {
+      "title": "The Story of Prophet of Allah Ismail in Chronological Order",
+      "subtitle": "5 stages, 24 verses",
+      "intro": "The story of Prophet of Allah Ismail arranged in the sequence of its events rather than the order of the Mushaf.",
+      "stages": {
+        "stage-1": "Settling His Offspring by the Sacred House",
+        "stage-2": "Raising the Foundations of the House with Prophet of Allah Ibrahim",
+        "stage-3": "Truthfulness to Promise and Messengership",
+        "stage-4": "The Counsel of the Forefathers and Faith in What Was Revealed",
+        "stage-5": "Mention of Prophet of Allah Ismail Among Other Prophets"
+      }
+    },
+    "lut": {
+      "title": "The Story of Prophet of Allah Lut in Chronological Order",
+      "subtitle": "5 stages, 95 verses",
+      "intro": "The story of Prophet of Allah Lut arranged in the sequence of its events rather than the order of the Mushaf: from his belief in Prophet of Allah Ibrahim, to calling his people, and then the messengers and the punishment.",
+      "stages": {
+        "stage-1": "His Belief in Prophet of Allah Ibrahim and His Migration",
+        "stage-2": "Calling His People",
+        "stage-3": "Arrival of the Messengers and His Hospitality Toward Them",
+        "stage-4": "The Punishment and His Deliverance with His Family",
+        "stage-5": "Mention of Prophet of Allah Lut and His People"
+      }
+    },
+    "muhammad": {
+      "title": "Events of the Mission of Prophet of Allah Muhammad ﷺ in the Quran in Chronological Order",
+      "subtitle": "15 stages, 82 verses",
+      "intro": "The verses revealed concerning the events of the mission of Prophet of Allah Muhammad ﷺ, from the beginning of revelation to the Expedition of Tabuk, arranged in chronological order. Verse text is from Quran.com, and each passage is linked to its event from Tafsir Ibn Kathir.",
+      "stages": {
+        "mission-events-stage-1": "Beginning of Revelation: Iqra' (Read)",
+        "mission-events-stage-2": "The Command to Warn and Convey the Message",
+        "mission-events-stage-3": "Al-Isra' (The Night Journey)",
+        "mission-events-stage-4": "Quraysh's Plotting and Conspiracy Leading to the Departure from Makkah",
+        "mission-events-stage-5": "The Hijrah (Migration) and the Cave",
+        "mission-events-stage-6": "Changing the Qiblah",
+        "mission-events-stage-7": "The Battle of Badr",
+        "mission-events-stage-8": "The Battle of Uhud",
+        "mission-events-stage-9": "The Battle of the Trench (Al-Ahzab)",
+        "mission-events-stage-10": "Banu Qurayzah",
+        "mission-events-stage-11": "The Incident of the Slander (Al-Ifk)",
+        "mission-events-stage-12": "The Treaty of Al-Hudaybiyah and the Pledge of Ridwan",
+        "mission-events-stage-13": "The Conquest of Makkah (Al-Fath)",
+        "mission-events-stage-14": "The Battle of Hunayn",
+        "mission-events-stage-15": "The Expedition of Tabuk"
+      },
+      "companion": {
+        "explicit-mentions": {
+          "title": "Verses Naming Prophet of Allah Muhammad ﷺ in Chronological Order",
+          "subtitle": "5 stages, 14 verses",
+          "intro": "The verses in which the name of Prophet of Allah Muhammad ﷺ is explicitly mentioned in the Quran, together with their Surah context, ordered according to the revelation order of the Surahs in Quran.com.",
+          "stages": {
+            "explicit-mentions-stage-1": "A Messenger Before Whom Messengers Have Passed",
+            "explicit-mentions-stage-2": "The Seal of the Prophets",
+            "explicit-mentions-stage-3": "Faith in What Was Revealed to Prophet of Allah Muhammad ﷺ",
+            "explicit-mentions-stage-4": "Glad Tidings of a Messenger Coming After Whose Name Is Ahmad",
+            "explicit-mentions-stage-5": "The Messenger of Allah and Those Who Are with Him"
+          }
+        }
+      }
+    },
+    "musa": {
+      "title": "The Story of Prophet of Allah Musa in Chronological Order",
+      "subtitle": "17 stages, 461 verses",
+      "intro": "The story of Prophet of Allah Musa (peace be upon him) arranged in the sequence of its events from his birth until what followed him, in contrast to the order of the Mushaf.",
+      "stages": {
+        "stage-1": "Pharaoh's Oppression of the Children of Israel",
+        "stage-2": "His Birth, Being Cast into the River, and Return to His Mother",
+        "stage-3": "Slaying the Egyptian and Departing to Madyan",
+        "stage-4": "The Call in the Sacred Valley, the Mission, and the Signs",
+        "stage-5": "Delivering the Call to Pharaoh and the Dialogue",
+        "stage-6": "The Magicians and Their Faith",
+        "stage-7": "The Plagues Upon Pharaoh's People, the Exodus, and Parting the Sea",
+        "stage-8": "After the Crossing: Manna, Quails, Water, and the Town",
+        "stage-9": "The Appointment of Forty Nights and Ascending Mount Tur",
+        "stage-10": "The Calf, As-Samiri, and the Return of Prophet of Allah Musa",
+        "stage-11": "The Tablets, the Seventy Elders, and Repentance",
+        "stage-12": "The Holy Land and the Years of Wandering",
+        "stage-13": "The Cow of the Children of Israel",
+        "stage-14": "Prophet of Allah Musa and Al-Khidr",
+        "stage-15": "Qarun",
+        "stage-16": "After Prophet of Allah Musa: The Scripture and the Children of Israel",
+        "stage-17": "Verses of Mention and Virtue"
+      }
+    },
+    "nuh": {
+      "title": "The Story of Prophet of Allah Nuh in Chronological Order",
+      "subtitle": "8 stages, 131 verses",
+      "intro": "The story of Prophet of Allah Nuh arranged in the sequence of its events rather than the order of the Mushaf: from his mission to his people, to the Ark and the Flood, and what followed salvation.",
+      "stages": {
+        "stage-1": "Sending Prophet of Allah Nuh and His Call to His People",
+        "stage-2": "The Chieftains' Rejection, Disputation, and Threats Against Him",
+        "stage-3": "His Supplication Against His People and Request for Victory",
+        "stage-4": "The Command to Build the Ark and His People's Mockery",
+        "stage-5": "The Flood and the Salvation of the Believers",
+        "stage-6": "His Question About His Son and Disembarking from the Ark",
+        "stage-7": "His Offspring and His Standing After Salvation",
+        "stage-8": "Mention of Prophet of Allah Nuh and His Virtue"
+      }
+    },
+    "salih": {
+      "title": "The Story of Prophet of Allah Salih in Chronological Order",
+      "subtitle": "5 stages, 66 verses",
+      "intro": "The story of Prophet of Allah Salih arranged in the sequence of its events rather than the order of the Mushaf: from his mission to Thamud, to the she-camel and its hamstrung slaughter, and then the Mighty Blast.",
+      "stages": {
+        "stage-1": "Sending Prophet of Allah Salih to Thamud and His Call",
+        "stage-2": "The She-Camel as a Sign for Them and Their Challenge",
+        "stage-3": "Hamstringing the She-Camel and the Plot of the Nine",
+        "stage-4": "The Mighty Blast and the Salvation of the Believers",
+        "stage-5": "Mention of Prophet of Allah Salih and His People"
+      }
+    },
+    "shuayb": {
+      "title": "The Story of Prophet of Allah Shuayb in Chronological Order",
+      "subtitle": "3 stages, 41 verses",
+      "intro": "The story of Prophet of Allah Shuayb arranged in the sequence of its events rather than the order of the Mushaf: from his mission to Madyan and the People of the Thicket, to the chieftains' response, and then the earthquake.",
+      "stages": {
+        "stage-1": "Sending Prophet of Allah Shuayb and His Call to Fulfill Measure and Weight",
+        "stage-2": "The Chieftains' Response and Threats Against Him",
+        "stage-3": "The Earthquake and the Salvation of the Believers"
+      }
+    },
+    "sulayman": {
+      "title": "The Story of Prophet of Allah Sulayman in Chronological Order",
+      "subtitle": "7 stages, 51 verses",
+      "intro": "The story of Prophet of Allah Sulayman arranged in the sequence of its events rather than the order of the Mushaf: from inheriting kingship to the wind, the ants, Saba', and then his passing.",
+      "stages": {
+        "stage-1": "Inheriting Kingship from Prophet of Allah Dawud",
+        "stage-2": "Subjugating the Wind and the Jinn",
+        "stage-3": "The Valley of the Ants and His Hosts",
+        "stage-4": "The Hoopoe and the Queen of Saba'",
+        "stage-5": "His Trial and Turning Back in Repentance",
+        "stage-6": "His Passing",
+        "stage-7": "Mention of Prophet of Allah Sulayman in Other Passages"
+      }
+    },
+    "yahya": {
+      "title": "The Story of Prophet of Allah Yahya in Chronological Order",
+      "subtitle": "3 stages, 10 verses",
+      "intro": "The story of Prophet of Allah Yahya arranged in the sequence of its events rather than the order of the Mushaf: from the glad tidings of him to the judgment and qualities Allah bestowed upon him.",
+      "stages": {
+        "stage-1": "Glad Tidings of Prophet of Allah Yahya",
+        "stage-2": "Holding Firmly to the Scripture and His Qualities",
+        "stage-3": "Mention of Prophet of Allah Yahya Among Other Prophets"
+      }
+    },
+    "yaqub": {
+      "title": "The Story of Prophet of Allah Yaqub in Chronological Order",
+      "subtitle": "7 stages, 54 verses",
+      "intro": "The story of Prophet of Allah Yaqub arranged in the sequence of its events rather than the order of the Mushaf: from the glad tidings of him to losing Prophet of Allah Yusuf, the reunion, and then his counsel.",
+      "stages": {
+        "stage-1": "Glad Tidings of Him and Granting Him to Prophet of Allah Ibrahim",
+        "stage-2": "Prophet of Allah Yusuf's Vision and His Warning to Him",
+        "stage-3": "Losing Prophet of Allah Yusuf and His Grief",
+        "stage-4": "Sending His Sons to Egypt and His Patience",
+        "stage-5": "The Shirt and the Reunion",
+        "stage-6": "His Counsel to His Sons Upon Death",
+        "stage-7": "Mention of Prophet of Allah Yaqub Among Other Prophets"
+      }
+    },
+    "yunus": {
+      "title": "The Story of Prophet of Allah Yunus in Chronological Order",
+      "subtitle": "4 stages, 18 verses",
+      "intro": "The story of Prophet of Allah Yunus arranged in the sequence of its events rather than the order of the Mushaf: from departing in anger to the whale, being cast upon the barren shore, and belief.",
+      "stages": {
+        "stage-1": "Departing in Anger and Boarding the Laden Ship",
+        "stage-2": "The Whale and the Call in the Depths of Darkness",
+        "stage-3": "Being Cast Upon the Shore and Sent to a Hundred Thousand",
+        "stage-4": "Mention of Prophet of Allah Yunus Among Other Prophets"
+      }
+    },
+    "yusuf": {
+      "title": "The Story of Prophet of Allah Yusuf in Chronological Order",
+      "subtitle": "14 stages, 113 verses",
+      "intro": "The story of Prophet of Allah Yusuf arranged in the sequence of its events: from his vision and his brothers' plot, to the well, Egypt, and prison, then empowerment and reunion with his father.",
+      "stages": {
+        "stage-1": "Opening of the Surah and Prophet of Allah Yusuf's Vision",
+        "stage-2": "His Brothers' Plot and Casting Him into the Well",
+        "stage-3": "The Well and Being Sold in Egypt",
+        "stage-4": "In the House of Al-Aziz",
+        "stage-5": "The Seduction Attempt and His Proven Innocence",
+        "stage-6": "Prison and Interpreting Dreams",
+        "stage-7": "The King's Dream and His Release from Prison",
+        "stage-8": "Empowerment and Authority Over the Storehouses of the Land",
+        "stage-9": "The First Arrival of His Brothers",
+        "stage-10": "His Brother and the King's Cup",
+        "stage-11": "Prophet of Allah Yaqub's Grief and the Brothers' Return",
+        "stage-12": "The Shirt, the Reunion, and His Supplication",
+        "stage-13": "Conclusion of the Surah and Its Moral Lesson",
+        "stage-14": "Mention of Prophet of Allah Yusuf in Other Surahs"
+      }
+    },
+    "zakariya": {
+      "title": "The Story of Prophet of Allah Zakariya in Chronological Order",
+      "subtitle": "3 stages, 18 verses",
+      "intro": "The story of Prophet of Allah Zakariya arranged in the sequence of its events rather than the order of the Mushaf: from calling upon his Lord to the glad tidings of Prophet of Allah Yahya.",
+      "stages": {
+        "stage-1": "His Guardianship of Maryam and Calling Upon His Lord",
+        "stage-2": "Glad Tidings of Prophet of Allah Yahya and the Sign",
+        "stage-3": "Mention of Prophet of Allah Zakariya Among Other Prophets"
+      }
+    }
+  },
+  "relationships": {
+    "title": "Relationships and Connections Among the Prophets and Messengers",
+    "intro": "The connections between Prophet of Allah Ibrahim, Prophet of Allah Ismail, Prophet of Allah Ishaq, Prophet of Allah Yaqub, and Prophet of Allah Yusuf; Prophet of Allah Musa, Prophet of Allah Harun, and Prophet of Allah Shuayb; Prophet of Allah Dawud and Prophet of Allah Sulayman; Prophet of Allah Zakariya, Prophet of Allah Yahya, and Prophet of Allah Isa; and others, together with the verses that state them. Where a verse does not state a connection explicitly, what Tafsir states is cited and attributed to its source.",
+    "sections": {
+      "rel-sec-1": "Offspring of Prophet of Allah Ibrahim: Fathers and Sons",
+      "rel-sec-2": "From Prophet of Allah Adam to Prophet of Allah Ibrahim",
+      "rel-sec-3": "Prophet of Allah Hud, Prophet of Allah Salih, Prophet of Allah Lut, and Prophet of Allah Shuayb: Successive Nations",
+      "rel-sec-4": "Prophet of Allah Musa, Prophet of Allah Harun, and Those Around Them",
+      "rel-sec-5": "Prophet of Allah Dawud and Prophet of Allah Sulayman",
+      "rel-sec-6": "Prophet of Allah Zakariya, Prophet of Allah Yahya, and Prophet of Allah Isa",
+      "rel-sec-7": "Prophet of Allah Ilyas, Prophet of Allah Al-Yasa, Prophet of Allah Dhul-Kifl, Prophet of Allah Ayyub, and Prophet of Allah Yunus",
+      "rel-sec-8": "Prophet of Allah Muhammad ﷺ and All Other Prophets"
+    },
+    "entries": {
+      "rel-1": {
+        "title": "Prophet of Allah Ismail and Prophet of Allah Ishaq Are Sons of Prophet of Allah Ibrahim",
+        "summary": "Prophet of Allah Ibrahim says in the verse: \"Who has granted me in old age Ismail and Ishaq\"—so they are two sons granted to him in his old age. And the angels gave him glad tidings of Prophet of Allah Ishaq in other verses.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-2": {
+        "title": "Prophet of Allah Yaqub Is the Son of Prophet of Allah Ishaq and Grandson of Prophet of Allah Ibrahim",
+        "summary": "In the angels' glad tidings to the wife of Prophet of Allah Ibrahim: \"So We gave her good tidings of Ishaq, and after Ishaq, Yaqub\"—meaning Prophet of Allah Yaqub follows Prophet of Allah Ishaq in lineage. In the story, Prophet of Allah Yusuf says: \"And I have followed the religion of my fathers, Ibrahim, Ishaq, and Yaqub,\" and his father tells him that Allah will complete His favor upon him \"as He completed it upon your forefathers before, Ibrahim and Ishaq.\" And in Surah Al-Ankabut: \"And We granted him Ishaq and Yaqub and placed in his descendants prophethood and the Scripture.\"",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-3": {
+        "title": "Prophet of Allah Yusuf Is the Son of Prophet of Allah Yaqub",
+        "summary": "The story begins with: \"When Yusuf said to his father\"—seeing the vision and speaking to his father, Prophet of Allah Yaqub. At its conclusion: \"He took his parents to himself.\" Thus he is the son of Prophet of Allah Yaqub and among the descendants of Prophet of Allah Ishaq and Prophet of Allah Ibrahim per the preceding entry.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-4": {
+        "title": "The Offspring of Prophet of Allah Ibrahim Enumerated in Surah Al-An'am",
+        "summary": "After mentioning Prophet of Allah Ibrahim and \"We gave him Ishaq and Yaqub,\" the verse states \"and among his descendants\" and then enumerates: Prophet of Allah Dawud, Prophet of Allah Sulayman, Prophet of Allah Ayyub, Prophet of Allah Yusuf, Prophet of Allah Musa, and Prophet of Allah Harun; then Prophet of Allah Zakariya, Prophet of Allah Yahya, Prophet of Allah Isa, and Prophet of Allah Ilyas; then Prophet of Allah Ismail, Prophet of Allah Al-Yasa, Prophet of Allah Yunus, and Prophet of Allah Lut. The next two entries clarify the place of Prophet of Allah Isa and Prophet of Allah Lut in this list.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-5": {
+        "title": "Prophet of Allah Isa Is Among the Descendants of Prophet of Allah Ibrahim Through His Mother",
+        "summary": "The verse includes Prophet of Allah Isa among the descendants, while Prophet of Allah Isa has no father as the verses explicitly state: \"son of Maryam.\" His descent from Prophet of Allah Ibrahim is therefore through his mother. Ibn Kathir stated this explicitly in his Tafsir: mentioning Prophet of Allah Isa among the descendants indicates that daughters' children are included among a man's descendants.",
+        "basisLabel": "From Tafsir"
+      },
+      "rel-6": {
+        "title": "Prophet of Allah Lut Believed in Prophet of Allah Ibrahim and Was His Contemporary",
+        "summary": "The verse states: \"And Lut believed him,\" so he was among those who believed in him. Other verses state: \"And We delivered him and Lut to the land which We had blessed.\" In Surah Hud, the angels come to Prophet of Allah Ibrahim with glad tidings while on their way to the people of Prophet of Allah Lut.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-7": {
+        "title": "Prophet of Allah Lut Is the Nephew of Prophet of Allah Ibrahim",
+        "summary": "The verses mention belief and contemporaneity, not blood kinship. Kinship is known from Tafsir: Ibn Kathir noted that Prophet of Allah Lut is said to be the son of Prophet of Allah Ibrahim's brother, giving his lineage as \"Lut ibn Haran ibn Azar,\" and remarked in his Tafsir of Surah Al-An'am that he was his nephew and that his inclusion under \"descendants\" was by way of predominance (taghlib). Thus this relationship is not explicitly stated in the verse text.",
+        "basisLabel": "From Tafsir"
+      },
+      "rel-8": {
+        "title": "Prophet of Allah Ismail with Prophet of Allah Ibrahim in Building the Sacred House",
+        "summary": "The verses unite them in the act: \"And when Ibrahim was raising the foundations of the House and Ismail,\" along with Prophet of Allah Ibrahim's supplication for his offspring whom he settled by the Sacred House, followed by praise for the gift of Prophet of Allah Ismail and Prophet of Allah Ishaq.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-9": {
+        "title": "Prophet of Allah Adam, Prophet of Allah Nuh, and Prophet of Allah Ibrahim: Divine Selection",
+        "summary": "The verse brings together Prophet of Allah Adam, Prophet of Allah Nuh, the family of Prophet of Allah Ibrahim, and the family of Imran in divine selection, describing them all as \"descendants, some of them from others.\"",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-10": {
+        "title": "Prophet of Allah Ibrahim Was of the Same Way (Shi'ah) as Prophet of Allah Nuh",
+        "summary": "After mentioning the call of Prophet of Allah Nuh and his deliverance, the verse states: \"And indeed, among his kind (shi'atihi) was Ibrahim.\" Ibn Kathir explained \"shi'atihi\" by citing Ibn Abbas and Mujahid: upon the foundation of his religion, and upon his path and way. The verse states the connection without specifying the time span between them.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-11": {
+        "title": "Prophet of Allah Nuh and Prophet of Allah Ibrahim: Prophethood in Their Offspring",
+        "summary": "The verse states that Prophet of Allah Nuh and Prophet of Allah Ibrahim were sent and that prophethood and the Scripture were placed in their descendants, and the following verse follows up with Prophet of Allah Isa, son of Maryam.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-12": {
+        "title": "Prophet of Allah Idris: Among the Descendants of Prophet of Allah Adam and Those Carried with Prophet of Allah Nuh",
+        "summary": "The verses mention Prophet of Allah Idris and then state regarding the named prophets that they were \"from the descendants of Adam and of those We carried with Nuh, and of the descendants of Ibrahim and Israel.\" Ibn Kathir reported from As-Suddi and Ibn Jarir that \"from the descendants of Adam\" refers to Prophet of Allah Idris, noting that the stronger view is that he was in the direct ancestral line of Prophet of Allah Nuh (his forefather), while another view holds he was among the prophets of the Children of Israel. The verses do not specify this.",
+        "basisLabel": "From Tafsir"
+      },
+      "rel-13": {
+        "title": "Prophet of Allah Hud After the People of Prophet of Allah Nuh",
+        "summary": "Prophet of Allah Hud says to his people: \"Remember when He made you successors after the people of Nuh\"—so they were successors to the people of Prophet of Allah Nuh.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-14": {
+        "title": "Prophet of Allah Salih After 'Ad",
+        "summary": "Prophet of Allah Salih says to his people: \"Remember when He made you successors after 'Ad\"—so Thamud came after 'Ad.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-15": {
+        "title": "Prophet of Allah Shuayb and the People of Prophet of Allah Lut",
+        "summary": "In Prophet of Allah Shuayb's address to his people: \"And the people of Lut are not far from you.\" Ibn Kathir mentioned both interpretations of its meaning: not far in time, or not far in place.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-16": {
+        "title": "The Sequence of Nations in the Verses",
+        "summary": "The verses list the rejecting nations in nearly the same sequence: the people of Prophet of Allah Nuh, then 'Ad, then Thamud, adding in one passage the people of Prophet of Allah Ibrahim, the people of Prophet of Allah Lut, and the inhabitants of Madyan (the people of Prophet of Allah Shuayb), and concluding with the rejection of Prophet of Allah Musa.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-17": {
+        "title": "Prophet of Allah Harun Is the Brother and Helper of Prophet of Allah Musa",
+        "summary": "Prophet of Allah Musa asks his Lord for a helper from his family: \"Harun, my brother,\" and the verses state: \"And We gave him out of Our mercy his brother Harun as a prophet.\" Thus they are brothers and both prophets.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-18": {
+        "title": "Their Joint Mission to Pharaoh",
+        "summary": "Prophet of Allah Musa and his brother are commanded to go to Pharaoh and speak gently, and together they tell him: \"Indeed, we are messengers of your Lord.\" The verses also describe their mission: \"Then We sent after them Musa and Harun.\"",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-19": {
+        "title": "Prophet of Allah Harun as Deputy of Prophet of Allah Musa Among His People",
+        "summary": "At the appointed time on the mountain: \"And Musa said to his brother Harun, 'Take my place among my people.'\"",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-20": {
+        "title": "Prophet of Allah Musa and Prophet of Allah Shuayb: The Elder Man in Madyan",
+        "summary": "The verses state that Prophet of Allah Musa arrived in Madyan and turned to an elderly man who married him to one of his two daughters, without naming the elder man. Elsewhere, the verses state that Prophet of Allah Shuayb was sent \"to Madyan.\" Identifying the elder man as Prophet of Allah Shuayb comes from Tafsir: Ibn Kathir stated that this is the well-known view among many scholars and was stated by Al-Hasan al-Basri and others, while noting that exegetes differed on identifying him. Therefore, this compilation leaves it open rather than asserting it.",
+        "basisLabel": "From Tafsir"
+      },
+      "rel-21": {
+        "title": "Prophet of Allah Yusuf Before Prophet of Allah Musa",
+        "summary": "Spoken by the believing man from the family of Pharaoh: \"And Yusuf had already come to you before with clear proofs\"—so Prophet of Allah Yusuf came to the people of Egypt before Prophet of Allah Musa.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-22": {
+        "title": "The Scriptures of Prophet of Allah Ibrahim and Prophet of Allah Musa",
+        "summary": "The verses pair the scriptures of Prophet of Allah Musa and the scriptures of Prophet of Allah Ibrahim, describing Prophet of Allah Ibrahim as the one who fulfilled his obligations.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-23": {
+        "title": "Prophet of Allah Yaqub Is Israel, and Prophet of Allah Musa Is from the Children of Israel",
+        "summary": "The verses state that Israel forbade certain food for himself, mention Prophet of Allah Ibrahim and \"Israel\" in the line of prophets, and recount that Prophet of Allah Musa asked Pharaoh to send the Children of Israel with him. That Israel is Prophet of Allah Yaqub comes from Tafsir: Ibn Kathir narrated from Ibn Abbas: \"Israel was Yaqub.\"",
+        "basisLabel": "From Tafsir"
+      },
+      "rel-24": {
+        "title": "Prophet of Allah Sulayman Is the Son and Heir of Prophet of Allah Dawud",
+        "summary": "The verses state: \"And We gave to Dawud Sulayman\" and \"And Sulayman inherited Dawud.\" Ibn Kathir explained this inheritance as the inheritance of kingship and prophethood, not wealth.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-25": {
+        "title": "Their Shared Judgment",
+        "summary": "The verses bring them together in judging the case of the field: \"And Dawud and Sulayman, when they judged concerning the field,\" and state of each of them: \"We gave judgment and knowledge.\"",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-26": {
+        "title": "Prophet of Allah Dawud After Prophet of Allah Musa Among the Children of Israel",
+        "summary": "The first verse mentions the assembly of the Children of Israel \"after Musa\" and their request for a king, and the second mentions that Prophet of Allah Dawud slew Jalut and Allah granted him kingship and wisdom. Thus the verses place Prophet of Allah Dawud among the Children of Israel after Prophet of Allah Musa without specifying the interval.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-27": {
+        "title": "Prophet of Allah Zakariya Becomes Guardian of Maryam",
+        "summary": "\"And He put her in the care of Zakariya,\" followed by his supplication to his Lord for righteous offspring upon seeing provision with her.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-28": {
+        "title": "Prophet of Allah Yahya Is the Son of Prophet of Allah Zakariya",
+        "summary": "The angels gave Prophet of Allah Zakariya glad tidings of \"a boy whose name will be Yahya,\" and the verses describe Prophet of Allah Yahya as granted to him. Prophet of Allah Zakariya also asks for an heir \"who will inherit me and inherit from the family of Yaqub.\"",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-29": {
+        "title": "Prophet of Allah Yahya and Prophet of Allah Isa: Maternal Cousins",
+        "summary": "The verses state that Prophet of Allah Yahya confirms \"a word from Allah.\" The connection to Prophet of Allah Isa comes from Tafsir: Ibn Kathir stated that \"the word\" refers to Prophet of Allah Isa, son of Maryam, according to a group of the early scholars, that Prophet of Allah Yahya and Prophet of Allah Isa were maternal cousins, and that Prophet of Allah Zakariya was married to Maryam's maternal aunt according to Ibn Ishaq and Ibn Jarir (and it was also said to her sister), citing the hadith: \"There were Yahya and Isa, and they were maternal cousins.\"",
+        "basisLabel": "From Tafsir"
+      },
+      "rel-30": {
+        "title": "Prophet of Allah Isa, Son of Maryam",
+        "summary": "The verses attribute his lineage to his mother: \"The Messiah, Isa, the son of Maryam,\" and the Quran states: \"That is Isa, the son of Maryam—the word of truth.\"",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-31": {
+        "title": "Prophet of Allah Isa After Prophet of Allah Musa, Confirming the Tawrat",
+        "summary": "\"And We sent, following in their footsteps, Isa, the son of Maryam, confirming that which came before him in the Tawrat,\" and in Surah Al-Hadid: \"Then We sent following their footsteps Our messengers and followed them with Isa.\" In Surah Al-Baqarah as well: granting Prophet of Allah Musa the Scripture and granting Prophet of Allah Isa clear proofs.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-32": {
+        "title": "Prophet of Allah Isa Giving Glad Tidings of Prophet of Allah Muhammad ﷺ",
+        "summary": "Prophet of Allah Isa says to the Children of Israel: \"And bringing good tidings of a messenger to come after me, whose name is Ahmad.\" Linking the name to Prophet of Allah Muhammad ﷺ comes from Tafsir: Ibn Kathir stated that Prophet of Allah Isa stood among the Children of Israel giving glad tidings of Prophet of Allah Muhammad ﷺ, who is Ahmad, and cited the hadith of the Prophet's names.",
+        "basisLabel": "From Tafsir"
+      },
+      "rel-33": {
+        "title": "Their Mention in Lists of Prophets",
+        "summary": "Prophet of Allah Al-Yasa, Prophet of Allah Yunus, and Prophet of Allah Ilyas appear in the list of Surah Al-An'am; Prophet of Allah Ismail, Prophet of Allah Al-Yasa, and Prophet of Allah Dhul-Kifl appear in Surah Sad; and Prophet of Allah Ismail, Prophet of Allah Idris, and Prophet of Allah Dhul-Kifl appear in Surah Al-Anbiya'. The verses group them together in mention and describe them with patience and righteousness, without stating kinship between them.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-34": {
+        "title": "Prophet of Allah Ayyub Is Among the Descendants of Prophet of Allah Ibrahim",
+        "summary": "Prophet of Allah Ayyub appears in the list introduced by \"and among his descendants.\" This is the only general lineage connection mentioned for him in the verses.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-35": {
+        "title": "Prophet of Allah Al-Yasa and His Upbringing Under Prophet of Allah Ilyas",
+        "summary": "The verses mention Prophet of Allah Ilyas and Prophet of Allah Al-Yasa in a single list without stating a connection between them. In the Tafsir of the verses of Prophet of Allah Ilyas, Ibn Kathir mentioned that Prophet of Allah Al-Yasa ibn Akhtub was raised under his care. This connection is from Tafsir, not stated in the verses.",
+        "basisLabel": "From Tafsir"
+      },
+      "rel-36": {
+        "title": "One Shared Revelation",
+        "summary": "\"Indeed, We have revealed to you as We revealed to Nuh and the prophets after him,\" and the verse goes on to name Prophet of Allah Ibrahim, Prophet of Allah Ismail, Prophet of Allah Ishaq, Prophet of Allah Yaqub, the Tribes (Al-Asbat), Prophet of Allah Isa, Prophet of Allah Ayyub, Prophet of Allah Yunus, Prophet of Allah Harun, Prophet of Allah Sulayman, and Prophet of Allah Dawud. In Surah Ash-Shura: the religion ordained for Prophet of Allah Nuh is the same revealed to Prophet of Allah Muhammad ﷺ and enjoined upon Prophet of Allah Ibrahim, Prophet of Allah Musa, and Prophet of Allah Isa.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-37": {
+        "title": "The Covenant with the Prophets",
+        "summary": "The verse takes the covenant from the prophets, beginning with Prophet of Allah Muhammad ﷺ: \"From you and from Nuh, Ibrahim, Musa, and Isa, the son of Maryam.\" And in Surah Al Imran, a covenant that they believe in the Messenger confirming what is with them.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-38": {
+        "title": "Belief in All Prophets Without Distinction",
+        "summary": "The believers say: \"We make no distinction between any of His messengers,\" and the verses name Prophet of Allah Ibrahim, Prophet of Allah Ismail, Prophet of Allah Ishaq, Prophet of Allah Yaqub, the Tribes (Al-Asbat), Prophet of Allah Musa, and Prophet of Allah Isa.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-39": {
+        "title": "Following Their Guidance",
+        "summary": "After enumerating the prophets from Prophet of Allah Nuh to Prophet of Allah Lut, the verses say to Prophet of Allah Muhammad ﷺ: \"So from their guidance take an example.\"",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-40": {
+        "title": "The Way (Millah) of Prophet of Allah Ibrahim",
+        "summary": "The verses command Prophet of Allah Muhammad ﷺ to follow the way (millah) of Prophet of Allah Ibrahim, state that the people most worthy of Prophet of Allah Ibrahim are those who followed him and this Prophet, and recount the counsel of Prophet of Allah Ibrahim and Prophet of Allah Yaqub to their sons as well as Prophet of Allah Yaqub's question to his sons.",
+        "basisLabel": "Stated in the Verses"
+      },
+      "rel-41": {
+        "title": "Prophet of Allah Muhammad ﷺ Is from the Offspring of Prophet of Allah Ibrahim",
+        "summary": "In the supplication of Prophet of Allah Ibrahim and Prophet of Allah Ismail: \"And send among them a messenger from themselves.\" In Tafsir: Ibn Kathir stated that what was meant was a messenger from the descendants of Prophet of Allah Ibrahim, and that Allah answered this by appointing Prophet of Allah Muhammad ﷺ as Messenger. Thus this attribution comes from Tafsir rather than the explicit wording of the verse.",
+        "basisLabel": "From Tafsir"
+      },
+      "rel-42": {
+        "title": "Prophet of Allah Muhammad ﷺ Is the Seal of the Prophets and Confirmer of What Came Before",
+        "summary": "The verse describes him as \"the Seal of the Prophets\" and describes the Scripture revealed to him as \"confirming that which was before it of the Scripture,\" and he is the one who says: \"I am not something original among the messengers.\"",
+        "basisLabel": "Stated in the Verses"
+      }
+    }
+  },
+  "legislations": {
+    "title": "Divine Legislations in the Verses by the Prophet to Whom They Were Revealed",
+    "intro": "The rulings, commands, and prohibitions that the verses mention Allah sent with Prophet of Allah Nuh, Prophet of Allah Ibrahim, Prophet of Allah Lut, Prophet of Allah Hud, Prophet of Allah Salih, Prophet of Allah Shuayb, Prophet of Allah Musa, Prophet of Allah Isa, Prophet of Allah Muhammad ﷺ, and others—each prophet in a dedicated section, with verse texts from Quran.com.",
+    "sections": {
+      "leg-sec-1": "Prophet of Allah Adam",
+      "leg-sec-2": "Prophet of Allah Nuh",
+      "leg-sec-3": "Prophet of Allah Hud",
+      "leg-sec-4": "Prophet of Allah Salih",
+      "leg-sec-5": "Prophet of Allah Ibrahim and Prophet of Allah Yaqub",
+      "leg-sec-6": "Prophet of Allah Lut",
+      "leg-sec-7": "Prophet of Allah Ismail",
+      "leg-sec-8": "Prophet of Allah Yusuf",
+      "leg-sec-9": "Prophet of Allah Ayyub",
+      "leg-sec-10": "Prophet of Allah Shuayb",
+      "leg-sec-11": "Prophet of Allah Musa and the Children of Israel: The Tawrat",
+      "leg-sec-12": "Prophet of Allah Dawud",
+      "leg-sec-13": "Prophet of Allah Yahya",
+      "leg-sec-14": "Prophet of Allah Isa",
+      "leg-sec-15": "Prophet of Allah Ilyas",
+      "leg-sec-16": "Prophet of Allah Muhammad ﷺ: The Quran and Its Shariah",
+      "leg-sec-17": "Prophets Without Explicitly Attributed Rulings in the Verses"
+    },
+    "entries": {
+      "leg-1": {
+        "title": "The Prohibition of the Tree",
+        "summary": "The first command and prohibition mentioned in the verses: dwelling in Paradise and eating from it except for the specific tree—\"And do not approach this tree.\" Addressed to Prophet of Allah Adam and his spouse, this was a specific obligation for the two of them rather than legislation for a nation.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-2": {
+        "title": "Worshipping Allah Alone, Taqwa, and Obedience",
+        "summary": "Upon the tongue of Prophet of Allah Nuh: \"Worship Allah, fear Him, and obey me,\" and \"That you not worship except Allah.\"",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-3": {
+        "title": "Seeking Forgiveness (Istighfar)",
+        "summary": "\"Ask forgiveness of your Lord; indeed, He is ever a Perpetual Forgiver,\" and what Allah promises to those who seek forgiveness.",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-4": {
+        "title": "What Allah Enjoined Upon Prophet of Allah Nuh",
+        "summary": "\"He has ordained for you of religion what He enjoined upon Nuh\" and then Prophet of Allah Ibrahim, Prophet of Allah Musa, and Prophet of Allah Isa: to establish the religion and not be divided therein.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-5": {
+        "title": "Worshipping Allah, Seeking Forgiveness, and Repentance",
+        "summary": "\"Worship Allah; you have no deity other than Him,\" and \"Ask forgiveness of your Lord and then repent to Him.\"",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-6": {
+        "title": "Prohibition of Vain Monuments and Tyranny",
+        "summary": "Prophet of Allah Hud reproaches his people for building monuments in vain, constructing strongholds, and striking as tyrants, and commands them to fear Allah and obey.",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-7": {
+        "title": "Worshipping Allah and Not Harming the She-Camel",
+        "summary": "\"Worship Allah; you have no deity other than Him,\" and \"Do not touch her with harm.\" The she-camel was a sign for them.",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-8": {
+        "title": "Apportionment of the Water",
+        "summary": "\"The water is shared between them; each drink is attended\": she had a share of drink and they had a share on an appointed day.",
+        "topicCategory": "Specific Commands & Prohibitions",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-9": {
+        "title": "Purifying the House and Proclaiming the Hajj",
+        "summary": "The command to Prophet of Allah Ibrahim: purifying the House for those who perform Tawaf, those who stand in prayer, and those who bow and prostrate, and \"Proclaim to the people the Hajj.\"",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-10": {
+        "title": "The Counsel of Submission to Allah (Islam)",
+        "summary": "\"And Ibrahim instructed his sons, and so did Yaqub: Indeed, Allah has chosen for you this religion, so do not die except while you are Muslims.\"",
+        "topicCategory": "Family & Inheritance",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-11": {
+        "title": "Prohibition of Immorality and Highway Robbery",
+        "summary": "Prophet of Allah Lut condemns his people for approaching men with desire instead of women and cutting off the highway, reminding them of what their Lord created for them of their spouses.",
+        "topicCategory": "Family & Inheritance",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-12": {
+        "title": "Enjoining Prayer and Zakah Upon His Family",
+        "summary": "\"And he used to enjoin on his people prayer and zakah and was to his Lord pleasing.\"",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-13": {
+        "title": "Abandoning Shirk and Affirming That Judgment Belongs to Allah",
+        "summary": "He tells his two companions in prison that he has left the religion of a people who do not believe in Allah: \"Legislation is not but for Allah. He has commanded that you worship not except Him.\"",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-14": {
+        "title": "The Bundle of Grass to Fulfill His Oath",
+        "summary": "\"And take in your hand a bunch of grass and strike with it and do not break your oath\"—a specific ruling mentioned regarding Prophet of Allah Ayyub.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-15": {
+        "title": "Monotheism and Giving Full Measure and Weight",
+        "summary": "\"Worship Allah; you have no deity other than Him... So give full measure and weight and do not deprive people of their due and do not cause corruption upon the earth.\"",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-16": {
+        "title": "The Scripture Revealed to Him",
+        "summary": "Allah granted Prophet of Allah Musa the Scripture as guidance for the Children of Israel, wrote for him on the Tablets admonition and explanation for all things, and granted Prophet of Allah Musa and Prophet of Allah Harun the Criterion (Al-Furqan).",
+        "topicCategory": "Specific Commands & Prohibitions",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-17": {
+        "title": "The Covenant of the Children of Israel",
+        "summary": "Allah took their covenant: to worship none except Allah; to do good to parents, relatives, orphans, and the needy; to speak kindly to people; to establish prayer; to give zakah; and not to shed one another's blood. And in Surah Al-Ma'idah: establishing prayer, giving zakah, believing in the messengers, supporting them, and lending Allah a goodly loan.",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-18": {
+        "title": "Retaliation (Qisas) in the Tawrat",
+        "summary": "\"And We ordained for them therein a life for a life, an eye for an eye... and for wounds is legal retribution.\" And the verse before it: \"Indeed, We sent down the Tawrat, in which was guidance and light; the prophets judged by it.\"",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-19": {
+        "title": "Sanctity of Human Life",
+        "summary": "\"Because of that, We decreed upon the Children of Israel that whoever kills a soul unless for a soul or for corruption in the land—it is as if he had slain mankind entirely.\"",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-20": {
+        "title": "What Was Forbidden to the Jews",
+        "summary": "Every animal with undivided hoofs and the fat of cattle and sheep were forbidden to the Jews except what was exempted, and good things that had been lawful to them were forbidden due to their wrongdoing—among which was their taking of usury (riba) though they had been forbidden from it.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-21": {
+        "title": "The Cow",
+        "summary": "Prophet of Allah Musa says to his people: \"Indeed, Allah commands you to slaughter a cow,\" and the verses detail the descriptions they asked about.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-22": {
+        "title": "Entering the Town: Prostration and Saying 'Hittah'",
+        "summary": "A command given to them: enter the gate bowing humbly and say 'Hittah' (repentance), and the verse mentions that those who wronged altered the word.",
+        "topicCategory": "Specific Commands & Prohibitions",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-23": {
+        "title": "Judging Between People in Truth",
+        "summary": "\"O Dawud, indeed We have made you a successor upon the earth, so judge between the people in truth and do not follow desire.\"",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-24": {
+        "title": "Making Coats of Mail and Righteous Deeds",
+        "summary": "\"Make full coats of mail and calculate precisely the links, and work righteousness.\"",
+        "topicCategory": "Specific Commands & Prohibitions",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-25": {
+        "title": "Taking the Scripture with Determination",
+        "summary": "\"O Yahya, take the Scripture with determination,\" and the verses describe him as dutiful to his parents.",
+        "topicCategory": "Specific Commands & Prohibitions",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-26": {
+        "title": "Monotheism, Taqwa, and Obedience",
+        "summary": "\"Indeed, Allah is my Lord and your Lord, so worship Him; that is a straight path,\" \"So fear Allah and obey me,\" and in Surah Al-Ma'idah: \"I said not to them except what You commanded me—to worship Allah, my Lord and your Lord.\"",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-27": {
+        "title": "Making Lawful Some of What Was Forbidden to the Children of Israel",
+        "summary": "Upon the tongue of Prophet of Allah Isa: \"And to make lawful for you some of what was forbidden to you.\"",
+        "topicCategory": "Specific Commands & Prohibitions",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-28": {
+        "title": "Prayer, Zakah, and Dutifulness to His Mother",
+        "summary": "\"And He has enjoined upon me prayer and zakah as long as I remain alive, and made me dutiful to my mother.\"",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-29": {
+        "title": "Judging by What Is in the Injil",
+        "summary": "\"And let the People of the Injil judge by what Allah has revealed therein.\" Another verse states that monasticism was something they innovated—\"We did not prescribe it for them\"—so it was not among what was enjoined upon them.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-30": {
+        "title": "Taqwa and Abandoning the Worship of Ba'l",
+        "summary": "\"Will you not fear Allah? Do you call upon Ba'l and leave the best of creators?\"",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-31": {
+        "title": "Prayer (Salah)",
+        "summary": "The prescribed times of prayer, guarding them, the prayer of fear, shortening prayer during travel, and the Friday (Jumu'ah) prayer.",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-32": {
+        "title": "Purification (Taharah)",
+        "summary": "Ablution (wudu), full bath (ghusl), dry ablution (tayammum), and refraining from marital relations during menstruation.",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-33": {
+        "title": "Zakah and Charity",
+        "summary": "The categories eligible to receive charity, collecting zakah from their wealth, spending from good things, and giving the due share on the day of harvest.",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-34": {
+        "title": "Fasting (Sawm)",
+        "summary": "The obligation of fasting Ramadan, the concession for the ill and the traveler, and the rulings of the nights of fasting and spiritual retreat (i'tikaf).",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-35": {
+        "title": "Hajj and Umrah",
+        "summary": "Completing Hajj and Umrah, performing Sa'y between Safa and Marwah, the obligation of Hajj upon those able to make the journey, and the prohibitions of ihram and hunting.",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-36": {
+        "title": "Foods and Drinks",
+        "summary": "Prohibited foods, the lawfulness of good things, game caught by trained hunting animals, the food of the People of the Book, and the prohibition of intoxicants and gambling.",
+        "topicCategory": "Etiquette & Social Regulations",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-37": {
+        "title": "Marriage and Prohibited Degrees of Women",
+        "summary": "Those prohibited by blood relation, marriage affinity, and fosterage; marriage and polygyny conditioned on justice; marriage with polytheists; and the command to marry off the unmarried.",
+        "topicCategory": "Family & Inheritance",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-38": {
+        "title": "Divorce, Waiting Period ('Iddah), and Nursing",
+        "summary": "Rulings of ila' (oath of abstention), divorce, revocation, the waiting period ('iddah), the waiting period of widowhood, nursing, and divorce before consummation.",
+        "topicCategory": "Family & Inheritance",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-39": {
+        "title": "Zihar and Li'an",
+        "summary": "The expiation for zihar, and the rulings for one who accuses his spouse of adultery.",
+        "topicCategory": "Family & Inheritance",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-40": {
+        "title": "Inheritance, Bequests, and Orphans' Property",
+        "summary": "The prescribed shares of children, parents, and spouses, and the rulings of kalalah (collateral inheritance).",
+        "topicCategory": "Family & Inheritance",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-41": {
+        "title": "Financial Transactions",
+        "summary": "Prohibition of usury (riba), recording debts and having witnesses to them, trade by mutual consent, fulfilling contracts, fair measure and weight, and safeguarding orphans' property.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-42": {
+        "title": "Judiciary, Testimony, and Justice",
+        "summary": "Rendering trusts, judging with justice, standing firm for equity and bearing witness for Allah even against oneself, and not letting hatred of a people prevent one from being just.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-43": {
+        "title": "Homicide and Prescribed Penalties (Hudud)",
+        "summary": "Retribution (qisas), rulings on accidental and intentional killing, and the prescribed penalties for highway robbery (hirabah), theft, adultery, and false accusation.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-44": {
+        "title": "Fighting and Peace",
+        "summary": "Fighting in the way of Allah and repelling aggressors while prohibiting transgression, preparing against the enemy, and inclining to peace if they incline to it.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-45": {
+        "title": "Moral Commandments and Etiquette",
+        "summary": "Dutifulness to parents, the rights of relatives, and prohibitions against extravagance, killing children, adultery, unlawful killing, consuming orphans' wealth, breaking covenants, cheating in measure, and arrogance. In Surah Al-Hujurat: reconciling between believers and prohibiting mockery and backbiting. In Surah An-Nur: seeking permission before entering.",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-46": {
+        "title": "Modesty (Hijab) and Lowering the Gaze",
+        "summary": "Lowering the gaze, guarding chastity, concealing adornment, and drawing outer garments (jalabib) over oneself.",
+        "topicCategory": "Worship & Rituals",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-47": {
+        "title": "Oaths, Expiations, and Vows",
+        "summary": "Expiation for deliberate binding oaths and not being held accountable for unintentional oaths.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-49": {
+        "title": "Fulfilling Covenants and Contracts and Prohibiting Injustice",
+        "summary": "The command to fulfill contracts and covenants and render trusts, to establish justice and excellence (ihsan), and the prohibition of oppression and breaking oaths after confirming them.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-50": {
+        "title": "Consultation (Shura), Public Order, and Obedience in Righteousness",
+        "summary": "Establishing consultation (shura) in public affairs, referring matters to those in authority and to the Book and the Sunnah, and verifying reports before passing judgment.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-51": {
+        "title": "Emancipation, Manumission Contracts, and Freeing Slaves",
+        "summary": "Legislating the freeing of slaves, granting contracts of emancipation (mukatabah) and giving them from the wealth Allah has granted, and making emancipation an expiation and remedy in cases of accidental killing, zihar, and oaths.",
+        "topicCategory": "Transactions, Judiciary & General Legislation",
+        "basisLabel": "Stated in the Verses"
+      },
+      "leg-48": {
+        "title": "Prophet of Allah Idris, Prophet of Allah Dhul-Kifl, Prophet of Allah Al-Yasa, Prophet of Allah Yunus, Prophet of Allah Zakariya, Prophet of Allah Sulayman, and Prophet of Allah Harun",
+        "summary": "No explicit rulings or legislations attributed specifically to any one of them appear in the verses. Verse 48 of Surah Al-Anbiya' mentions that Prophet of Allah Musa and Prophet of Allah Harun were granted the Criterion (Al-Furqan), which is included in the section of Prophet of Allah Musa. As for Prophet of Allah Sulayman, the verses mention his judgment alongside Prophet of Allah Dawud concerning the field without stating a general ruling. Therefore, separate sections were not created for them so as not to attribute to them what is not in the verses.",
+        "topicCategory": "Scope Note on Verse Compilation",
+        "basisLabel": "Note"
+      }
+    }
+  }
+}

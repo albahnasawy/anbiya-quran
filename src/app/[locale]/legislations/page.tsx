@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getLegislations } from "@/lib/corpus";
+import { localizeLegislationsData } from "@/lib/corpus-i18n";
 import { getMessages, isValidLocale } from "@/lib/i18n";
 import { LegislationsClient } from "@/components/legislations/LegislationsClient";
 
@@ -28,7 +29,7 @@ export default async function LegislationsPage({
   if (!isValidLocale(locale)) notFound();
 
   const messages = getMessages(locale);
-  const data = getLegislations();
+  const data = localizeLegislationsData(getLegislations(), locale);
 
   return <LegislationsClient locale={locale} messages={messages} data={data} />;
 }
