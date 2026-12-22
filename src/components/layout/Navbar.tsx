@@ -70,9 +70,9 @@ export function Navbar({ locale, messages }: NavbarProps) {
     <header className="no-print sticky top-3 z-40 mx-auto w-full max-w-7xl px-3 sm:px-6">
       <LiquidGlassBar radius={22} blur={16} scale={-22}>
         <div className="flex w-full min-w-0 items-center justify-between gap-2 px-3 py-2 sm:px-4 sm:py-2.5">
-          {/* Brand -> returns to Welcome Splash gateway */}
+          {/* Brand -> returns to localized encyclopedia index */}
           <Link
-            href="/"
+            href={`/${locale}`}
             className="flex shrink-0 items-center gap-2 text-[var(--ink)] transition-opacity hover:opacity-85 sm:gap-2.5"
             aria-label={messages.brand.name}
           >

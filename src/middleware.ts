@@ -3,24 +3,6 @@ import { DEFAULT_LOCALE, isValidLocale } from "./lib/i18n";
 
 const PUBLIC_FILE_RE = /\.(?:svg|png|jpg|jpeg|webp|ico|json|js|css|woff2?|webmanifest|txt|xml)$/i;
 
-function pickPreferredLocale(request: NextRequest): string {
-  const cookieLocale = request.cookies.get("NEXT_LOCALE")?.value;
-  if (cookieLocale && isValidLocale(cookieLocale)) {
-    return cookieLocale;
-  }
-  const acceptLang = request.headers.get("accept-language") || "";
-  const candidates = acceptLang
-    .split(",")
-    .map((part) => part.trim().split(";")[0]?.split("-")[0]?.toLowerCase())
-    .filter(Boolean);
-  for (const code of candidates) {
-    if (code && isValidLocale(code)) {
-      return code;
-    }
-  }
-  return DEFAULT_LOCALE;
-}
-
 export function middleware(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
 
@@ -41,10 +23,13 @@ export function middleware(request: NextRequest) {
     if (searchParams.get("welcome") === "1") {
       return NextResponse.next();
     }
-    const targetLocale = pickPreferredLocale(request);
-    const redirectUrl = request.nextUrl.clone();
-    redirectUrl.pathname = `/${targetLocale}`;
-    return NextResponse.redirect(redirectUrl, 302);
+    const cookieLocale = request.cookies.get("NEXT_LOCALE")?.value;
+    if (cookieLocale && isValidLocale(cookieLocale)) {
+      const redirectUrl = request.nextUrl.clone();
+      redirectUrl.pathname = `/${cookieLocale}`;
+      return NextResponse.redirect(redirectUrl, 302);
+    }
+    return NextResponse.next();
   }
 
   const segments = pathname.split("/").filter(Boolean);
