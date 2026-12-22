@@ -44,34 +44,34 @@ export function Footer({ locale, messages }: { locale: Locale; messages: Message
             <h2 className="text-xs font-bold tracking-wide text-[var(--ink)] uppercase">
               {messages.footer.navigationHeading}
             </h2>
-            <ul className="space-y-2 text-xs text-[var(--ink-muted)]">
+            <ul className="space-y-1 text-xs text-[var(--ink-muted)]">
               <li>
-                <Link href={`/${locale}`} className="hover:text-[var(--accent)]">
+                <Link href={`/${locale}`} className="inline-block py-1.5 hover:text-[var(--accent)]">
                   {messages.nav.home}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/relationships`} className="hover:text-[var(--accent)]">
+                <Link href={`/${locale}/relationships`} className="inline-block py-1.5 hover:text-[var(--accent)]">
                   {messages.nav.relationships}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/legislations`} className="hover:text-[var(--accent)]">
+                <Link href={`/${locale}/legislations`} className="inline-block py-1.5 hover:text-[var(--accent)]">
                   {messages.nav.legislations}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/explorer`} className="hover:text-[var(--accent)]">
+                <Link href={`/${locale}/explorer`} className="inline-block py-1.5 hover:text-[var(--accent)]">
                   {messages.nav.explorer}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/compare`} className="hover:text-[var(--accent)]">
+                <Link href={`/${locale}/compare`} className="inline-block py-1.5 hover:text-[var(--accent)]">
                   {messages.nav.compare}
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/library`} className="hover:text-[var(--accent)]">
+                <Link href={`/${locale}/library`} className="inline-block py-1.5 hover:text-[var(--accent)]">
                   {messages.nav.library}
                 </Link>
               </li>
@@ -83,11 +83,11 @@ export function Footer({ locale, messages }: { locale: Locale; messages: Message
             <h2 className="text-xs font-bold tracking-wide text-[var(--ink)] uppercase">
               {messages.footer.legalHeading}
             </h2>
-            <ul className="space-y-2 text-xs text-[var(--ink-muted)]">
+            <ul className="space-y-1 text-xs text-[var(--ink-muted)]">
               <li>
                 <Link
                   href={`/${locale}/about`}
-                  className="inline-flex items-center gap-1.5 hover:text-[var(--accent)]"
+                  className="inline-flex items-center gap-1.5 py-1.5 hover:text-[var(--accent)]"
                 >
                   <BookOpenCheck className="h-3.5 w-3.5 text-[var(--accent)]" />
                   <span>{messages.nav.about}</span>
@@ -96,19 +96,19 @@ export function Footer({ locale, messages }: { locale: Locale; messages: Message
               <li>
                 <Link
                   href={`/${locale}/privacy`}
-                  className="inline-flex items-center gap-1.5 hover:text-[var(--accent)]"
+                  className="inline-flex items-center gap-1.5 py-1.5 hover:text-[var(--accent)]"
                 >
                   <ShieldCheck className="h-3.5 w-3.5 text-[var(--accent)]" />
                   <span>{messages.footer.privacyLink}</span>
                 </Link>
               </li>
               <li>
-                <Link href={`/${locale}/terms`} className="hover:text-[var(--accent)]">
+                <Link href={`/${locale}/terms`} className="inline-block py-1.5 hover:text-[var(--accent)]">
                   {messages.footer.termsLink}
                 </Link>
               </li>
               <li>
-                <Link href="/" className="hover:text-[var(--accent)]">
+                <Link href="/?welcome=1" className="inline-block py-1.5 hover:text-[var(--accent)]">
                   {messages.footer.welcomeLink}
                 </Link>
               </li>

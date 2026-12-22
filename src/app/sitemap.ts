@@ -30,20 +30,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   for (const locale of LOCALES) {
     for (const seg of staticSegments) {
+      const languages = Object.fromEntries(
+        LOCALES.map((loc) => [loc, `${SITE_URL}/${loc}${seg}`])
+      );
+      languages["x-default"] = `${SITE_URL}/ar${seg}`;
       entries.push({
         url: `${SITE_URL}/${locale}${seg}`,
         lastModified: now,
         changeFrequency: "monthly",
         priority: seg === "" ? 0.95 : 0.75,
+        alternates: { languages },
       });
     }
 
     for (const slug of slugs) {
+      const languages = Object.fromEntries(
+        LOCALES.map((loc) => [loc, `${SITE_URL}/${loc}/prophets/${slug}`])
+      );
+      languages["x-default"] = `${SITE_URL}/ar/prophets/${slug}`;
       entries.push({
         url: `${SITE_URL}/${locale}/prophets/${slug}`,
         lastModified: now,
         changeFrequency: "monthly",
         priority: 0.85,
+        alternates: { languages },
       });
     }
   }

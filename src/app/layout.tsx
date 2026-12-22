@@ -58,13 +58,32 @@ const notoUrdu = Noto_Nastaliq_Urdu({
   display: "swap",
 });
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://anbiya-quran.vercel.app";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "الأنبياء في القرآن",
     template: "%s | الأنبياء في القرآن",
   },
   description:
-    "موسوعة تفاعلية هادئة لقصص الأنبياء والرسل الـ 25 بالترتيب الزمني، والعلاقات والأنساب، والتشريعات الإلهية بالرسم العثماني.",
+    "موسوعة تفاعلية موثّقة لقصص الأنبياء والرسل الـ 25 (1,820 آية) بالترتيب الزمني، والعلاقات والأنساب، والتشريعات الإلهية بالرسم العثماني مع التفسير والتلاوة.",
+  openGraph: {
+    type: "website",
+    siteName: "الأنبياء في القرآن",
+    locale: "ar_EG",
+    title: "الأنبياء في القرآن",
+    description:
+      "موسوعة تفاعلية موثّقة لقصص الأنبياء والرسل الـ 25 (1,820 آية) بالترتيب الزمني، والعلاقات والأنساب، والتشريعات الإلهية بالرسم العثماني.",
+    images: [{ url: "/icons/icon-512.png", width: 512, height: 512, alt: "الأنبياء في القرآن" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "الأنبياء في القرآن",
+    description:
+      "موسوعة تفاعلية موثّقة لقصص الأنبياء والرسل الـ 25 بالترتيب الزمني، والعلاقات والأنساب، والتشريعات الإلهية بالرسم العثماني.",
+    images: ["/icons/icon-512.png"],
+  },
   manifest: "/manifest.webmanifest",
   icons: {
     icon: [

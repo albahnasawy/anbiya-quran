@@ -11,10 +11,14 @@ import {
 import { LOCALES, getMessages, isValidLocale } from "@/lib/i18n";
 import { ProphetPageClient } from "@/components/prophet/ProphetPageClient";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   const slugs = getAllProphetSlugs();
   return LOCALES.flatMap((locale) => slugs.map((slug) => ({ locale, slug })));
 }
+
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://anbiya-quran.vercel.app";
 
 export async function generateMetadata({
   params,
@@ -28,10 +32,33 @@ export async function generateMetadata({
   const messages = getMessages(locale);
   const localizedName =
     messages.prophets[slug as keyof typeof messages.prophets] || story.prophetNameAr;
+  const description = `${story.title} — ${story.subtitle}`;
+  const languages = Object.fromEntries(
+    LOCALES.map((loc) => [loc, `${SITE_URL}/${loc}/prophets/${slug}`])
+  );
+  languages["x-default"] = `${SITE_URL}/ar/prophets/${slug}`;
 
   return {
     title: localizedName,
-    description: `${story.title} — ${story.subtitle}`,
+    description,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/prophets/${slug}`,
+      languages,
+    },
+    openGraph: {
+      type: "article",
+      title: `${localizedName} | ${messages.brand.name}`,
+      description,
+      url: `${SITE_URL}/${locale}/prophets/${slug}`,
+      siteName: messages.brand.name,
+      images: [{ url: "/icons/icon-512.png", width: 512, height: 512, alt: localizedName }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${localizedName} | ${messages.brand.name}`,
+      description,
+      images: ["/icons/icon-512.png"],
+    },
   };
 }
 

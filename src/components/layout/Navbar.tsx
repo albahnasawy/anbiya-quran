@@ -124,7 +124,7 @@ export function Navbar({ locale, messages }: NavbarProps) {
             <button
               type="button"
               onClick={() => setSearchOpen(true)}
-              className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl border border-[var(--border)] bg-[var(--surface)]/80 px-2.5 py-1.5 text-xs font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--ink)]"
+              className="inline-flex min-h-[38px] min-w-[38px] shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border border-[var(--border)] bg-[var(--surface)]/80 px-2.5 py-1.5 text-xs font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--ink)] sm:min-h-0 sm:min-w-0"
               aria-label={messages.nav.search}
             >
               <Search className="h-3.5 w-3.5 shrink-0 text-[var(--accent)]" />
@@ -184,7 +184,7 @@ export function Navbar({ locale, messages }: NavbarProps) {
             <button
               type="button"
               onClick={() => setMobileOpen((prev) => !prev)}
-              className="inline-flex rounded-xl border border-[var(--border)] bg-[var(--surface)]/80 p-1.5 text-[var(--ink)] xl:hidden"
+              className="inline-flex min-h-[38px] min-w-[38px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--surface)]/80 p-2 text-[var(--ink)] xl:hidden"
               aria-label="Toggle Menu"
               aria-expanded={mobileOpen}
             >
@@ -228,7 +228,7 @@ export function Navbar({ locale, messages }: NavbarProps) {
                       key={opt.id}
                       type="button"
                       onClick={() => setTheme(opt.id)}
-                      className={`inline-flex items-center gap-1 rounded-lg px-2 py-1 text-xs ${
+                      className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs ${
                         active
                           ? "bg-[var(--accent)] text-[var(--accent-ink)]"
                           : "bg-[var(--surface)] text-[var(--ink-muted)]"

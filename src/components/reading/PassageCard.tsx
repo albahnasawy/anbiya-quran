@@ -114,11 +114,11 @@ export function PassageCard({
           </span>
         </div>
 
-        <div className="no-print flex flex-wrap items-center gap-1.5">
+        <div className="no-print flex flex-wrap items-center gap-2">
           <button
             type="button"
             onClick={handleListen}
-            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-xs font-medium transition-colors ${
+            className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors sm:min-h-0 sm:px-2.5 sm:py-1 ${
               isThisPassageActive && audioSession?.isPlaying
                 ? "border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-ink)]"
                 : "border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
@@ -139,7 +139,7 @@ export function PassageCard({
           <button
             type="button"
             onClick={() => openTafsir(passage, 0)}
-            className="inline-flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 text-xs font-medium text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
+            className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-medium text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)] sm:min-h-0 sm:px-2.5 sm:py-1"
           >
             <BookOpenText className="h-3.5 w-3.5" />
             <span>{messages.tafsir.button}</span>
@@ -150,7 +150,7 @@ export function PassageCard({
               type="button"
               onClick={handleToggleTranslation}
               aria-expanded={translationOpen}
-              className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-xs font-medium transition-colors ${
+              className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors sm:min-h-0 sm:px-2.5 sm:py-1 ${
                 translationOpen
                   ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
                   : "border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--ink)]"
@@ -164,7 +164,7 @@ export function PassageCard({
           <button
             type="button"
             onClick={handleCopy}
-            className="inline-flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 text-xs font-medium text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--ink)]"
+            className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-medium text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--ink)] sm:min-h-0 sm:px-2.5 sm:py-1"
           >
             {copied ? (
               <Check className="h-3.5 w-3.5 text-[var(--accent)]" />
@@ -178,7 +178,7 @@ export function PassageCard({
             type="button"
             onClick={onToggleBookmark}
             aria-pressed={bookmarked}
-            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-xs font-medium transition-colors ${
+            className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors sm:min-h-0 sm:px-2.5 sm:py-1 ${
               bookmarked
                 ? "border-[var(--gold)] bg-[var(--gold-soft)] text-[var(--gold)]"
                 : "border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:border-[var(--gold)]"
@@ -192,7 +192,7 @@ export function PassageCard({
             href={safeExternalUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 text-xs font-medium text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
+            className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-medium text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)] sm:min-h-0 sm:px-2.5 sm:py-1"
           >
             <span>{messages.prophet.openQuranCom}</span>
             <ExternalLink className="h-3 w-3" />

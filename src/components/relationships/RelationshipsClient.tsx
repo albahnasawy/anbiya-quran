@@ -27,6 +27,7 @@ export function RelationshipsClient({
   const [selectedSlug, setSelectedSlug] = useState<string>("");
   const [basisFilter, setBasisFilter] = useState<"all" | "quran" | "tafsir">("all");
   const [query, setQuery] = useState("");
+  const [mapZoom, setMapZoom] = useState(1);
 
   const formatNum = (n: number) => n.toLocaleString("en-US");
 
@@ -213,8 +214,38 @@ export function RelationshipsClient({
             </div>
           </div>
 
+          <div className="mb-2 flex items-center justify-end gap-1.5">
+            <button
+              type="button"
+              onClick={() => setMapZoom((z) => Math.max(0.65, Number((z - 0.15).toFixed(2))))}
+              aria-label="Zoom out"
+              className="inline-flex min-h-[36px] min-w-[36px] items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2.5 text-sm font-bold text-[var(--ink)] hover:border-[var(--accent)]"
+            >
+              −
+            </button>
+            <button
+              type="button"
+              onClick={() => setMapZoom(1)}
+              className="inline-flex min-h-[36px] items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2.5 text-xs font-semibold text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--ink)]"
+            >
+              {Math.round(mapZoom * 100)}%
+            </button>
+            <button
+              type="button"
+              onClick={() => setMapZoom((z) => Math.min(1.8, Number((z + 0.15).toFixed(2))))}
+              aria-label="Zoom in"
+              className="inline-flex min-h-[36px] min-w-[36px] items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2.5 text-sm font-bold text-[var(--ink)] hover:border-[var(--accent)]"
+            >
+              +
+            </button>
+          </div>
+
           <div className="overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-2">
-            <svg viewBox="0 0 900 440" className="min-w-[700px] w-full">
+            <svg
+              viewBox="0 0 900 440"
+              className="w-full origin-top-left transition-all duration-150"
+              style={{ minWidth: `${Math.round(700 * mapZoom)}px` }}
+            >
               {/* Edges */}
               {graph.edges.map((edge) => {
                 if (basisFilter !== "all" && edge.basis !== basisFilter) return null;

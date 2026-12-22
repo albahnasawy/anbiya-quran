@@ -1,4 +1,4 @@
-const CACHE_NAME = "anbiya-quran-v9";
+const CACHE_NAME = "anbiya-quran-v10";
 const PRECACHE_URLS = [
   "/",
   "/ar",
@@ -63,7 +63,7 @@ self.addEventListener("fetch", (event) => {
             }
             return res;
           })
-          .catch(() => cached);
+          .catch(() => cached || Response.error());
         return cached || network;
       })
     );

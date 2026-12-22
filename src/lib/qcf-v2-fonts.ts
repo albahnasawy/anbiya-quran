@@ -31,7 +31,7 @@ export function loadQcfV2PageFont(page: number): Promise<boolean> {
       const face = new FontFace(
         fontName,
         `url('/fonts/qcf-v2/p${page}.woff2') format('woff2')`,
-        { style: "normal", weight: "400", display: "block" }
+        { style: "normal", weight: "400", display: "swap" }
       );
       const loaded = await face.load();
       document.fonts.add(loaded);
@@ -48,7 +48,7 @@ export function loadQcfV2PageFont(page: number): Promise<boolean> {
   return promise;
 }
 
-export function useQcfV2Pages(pages: number[]): boolean {
+export function useQcfV2Pages(pages: number[], enabled = true): boolean {
   const uniqueKey = Array.from(new Set(pages)).sort((a, b) => a - b).join(",");
   const [ready, setReady] = useState<boolean>(() => {
     if (!uniqueKey) return true;
@@ -65,6 +65,9 @@ export function useQcfV2Pages(pages: number[]): boolean {
       setReady(true);
       return;
     }
+    if (!enabled) {
+      return;
+    }
 
     let cancelled = false;
     Promise.all(pageNums.map((p) => loadQcfV2PageFont(p))).then((results) => {
@@ -76,7 +79,7 @@ export function useQcfV2Pages(pages: number[]): boolean {
     return () => {
       cancelled = true;
     };
-  }, [uniqueKey]);
+  }, [uniqueKey, enabled]);
 
   return ready;
 }
