@@ -42,8 +42,9 @@ export function LiquidGlassBar({
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const ua = navigator.userAgent;
     const isChromium = /Chrome\//.test(ua) || /Edg\//.test(ua);
+    const isDesktop = window.innerWidth >= 768;
 
-    if (isChromium && !reduceTransparency && !reduceMotion) {
+    if (isChromium && isDesktop && !reduceTransparency && !reduceMotion) {
       setEnableSvgRefraction(true);
     }
 

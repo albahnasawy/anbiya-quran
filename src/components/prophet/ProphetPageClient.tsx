@@ -8,6 +8,7 @@ import {
   Award,
   BookOpen,
   CheckCircle2,
+  ChevronDown,
   Eye,
   EyeOff,
   GitBranch,
@@ -76,24 +77,14 @@ export function ProphetPageClient({
   const [activeTab, setActiveTab] = useState<TabKey>("story");
   const [activeTrackId, setActiveTrackId] = useState<string>(story.trackId);
   const [mobileTimelineOpen, setMobileTimelineOpen] = useState(false);
+  const [openStageIds, setOpenStageIds] = useState<Set<string>>(() => {
+    const first = story.stages[0]?.id;
+    return first ? new Set([first]) : new Set();
+  });
 
   const isRtl = locale === "ar" || locale === "ur";
   const BackArrow = isRtl ? ArrowRight : ArrowLeft;
   const NextArrow = isRtl ? ArrowLeft : ArrowRight;
-
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const reqTrack = params.get("track");
-    if (
-      reqTrack &&
-      story.companionTracks?.some((t) => t.trackId === reqTrack)
-    ) {
-      setActiveTrackId(reqTrack);
-    }
-    return () => {
-      setReadingMode(false);
-    };
-  }, [story.companionTracks, setReadingMode]);
 
   const activeDoc = useMemo(() => {
     if (activeTrackId === story.trackId) return story;
@@ -112,7 +103,53 @@ export function ProphetPageClient({
     ? Math.round((completedCount / activeDoc.stages.length) * 100)
     : 0;
 
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const reqTrack = params.get("track");
+    if (
+      reqTrack &&
+      story.companionTracks?.some((t) => t.trackId === reqTrack)
+    ) {
+      setActiveTrackId(reqTrack);
+    }
+    const first = activeDoc.stages[0]?.id;
+    const hashId = window.location.hash.replace(/^#/, "");
+    if (hashId) {
+      const matchedStage = activeDoc.stages.find(
+        (s) => s.id === hashId || s.passages.some((p) => p.id === hashId)
+      );
+      if (matchedStage) {
+        setOpenStageIds(new Set([matchedStage.id]));
+      } else if (first) {
+        setOpenStageIds(new Set([first]));
+      }
+    } else if (first) {
+      setOpenStageIds((prev) => (prev.size === 0 ? new Set([first]) : prev));
+    }
+    return () => {
+      setReadingMode(false);
+    };
+  }, [story.companionTracks, activeDoc.stages, setReadingMode]);
+
+  function toggleStageOpen(stageId: string) {
+    setOpenStageIds((prev) => {
+      const next = new Set(prev);
+      if (next.has(stageId)) {
+        next.delete(stageId);
+      } else {
+        next.add(stageId);
+      }
+      return next;
+    });
+  }
+
   function handleSelectStage(stageId: string, stageTitle: string) {
+    setOpenStageIds((prev) => {
+      if (prev.has(stageId)) return prev;
+      const next = new Set(prev);
+      next.add(stageId);
+      return next;
+    });
     setLastRead({
       prophetSlug: prophetMeta.slug,
       prophetNameAr: prophetMeta.nameAr,
@@ -122,10 +159,12 @@ export function ProphetPageClient({
       updatedAt: new Date().toISOString(),
     });
     setMobileTimelineOpen(false);
-    const el = document.getElementById(stageId);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
+    requestAnimationFrame(() => {
+      const el = document.getElementById(stageId);
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
   }
 
   const themeOptions: Array<{ id: ThemeMode; label: string; icon: typeof Sun }> = [
@@ -420,74 +459,168 @@ export function ProphetPageClient({
               </aside>
             )}
 
-            {/* Stages & Passages */}
-            <div className="space-y-8">
+            {/* Stages & Passages (Accordion) */}
+            <div className="space-y-3.5">
+              {/* Expand / Collapse All controls */}
+              <div className="no-print flex flex-wrap items-center justify-between gap-2 pb-1">
+                <p className="text-xs font-medium text-[var(--ink-muted)]">
+                  {locale === "ar"
+                    ? `${openStageIds.size} من ${activeDoc.stages.length} مراحل مفتوحة`
+                    : `${openStageIds.size} of ${activeDoc.stages.length} stages open`}
+                </p>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => setOpenStageIds(new Set(activeDoc.stages.map((s) => s.id)))}
+                    className="inline-flex min-h-[36px] items-center justify-center rounded-xl bg-[var(--accent)] px-3.5 py-1.5 text-xs font-semibold text-[var(--accent-ink)] transition-opacity hover:opacity-90"
+                  >
+                    {locale === "ar" ? "فتح الكل" : "Expand all"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setOpenStageIds(new Set())}
+                    className="inline-flex min-h-[36px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-1.5 text-xs font-semibold text-[var(--ink-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                  >
+                    {locale === "ar" ? "طيّ الكل" : "Collapse all"}
+                  </button>
+                </div>
+              </div>
+
               {activeDoc.stages.map((st) => {
                 const isDone = completedList.includes(st.id);
-                return (
-                  <section key={st.id} id={st.id} className="scroll-mt-24 space-y-4">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--border)] pb-2.5">
-                      <h2 lang="ar" dir="rtl" className="text-xl font-bold text-[var(--ink)]">
-                        <span className="text-[var(--accent)]">
-                          {toArabicIndicDigits(st.order)}.{" "}
-                        </span>
-                        {st.title}
-                      </h2>
+                const isOpen = openStageIds.has(st.id);
+                const verseCount = st.passages.reduce((sum, p) => sum + p.verses.length, 0);
+                const uniqueSurahs = Array.from(new Set(st.passages.map((p) => p.surahName)));
 
-                      <button
-                        type="button"
-                        onClick={() => {
-                          toggleStageCompleted(prophetMeta.slug, st.id);
-                          setLastRead({
-                            prophetSlug: prophetMeta.slug,
-                            prophetNameAr: prophetMeta.nameAr,
-                            trackId: activeDoc.trackId,
-                            stageId: st.id,
-                            stageTitle: st.title,
-                            updatedAt: new Date().toISOString(),
-                          });
-                        }}
-                        className={`no-print inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
-                          isDone
-                            ? "bg-[var(--accent)] text-[var(--accent-ink)]"
-                            : "border border-[var(--border)] bg-[var(--surface)] text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                return (
+                  <section
+                    key={st.id}
+                    id={st.id}
+                    className={`editorial-card scroll-mt-24 overflow-hidden rounded-2xl transition-colors ${
+                      isOpen ? "border-[var(--accent)]" : ""
+                    }`}
+                  >
+                    {/* Green Stage Header Bar */}
+                    <button
+                      type="button"
+                      onClick={() => toggleStageOpen(st.id)}
+                      aria-expanded={isOpen}
+                      className={`flex w-full items-center justify-between gap-3 px-4 py-3.5 text-start transition-colors sm:px-5 sm:py-4 ${
+                        isOpen
+                          ? "border-b border-[var(--border)] bg-[var(--accent-soft)]"
+                          : "hover:bg-[var(--bg-subtle)]/60"
+                      }`}
+                    >
+                      <div className="flex min-w-0 items-center gap-3">
+                        <span
+                          className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl text-xs font-bold transition-colors ${
+                            isOpen
+                              ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                              : "border border-[var(--border)] bg-[var(--bg)] text-[var(--accent)]"
+                          }`}
+                        >
+                          {toArabicIndicDigits(st.order)}
+                        </span>
+                        <div className="min-w-0">
+                          <h2
+                            lang="ar"
+                            dir="rtl"
+                            className="text-base font-bold text-[var(--ink)] sm:text-lg"
+                          >
+                            {st.title}
+                          </h2>
+                          <div className="mt-1 flex flex-wrap items-center gap-1.5 text-[11px] font-medium text-[var(--ink-muted)]">
+                            <span className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5">
+                              {formatNum(verseCount)}{" "}
+                              {locale === "ar" ? "آية" : "verses"}
+                            </span>
+                            {uniqueSurahs.length > 0 && (
+                              <span
+                                lang="ar"
+                                dir="rtl"
+                                className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5"
+                              >
+                                {uniqueSurahs.slice(0, 3).map((s) => `سورة ${s}`).join(" • ")}
+                                {uniqueSurahs.length > 3 ? " …" : ""}
+                              </span>
+                            )}
+                            {isDone && (
+                              <span className="inline-flex items-center gap-1 rounded-full border border-[var(--accent)] bg-[var(--surface)] px-2 py-0.5 font-semibold text-[var(--accent)]">
+                                <CheckCircle2 className="h-3 w-3" />
+                                {messages.prophet.markedRead}
+                              </span>
+                            )}
+                          </div>
+                        </div>
+                      </div>
+
+                      <span
+                        className={`inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--surface)] text-[var(--ink-muted)] transition-transform duration-200 ${
+                          isOpen ? "rotate-180 text-[var(--accent)]" : ""
                         }`}
                       >
-                        <CheckCircle2 className="h-3.5 w-3.5" />
-                        <span>
-                          {isDone ? messages.prophet.markedRead : messages.prophet.markRead}
-                        </span>
-                      </button>
-                    </div>
+                        <ChevronDown className="h-4 w-4" />
+                      </span>
+                    </button>
 
-                    <div className="space-y-4">
-                      {st.passages.map((ps) => {
-                        const bmId = `passage:${ps.id}`;
-                        return (
-                          <PassageCard
-                            key={ps.id}
-                            passage={ps}
-                            locale={locale}
-                            messages={messages}
-                            bookmarked={hydrated && isBookmarked(bmId)}
-                            onToggleBookmark={() =>
-                              toggleBookmark({
-                                id: bmId,
-                                kind: "passage",
-                                title: `${prophetMeta.nameAr} — سورة ${ps.surahName} (${ps.ayahRangeLabel})`,
-                                subtitle: st.title,
-                                href: `/prophets/${prophetMeta.slug}${
-                                  activeDoc.trackId === "explicit-mentions"
-                                    ? "?track=explicit-mentions"
-                                    : ""
-                                }#${ps.id}`,
+                    {/* Stage Body (only mounted when open for instant performance) */}
+                    {isOpen && (
+                      <div className="space-y-4 p-4 sm:p-5">
+                        {st.passages.map((ps) => {
+                          const bmId = `passage:${ps.id}`;
+                          return (
+                            <PassageCard
+                              key={ps.id}
+                              passage={ps}
+                              locale={locale}
+                              messages={messages}
+                              bookmarked={hydrated && isBookmarked(bmId)}
+                              onToggleBookmark={() =>
+                                toggleBookmark({
+                                  id: bmId,
+                                  kind: "passage",
+                                  title: `${prophetMeta.nameAr} — سورة ${ps.surahName} (${ps.ayahRangeLabel})`,
+                                  subtitle: st.title,
+                                  href: `/prophets/${prophetMeta.slug}${
+                                    activeDoc.trackId === "explicit-mentions"
+                                      ? "?track=explicit-mentions"
+                                      : ""
+                                  }#${ps.id}`,
+                                  prophetSlug: prophetMeta.slug,
+                                })
+                              }
+                            />
+                          );
+                        })}
+
+                        <div className="no-print flex items-center justify-end border-t border-dashed border-[var(--border)] pt-3">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              toggleStageCompleted(prophetMeta.slug, st.id);
+                              setLastRead({
                                 prophetSlug: prophetMeta.slug,
-                              })
-                            }
-                          />
-                        );
-                      })}
-                    </div>
+                                prophetNameAr: prophetMeta.nameAr,
+                                trackId: activeDoc.trackId,
+                                stageId: st.id,
+                                stageTitle: st.title,
+                                updatedAt: new Date().toISOString(),
+                              });
+                            }}
+                            className={`inline-flex min-h-[38px] items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-semibold transition-colors ${
+                              isDone
+                                ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                                : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                            }`}
+                          >
+                            <CheckCircle2 className="h-3.5 w-3.5" />
+                            <span>
+                              {isDone ? messages.prophet.markedRead : messages.prophet.markRead}
+                            </span>
+                          </button>
+                        </div>
+                      </div>
+                    )}
                   </section>
                 );
               })}

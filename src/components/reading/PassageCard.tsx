@@ -103,6 +103,7 @@ export function PassageCard({
     <article
       id={passage.id}
       className="editorial-card scroll-mt-24 rounded-2xl p-5 sm:p-6"
+      style={{ contentVisibility: "auto", containIntrinsicSize: "0 240px" }}
     >
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)]/80 pb-3">
         <div lang="ar" dir="rtl" className="flex flex-wrap items-center gap-2">
