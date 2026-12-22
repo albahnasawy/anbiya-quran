@@ -4,7 +4,7 @@ import { DEFAULT_LOCALE, isValidLocale } from "./lib/i18n";
 const PUBLIC_FILE_RE = /\.(?:svg|png|jpg|jpeg|webp|ico|json|js|css|woff2?|webmanifest|txt|xml)$/i;
 
 export function middleware(request: NextRequest) {
-  const { pathname, searchParams } = request.nextUrl;
+  const { pathname } = request.nextUrl;
 
   if (
     pathname.startsWith("/_next") ||
@@ -20,15 +20,6 @@ export function middleware(request: NextRequest) {
   }
 
   if (pathname === "/") {
-    if (searchParams.get("welcome") === "1") {
-      return NextResponse.next();
-    }
-    const cookieLocale = request.cookies.get("NEXT_LOCALE")?.value;
-    if (cookieLocale && isValidLocale(cookieLocale)) {
-      const redirectUrl = request.nextUrl.clone();
-      redirectUrl.pathname = `/${cookieLocale}`;
-      return NextResponse.redirect(redirectUrl, 302);
-    }
     return NextResponse.next();
   }
 
