@@ -404,8 +404,13 @@ export function ProphetPageClient({
                         onClick={() => handleSelectStage(st.id, st.title)}
                         className="flex w-full items-center justify-between gap-2 rounded-xl px-3 py-2 text-start text-xs hover:bg-[var(--bg-subtle)]"
                       >
-                        <span lang="ar" dir="rtl" className="font-medium text-[var(--ink)]">
-                          {toArabicIndicDigits(st.order)}. {st.title}
+                        <span className="flex min-w-0 flex-1 items-start gap-1.5 font-medium text-[var(--ink)]">
+                          <span className="shrink-0 font-bold text-[var(--accent)] tabular-nums">
+                            {toArabicIndicDigits(st.order)}.
+                          </span>
+                          <span className="min-w-0 flex-1 text-start leading-snug">
+                            {st.title}
+                          </span>
                         </span>
                         {done && <CheckCircle2 className="h-4 w-4 shrink-0 text-[var(--accent)]" />}
                       </button>
@@ -439,13 +444,15 @@ export function ProphetPageClient({
                         onClick={() => handleSelectStage(st.id, st.title)}
                         className="flex w-full items-start justify-between gap-2 rounded-xl px-2.5 py-2 text-start text-xs transition-colors hover:bg-[var(--bg-subtle)]"
                       >
-                        <span lang="ar" dir="rtl" className="leading-snug text-[var(--ink)]">
-                          <span className="font-bold text-[var(--accent)]">
-                            {toArabicIndicDigits(st.order)}.{" "}
+                        <span className="flex min-w-0 flex-1 items-start gap-1.5 leading-snug text-[var(--ink)]">
+                          <span className="shrink-0 font-bold text-[var(--accent)] tabular-nums">
+                            {toArabicIndicDigits(st.order)}.
                           </span>
-                          {st.title}
+                          <span className="min-w-0 flex-1 text-start">
+                            {st.title}
+                          </span>
                         </span>
-                        <span className="shrink-0 text-[10px] text-[var(--ink-muted)]">
+                        <span className="shrink-0 pt-0.5 text-[10px] text-[var(--ink-muted)] tabular-nums">
                           {done ? (
                             <CheckCircle2 className="h-4 w-4 text-[var(--accent)]" />
                           ) : (
