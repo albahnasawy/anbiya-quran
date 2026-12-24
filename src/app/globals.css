@@ -119,6 +119,14 @@ body {
   letter-spacing: 0;
 }
 
+/* Keep Arabic UI snippets inside Latin locales crisp with IBM Plex Sans Arabic (matches Arabic weight, leaves Urdu untouched) */
+[lang="en"] [lang="ar"]:not(.quran-text):not(.quran-unicode-layer):not(.font-calligraphy),
+[lang="id"] [lang="ar"]:not(.quran-text):not(.quran-unicode-layer):not(.font-calligraphy),
+[lang="tr"] [lang="ar"]:not(.quran-text):not(.quran-unicode-layer):not(.font-calligraphy),
+[lang="fr"] [lang="ar"]:not(.quran-text):not(.quran-unicode-layer):not(.font-calligraphy) {
+  font-family: var(--font-arabic), var(--font-latin), system-ui, sans-serif;
+}
+
 /* Keep Arabic script inside non-Arabic headings crisp with authentic DG-Kufi */
 [lang="en"] [lang="ar"].font-calligraphy,
 [lang="id"] [lang="ar"].font-calligraphy,
