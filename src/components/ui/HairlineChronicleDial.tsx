@@ -38,9 +38,11 @@ const CHRONICLE_PROPHETS: Array<{ slug: string; nameAr: string }> = [
  */
 export function HairlineChronicleDial({
   locale,
+  prophetNames,
   className = "",
 }: {
   locale: Locale;
+  prophetNames?: Record<string, string>;
   className?: string;
 }) {
   const stageRef = useRef<HTMLDivElement | null>(null);
@@ -163,7 +165,7 @@ export function HairlineChronicleDial({
         href={`/${locale}/prophets/${activeProphet.slug}`}
         className="inline-flex min-h-[32px] items-center rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-1 text-xs font-bold text-[var(--accent)] shadow-sm transition-colors hover:border-[var(--accent)]"
       >
-        {activeProphet.nameAr}
+        {prophetNames?.[activeProphet.slug] || activeProphet.nameAr}
       </Link>
     </div>
   );

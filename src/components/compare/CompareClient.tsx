@@ -4,6 +4,7 @@ import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { Award, Sparkles } from "lucide-react";
 import { toArabicIndicDigits } from "@/lib/arabic-normalize";
+import { SURAH_NAME_EN } from "@/lib/surah-names-en";
 import type { Messages } from "@/lib/i18n";
 import type {
   AnalyticsData,
@@ -263,9 +264,11 @@ export function CompareClient({
               <Link
                 key={s.num}
                 href={`/${locale}/explorer?surah=${s.num}`}
-                className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-semibold text-[var(--ink)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                className="inline-flex min-h-[36px] items-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-semibold text-[var(--ink)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
               >
-                سورة {s.name}
+                {locale === "ar" || locale === "ur"
+                  ? `سورة ${s.name}`
+                  : SURAH_NAME_EN[s.num] || s.name}
               </Link>
             ))}
           </div>

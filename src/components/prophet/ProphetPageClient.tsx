@@ -22,6 +22,7 @@ import {
   SwatchBook,
 } from "lucide-react";
 import { toArabicIndicDigits } from "@/lib/arabic-normalize";
+import { SURAH_NAME_EN } from "@/lib/surah-names-en";
 import type { Messages } from "@/lib/i18n";
 import type {
   LegislationEntry,
@@ -538,11 +539,21 @@ export function ProphetPageClient({
                             </span>
                             {uniqueSurahs.length > 0 && (
                               <span
-                                lang="ar"
-                                dir="rtl"
+                                lang={isRtl ? "ar" : undefined}
+                                dir={isRtl ? "rtl" : undefined}
                                 className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-0.5"
                               >
-                                {uniqueSurahs.slice(0, 3).map((s) => `سورة ${s}`).join(" • ")}
+                                {isRtl
+                                  ? uniqueSurahs.slice(0, 3).map((s) => `سورة ${s}`).join(" • ")
+                                  : Array.from(
+                                      new Set(
+                                        st.passages.map(
+                                          (p) => SURAH_NAME_EN[p.surahNumber] || p.surahName
+                                        )
+                                      )
+                                    )
+                                      .slice(0, 3)
+                                      .join(" • ")}
                                 {uniqueSurahs.length > 3 ? " …" : ""}
                               </span>
                             )}

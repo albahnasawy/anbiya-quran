@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useState, useTransition } from "react";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, BookOpen, ChevronDown, Search, Sparkles } from "lucide-react";
 import { normalizeArabic, toArabicIndicDigits } from "@/lib/arabic-normalize";
+import { SURAH_NAME_EN } from "@/lib/surah-names-en";
 import type { Messages } from "@/lib/i18n";
 import type { Locale, QuranTopicVolume } from "@/types/corpus";
 import { useApp } from "@/components/providers/AppProvider";
@@ -246,15 +247,30 @@ export function TopicVolumeClient({ locale, messages, volume }: TopicVolumeClien
                   }`}
                 >
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-full bg-[var(--gold-soft)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--gold)]">
+                    <span className="rounded-full bg-[var(--gold-soft)] px-2.5 py-0.5 text-xs font-semibold text-[var(--gold)]">
                       {getSecTitle(item.sectionId, item.sectionTitle)}
                     </span>
-                    <span lang="ar" dir="rtl" className="text-sm font-bold text-[var(--ink)]">
-                      سورة {item.passage.surahName}
-                    </span>
-                    <span lang="ar" dir="rtl" className="text-xs font-medium text-[var(--ink-muted)]">
-                      {item.passage.ayahRangeLabel}
-                    </span>
+                    {isRtl ? (
+                      <>
+                        <span lang="ar" dir="rtl" className="text-sm font-bold text-[var(--ink)]">
+                          سورة {item.passage.surahName}
+                        </span>
+                        <span lang="ar" dir="rtl" className="text-xs font-medium text-[var(--ink-muted)]">
+                          {item.passage.ayahRangeLabel}
+                        </span>
+                      </>
+                    ) : (
+                      <>
+                        <span className="text-sm font-bold text-[var(--ink)]">
+                          {SURAH_NAME_EN[item.passage.surahNumber] || item.passage.surahName}
+                        </span>
+                        <span dir="ltr" className="text-xs font-medium text-[var(--ink-muted)] tabular-nums">
+                          {item.passage.ayahStart === item.passage.ayahEnd
+                            ? `${item.passage.surahNumber}:${item.passage.ayahStart}`
+                            : `${item.passage.surahNumber}:${item.passage.ayahStart}–${item.passage.ayahEnd}`}
+                        </span>
+                      </>
+                    )}
                   </div>
                   <ChevronDown
                     className={`h-4 w-4 shrink-0 text-[var(--ink-muted)] transition-transform ${

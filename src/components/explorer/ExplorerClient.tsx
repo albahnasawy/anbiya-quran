@@ -118,7 +118,11 @@ export function ExplorerClient({
             <p className="mt-1 text-sm text-[var(--ink-muted)]">{messages.home.exploreSurahDesc}</p>
           </div>
 
-          <HairlineChronicleDial locale={locale} className="hidden sm:flex" />
+          <HairlineChronicleDial
+            locale={locale}
+            prophetNames={messages.prophets}
+            className="hidden sm:flex"
+          />
 
           <div className="inline-flex rounded-xl border border-[var(--border)] bg-[var(--bg)] p-1">
             <button

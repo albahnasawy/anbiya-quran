@@ -7,6 +7,10 @@ import {
   getMasterIndex,
   getRelationships,
 } from "@/lib/corpus";
+import {
+  localizeLegislationsData,
+  localizeRelationshipsData,
+} from "@/lib/corpus-i18n";
 import { getMessages, isValidLocale } from "@/lib/i18n";
 import { buildPageMetadata } from "@/lib/seo";
 import { CompareClient } from "@/components/compare/CompareClient";
@@ -39,8 +43,8 @@ export default async function ComparePage({
   const messages = getMessages(locale);
   const indexData = getMasterIndex();
   const analytics = getAnalytics();
-  const relationships = getRelationships();
-  const legislations = getLegislations();
+  const relationships = localizeRelationshipsData(getRelationships(), locale);
+  const legislations = localizeLegislationsData(getLegislations(), locale);
 
   return (
     <CompareClient
