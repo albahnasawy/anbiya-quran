@@ -96,14 +96,38 @@ body {
   letter-spacing: 0;
 }
 
+/* Latin locales must use crisp Plus Jakarta Sans, never Arabic DG-Kufi */
+[lang="en"] .font-calligraphy:not([lang="ar"]),
+[lang="id"] .font-calligraphy:not([lang="ar"]),
+[lang="tr"] .font-calligraphy:not([lang="ar"]),
+[lang="fr"] .font-calligraphy:not([lang="ar"]) {
+  font-family: var(--font-latin), system-ui, sans-serif;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+  word-spacing: normal;
+  letter-spacing: -0.02em;
+}
+
 /* Urdu must use authentic Nastaliq (Noto Nastaliq Urdu), never Arabic Kufi */
 [lang="ur"] .font-calligraphy:not([lang="ar"]),
 .font-calligraphy[lang="ur"] {
   font-family: var(--font-urdu), var(--font-naskh), serif;
   font-weight: 700 !important;
-  font-synthesis: auto;
+  font-synthesis: none;
   line-height: 2.15 !important;
   word-spacing: 0.04em;
+  letter-spacing: 0;
+}
+
+/* Keep Arabic script inside non-Arabic headings crisp with authentic DG-Kufi */
+[lang="en"] [lang="ar"].font-calligraphy,
+[lang="id"] [lang="ar"].font-calligraphy,
+[lang="tr"] [lang="ar"].font-calligraphy,
+[lang="fr"] [lang="ar"].font-calligraphy {
+  font-family: var(--font-calligraphy), var(--font-kufi), serif;
+  font-weight: 400 !important;
+  line-height: 1.85 !important;
+  word-spacing: 0.18em;
   letter-spacing: 0;
 }
 

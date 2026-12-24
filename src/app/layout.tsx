@@ -46,7 +46,7 @@ const ibmPlexArabic = IBM_Plex_Sans_Arabic({
 
 const plusJakarta = Plus_Jakarta_Sans({
   weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   variable: "--font-latin",
   display: "swap",
 });
@@ -114,7 +114,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
   return (
     <html lang="ar" dir="rtl" data-theme="paper" className={fontClasses} suppressHydrationWarning>
-      <body className="antialiased selection:bg-[var(--accent-soft)] selection:text-[var(--accent)]">
+      <body className="selection:bg-[var(--accent-soft)] selection:text-[var(--accent)]">
         {children}
       </body>
     </html>

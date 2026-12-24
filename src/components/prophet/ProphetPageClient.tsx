@@ -442,7 +442,7 @@ export function ProphetPageClient({
                         key={st.id}
                         type="button"
                         onClick={() => handleSelectStage(st.id, st.title)}
-                        className="flex w-full items-start justify-between gap-2 rounded-xl px-2.5 py-2 text-start text-xs transition-colors hover:bg-[var(--bg-subtle)]"
+                        className="flex min-h-[36px] w-full items-start justify-between gap-2 rounded-xl px-2.5 py-2 text-start text-[13px] font-medium transition-colors hover:bg-[var(--bg-subtle)]"
                       >
                         <span className="flex min-w-0 flex-1 items-start gap-1.5 leading-snug text-[var(--ink)]">
                           <span className="shrink-0 font-bold text-[var(--accent)] tabular-nums">
@@ -452,7 +452,7 @@ export function ProphetPageClient({
                             {st.title}
                           </span>
                         </span>
-                        <span className="shrink-0 pt-0.5 text-[10px] text-[var(--ink-muted)] tabular-nums">
+                        <span className="shrink-0 pt-0.5 text-xs font-semibold text-[var(--ink-muted)] tabular-nums">
                           {done ? (
                             <CheckCircle2 className="h-4 w-4 text-[var(--accent)]" />
                           ) : (

@@ -17,6 +17,7 @@ import { QcfPassageVerses } from "@/components/reading/QcfVerseText";
 import { toArabicIndicDigits } from "@/lib/arabic-normalize";
 import { fetchPassageTranslations } from "@/lib/quran-api";
 import { isAllowedExternalUrl } from "@/lib/sanitize";
+import { SURAH_NAME_EN } from "@/lib/surah-names-en";
 import type { Messages } from "@/lib/i18n";
 import type { Locale, QuranPassage } from "@/types/corpus";
 
@@ -106,14 +107,31 @@ export function PassageCard({
       style={{ contentVisibility: "auto", containIntrinsicSize: "0 240px" }}
     >
       <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)]/80 pb-3">
-        <div lang="ar" dir="rtl" className="flex flex-wrap items-center gap-2">
-          <span className="rounded-lg bg-[var(--accent-soft)] px-2.5 py-1 text-sm font-bold text-[var(--accent)]">
-            سورة {passage.surahName}
-          </span>
-          <span className="text-sm font-medium text-[var(--ink-muted)]">
-            {passage.ayahRangeLabel}
-          </span>
-        </div>
+        {locale === "ar" || locale === "ur" ? (
+          <div lang="ar" dir="rtl" className="flex flex-wrap items-center gap-2">
+            <span className="rounded-lg bg-[var(--accent-soft)] px-2.5 py-1 text-sm font-bold text-[var(--accent)]">
+              سورة {passage.surahName}
+            </span>
+            <span className="text-sm font-medium text-[var(--ink-muted)]">
+              {passage.ayahRangeLabel}
+            </span>
+          </div>
+        ) : (
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--accent-soft)] px-2.5 py-1 text-sm font-bold text-[var(--accent)]">
+              <span>{SURAH_NAME_EN[passage.surahNumber] || passage.surahName}</span>
+              <span className="opacity-50">·</span>
+              <span lang="ar" dir="rtl" className="font-semibold">
+                {passage.surahName}
+              </span>
+            </span>
+            <span dir="ltr" className="text-sm font-medium text-[var(--ink-muted)] tabular-nums">
+              {passage.ayahStart === passage.ayahEnd
+                ? `${passage.surahNumber}:${passage.ayahStart}`
+                : `${passage.surahNumber}:${passage.ayahStart}–${passage.ayahEnd}`}
+            </span>
+          </div>
+        )}
 
         <div className="no-print flex flex-wrap items-center gap-2">
           <button

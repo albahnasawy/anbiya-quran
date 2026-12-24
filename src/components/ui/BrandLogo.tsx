@@ -23,6 +23,7 @@ export function BrandLogo({
   className?: string;
 }) {
   const boxClass = SIZE_CLASSES[size];
+  const src = size === "sm" || size === "md" ? "/icons/icon-192.png" : "/icons/icon-512.png";
 
   return (
     <span
@@ -33,7 +34,7 @@ export function BrandLogo({
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src="/icons/icon-512.png"
+        src={src}
         alt=""
         className="h-full w-full object-cover"
         decoding="async"
