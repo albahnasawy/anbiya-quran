@@ -145,6 +145,51 @@ export function ProphetIndexClient({
         </div>
       </section>
 
+      {/* Featured Azkar & Prophets' Duas Reels Spotlight Card */}
+      <Link
+        href={`/${locale}/azkar`}
+        className="editorial-card group flex flex-col items-start justify-between gap-5 overflow-hidden rounded-3xl border-[var(--gold)]/40 bg-gradient-to-l from-[var(--gold-soft)]/50 via-[var(--surface)] to-[var(--accent-soft)]/40 p-5 transition-all hover:-translate-y-0.5 hover:border-[var(--accent)] hover:shadow-md sm:flex-row sm:items-center sm:px-7 sm:py-6"
+      >
+        <div className="flex min-w-0 flex-1 items-center gap-4">
+          <div className="hidden shrink-0 items-center gap-2 sm:flex">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/reels-posters/dua-yunus.webp"
+              alt=""
+              loading="lazy"
+              aria-hidden="true"
+              className="h-24 w-[54px] rounded-xl border border-[var(--gold)]/40 object-cover shadow-sm transition-transform duration-300 group-hover:-rotate-2"
+            />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/reels-posters/dua-musa.webp"
+              alt=""
+              loading="lazy"
+              aria-hidden="true"
+              className="h-24 w-[54px] rounded-xl border border-[var(--gold)]/40 object-cover shadow-sm transition-transform duration-300 group-hover:rotate-2"
+            />
+          </div>
+
+          <div className="min-w-0 space-y-1.5">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--gold)]/35 bg-[var(--gold-soft)] px-2.5 py-0.5 text-xs font-semibold text-[var(--gold)]">
+              <PlayCircle className="h-3.5 w-3.5" />
+              {messages.azkar.socialReadyBadge}
+            </span>
+            <h2 className="text-lg font-bold text-[var(--ink)] group-hover:text-[var(--accent)] sm:text-xl">
+              {messages.azkar.pageTitle}
+            </h2>
+            <p className="max-w-xl text-sm leading-relaxed text-[var(--ink-muted)]">
+              {messages.home.exploreAzkarDesc}
+            </p>
+          </div>
+        </div>
+
+        <span className="inline-flex min-h-[40px] shrink-0 items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-5 py-2.5 text-sm font-semibold text-[var(--accent-ink)] shadow-sm transition-opacity group-hover:opacity-95">
+          <span>{messages.nav.azkar}</span>
+          <ForwardArrow className="h-4 w-4" />
+        </span>
+      </Link>
+
       {/* Continue Reading Banner */}
       {hydrated && state.lastRead && (
         <section className="editorial-card flex flex-col justify-between gap-4 rounded-2xl border-[var(--accent)]/40 bg-[var(--accent-soft)]/50 px-5 py-4 sm:flex-row sm:items-center">
