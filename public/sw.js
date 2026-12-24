@@ -1,4 +1,4 @@
-const CACHE_NAME = "anbiya-quran-v17";
+const CACHE_NAME = "anbiya-quran-v18";
 const PRECACHE_URLS = [
   "/",
   "/ar",

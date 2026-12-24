@@ -209,22 +209,33 @@ export function WelcomeSplash() {
       </main>
 
       {/* Bottom Legal & Scholarly Attribution Bar */}
-      <footer className="mx-auto flex w-full max-w-5xl flex-col gap-2.5 border-t border-[var(--border)]/80 pt-4 text-xs text-[var(--ink-muted)]">
+      <footer className="mx-auto flex w-full max-w-5xl flex-col gap-3 border-t border-[var(--border)] pt-5 text-sm font-medium text-[var(--ink)]/85">
         <div className="flex flex-col items-center justify-between gap-2 sm:flex-row">
-          <p>Quran.com • تفسير ابن كثير • دار الإفتاء المصرية</p>
-          <div className="flex flex-wrap items-center gap-4">
-            <Link href="/ar/about" className="hover:text-[var(--accent)]">
+          <p className="font-semibold text-[var(--ink)]">
+            Quran.com • تفسير ابن كثير • دار الإفتاء المصرية
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+            <Link
+              href="/ar/about"
+              className="inline-flex min-h-[36px] items-center hover:text-[var(--accent)]"
+            >
               عن المنهج / Methodology
             </Link>
-            <Link href="/ar/privacy" className="hover:text-[var(--accent)]">
+            <Link
+              href="/ar/privacy"
+              className="inline-flex min-h-[36px] items-center hover:text-[var(--accent)]"
+            >
               الخصوصية / Privacy
             </Link>
-            <Link href="/ar/terms" className="hover:text-[var(--accent)]">
+            <Link
+              href="/ar/terms"
+              className="inline-flex min-h-[36px] items-center hover:text-[var(--accent)]"
+            >
               الشروط والحقوق / Terms
             </Link>
           </div>
         </div>
-        <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-[11.5px] sm:justify-between">
+        <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-xs font-medium text-[var(--ink)]/85 sm:justify-between sm:text-sm">
           <span lang="ar" dir="rtl">
             فكرة وتصور الإنشاء والتصميم: أحمد البهنساوي — رايت أدفايزور
           </span>
@@ -234,10 +245,10 @@ export function WelcomeSplash() {
             rel="noopener noreferrer"
             lang="en"
             dir="ltr"
-            className="inline-flex items-center gap-1 font-semibold text-[var(--accent)] hover:underline"
+            className="inline-flex min-h-[36px] items-center gap-1 font-semibold text-[var(--accent)] hover:underline"
           >
             <span>Ahmed Al-Bahnasawy — Right Advisor Studio</span>
-            <ExternalLink className="h-3 w-3 shrink-0" />
+            <ExternalLink className="h-3.5 w-3.5 shrink-0" />
           </a>
         </div>
       </footer>
