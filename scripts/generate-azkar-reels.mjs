@@ -6,7 +6,10 @@
  * Usage:
  *   npm run reels:generate
  *   node scripts/generate-azkar-reels.mjs --only=dua-yunus,dua-musa
+ *   node scripts/generate-azkar-reels.mjs --reciter=husary --only=dua-yunus
  *   node scripts/generate-azkar-reels.mjs --out=out/reels
+ *
+ * Reciters: alafasy (default), husary, abdulbasit, minshawi
  */
 
 import fs from "node:fs";
@@ -89,10 +92,18 @@ function loadQcfVerseMap() {
   return map;
 }
 
+const RECITERS_MAP = {
+  alafasy: "Alafasy_128kbps",
+  husary: "Husary_128kbps",
+  abdulbasit: "Abdul_Basit_Murattal_192kbps",
+  minshawi: "Minshawy_Murattal_128kbps",
+};
+
 function parseArgs() {
   const args = process.argv.slice(2);
   let only = null;
   let outDir = path.join(ROOT, "out", "reels");
+  let reciter = "alafasy";
   for (const arg of args) {
     if (arg.startsWith("--only=")) {
       only = new Set(
@@ -104,9 +115,17 @@ function parseArgs() {
       );
     } else if (arg.startsWith("--out=")) {
       outDir = path.resolve(ROOT, arg.slice("--out=".length));
+    } else if (arg.startsWith("--reciter=")) {
+      reciter = arg.slice("--reciter=".length).trim().toLowerCase();
     }
   }
-  return { only, outDir };
+  const reciterFolder = RECITERS_MAP[reciter];
+  if (!reciterFolder) {
+    throw new Error(
+      `Unknown reciter "${reciter}". Choose one of: ${Object.keys(RECITERS_MAP).join(", ")}`
+    );
+  }
+  return { only, outDir, reciter, reciterFolder };
 }
 
 function getThemeColors(theme) {
@@ -426,15 +445,16 @@ function probeDurationSec(filePath) {
   }
 }
 
-async function buildAudio(reel, tmpDir) {
+async function buildAudio(reel, tmpDir, reciterFolder) {
   if (!reel.audioUrls || reel.audioUrls.length === 0) {
     return null;
   }
 
   const partPaths = [];
   for (let i = 0; i < reel.audioUrls.length; i++) {
+    const url = reel.audioUrls[i].replace("/Alafasy_128kbps/", `/${reciterFolder}/`);
     const dest = path.join(tmpDir, `${reel.id}-part-${i}.mp3`);
-    await downloadFile(reel.audioUrls[i], dest);
+    await downloadFile(url, dest);
     partPaths.push(dest);
   }
 
@@ -458,7 +478,8 @@ async function buildAudio(reel, tmpDir) {
 }
 
 async function main() {
-  const { only, outDir } = parseArgs();
+  const { only, outDir, reciter, reciterFolder } = parseArgs();
+  console.log(`Using reciter: ${reciter} (${reciterFolder})`);
   const data = JSON.parse(fs.readFileSync(CORPUS_PATH, "utf8"));
   const fontB64 = fs.readFileSync(FONT_PATH).toString("base64");
   const fontDataUri = `data:font/woff2;base64,${fontB64}`;
@@ -508,7 +529,7 @@ async function main() {
       // Prepare audio track
       let audioPath = null;
       try {
-        audioPath = await buildAudio(reel, tmpDir);
+        audioPath = await buildAudio(reel, tmpDir, reciterFolder);
       } catch (err) {
         console.warn(`\n  [warn] audio failed for ${reel.id}: ${err.message} (using silent track)`);
       }
