@@ -373,6 +373,7 @@ export interface AzkarReelItem {
   theme: "emerald" | "paper" | "night";
   mediaKey: string;
   audioUrls: string[];
+  verseKeys?: string[];
   repeatNoteAr?: string;
   repeatNoteEn?: string;
 }

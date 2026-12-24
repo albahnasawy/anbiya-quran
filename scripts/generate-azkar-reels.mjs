@@ -17,6 +17,58 @@ import { chromium } from "playwright-core";
 const ROOT = process.cwd();
 const CORPUS_PATH = path.join(ROOT, "data", "corpus", "azkar-reels.json");
 const FONT_PATH = path.join(ROOT, "src", "fonts", "UthmanicHafs1Ver18.woff2");
+const QCF_DIR = path.join(ROOT, "public", "fonts", "qcf-v2");
+const PROPHETS_DIR = path.join(ROOT, "data", "corpus", "prophets");
+const TOPICS_PATH = path.join(ROOT, "data", "corpus", "quran-topics.json");
+
+const qcfFontCache = new Map();
+
+function getQcfFontDataUri(page) {
+  if (qcfFontCache.has(page)) return qcfFontCache.get(page);
+  const filePath = path.join(QCF_DIR, `p${page}.woff2`);
+  const b64 = fs.readFileSync(filePath).toString("base64");
+  const uri = `data:font/woff2;base64,${b64}`;
+  qcfFontCache.set(page, uri);
+  return uri;
+}
+
+function loadQcfVerseMap() {
+  const map = new Map();
+  for (const file of fs.readdirSync(PROPHETS_DIR)) {
+    if (!file.endsWith(".json")) continue;
+    const d = JSON.parse(fs.readFileSync(path.join(PROPHETS_DIR, file), "utf8"));
+    for (const s of d.stages || []) {
+      for (const p of s.passages || []) {
+        for (const v of p.verses || []) {
+          if (v.verseKey && v.qcfV2Segments?.length && !map.has(v.verseKey)) {
+            map.set(v.verseKey, {
+              qcfV2Segments: v.qcfV2Segments,
+              qcfV2End: v.qcfV2End || null,
+            });
+          }
+        }
+      }
+    }
+  }
+  if (fs.existsSync(TOPICS_PATH)) {
+    const t = JSON.parse(fs.readFileSync(TOPICS_PATH, "utf8"));
+    for (const vol of t.volumes || []) {
+      for (const s of vol.sections || []) {
+        for (const p of s.passages || []) {
+          for (const v of p.verses || []) {
+            if (v.verseKey && v.qcfV2Segments?.length && !map.has(v.verseKey)) {
+              map.set(v.verseKey, {
+                qcfV2Segments: v.qcfV2Segments,
+                qcfV2End: v.qcfV2End || null,
+              });
+            }
+          }
+        }
+      }
+    }
+  }
+  return map;
+}
 
 function parseArgs() {
   const args = process.argv.slice(2);
@@ -75,11 +127,55 @@ function getThemeColors(theme) {
   };
 }
 
-function buildReelHtml(reel, fontDataUri) {
+function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
   const c = getThemeColors(reel.theme);
   const textLen = reel.textAr.length;
   const fontSizePx =
     textLen > 240 ? 44 : textLen > 160 ? 52 : textLen > 100 ? 60 : 72;
+
+  const useQcf =
+    Array.isArray(reel.verseKeys) &&
+    reel.verseKeys.length > 0 &&
+    reel.verseKeys.every((k) => qcfVerseMap.has(k));
+
+  let extraFontFaces = "";
+  let verseInnerHtml = "";
+
+  if (useQcf) {
+    const pages = new Set();
+    const parts = [];
+    for (const key of reel.verseKeys) {
+      const entry = qcfVerseMap.get(key);
+      for (const seg of entry.qcfV2Segments) {
+        pages.add(seg.page);
+        const glyphs = Array.from(seg.code)
+          .map((g, idx) => (idx > 0 ? `<wbr>${escapeHtml(g)}` : escapeHtml(g)))
+          .join("");
+        parts.push(`<span style="font-family:'qcf-v2-p${seg.page}';">${glyphs}</span>`);
+      }
+      if (entry.qcfV2End) {
+        pages.add(entry.qcfV2End.page);
+        parts.push(
+          `<span class="ayah-end" style="font-family:'qcf-v2-p${entry.qcfV2End.page}';">${escapeHtml(entry.qcfV2End.code)}</span>`
+        );
+      }
+      parts.push("<wbr> ");
+    }
+    extraFontFaces = Array.from(pages)
+      .sort((a, b) => a - b)
+      .map(
+        (page) => `@font-face {
+    font-family: "qcf-v2-p${page}";
+    src: url("${getQcfFontDataUri(page)}") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+  }`
+      )
+      .join("\n  ");
+    verseInnerHtml = parts.join("");
+  } else {
+    verseInnerHtml = escapeHtml(reel.textAr);
+  }
 
   return `<!doctype html>
 <html lang="ar" dir="rtl">
@@ -92,6 +188,7 @@ function buildReelHtml(reel, fontDataUri) {
     font-weight: 400;
     font-style: normal;
   }
+  ${extraFontFaces}
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     width: 1080px;
@@ -170,6 +267,24 @@ function buildReelHtml(reel, fontDataUri) {
     line-height: 2.15;
     color: ${c.ink};
     font-weight: 400;
+    font-synthesis: none;
+  }
+  .verse-qcf {
+    font-size: ${Math.round(fontSizePx * 1.08)}px;
+    line-height: 2.25;
+    word-spacing: 0;
+    letter-spacing: 0;
+    font-synthesis: none;
+  }
+  .ayah-end {
+    color: ${c.gold};
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-inline: 6px;
+    line-height: 1;
+    font-weight: 400;
+    font-synthesis: none;
   }
   .repeat {
     margin-top: 34px;
@@ -223,7 +338,7 @@ function buildReelHtml(reel, fontDataUri) {
   </div>
 
   <div class="center">
-    <p class="verse">${escapeHtml(reel.textAr)}</p>
+    <p class="verse ${useQcf ? "verse-qcf" : ""}">${verseInnerHtml}</p>
     ${reel.repeatNoteAr ? `<div class="repeat">${escapeHtml(reel.repeatNoteAr)}</div>` : ""}
   </div>
 
@@ -324,6 +439,7 @@ async function main() {
   const data = JSON.parse(fs.readFileSync(CORPUS_PATH, "utf8"));
   const fontB64 = fs.readFileSync(FONT_PATH).toString("base64");
   const fontDataUri = `data:font/woff2;base64,${fontB64}`;
+  const qcfVerseMap = loadQcfVerseMap();
 
   const targets = only
     ? data.reels.filter((r) => only.has(r.id))
@@ -349,7 +465,7 @@ async function main() {
   try {
     for (const reel of targets) {
       process.stdout.write(`Generating ${reel.id} ... `);
-      const html = buildReelHtml(reel, fontDataUri);
+      const html = buildReelHtml(reel, fontDataUri, qcfVerseMap);
       await page.setContent(html, { waitUntil: "load" });
       await page.evaluate(() => document.fonts.ready);
 

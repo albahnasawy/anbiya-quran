@@ -18,6 +18,7 @@
       "durationSec": 18,
       "theme": "emerald",
       "mediaKey": "dua-yunus",
+      "verseKeys": ["21:87"],
       "audioUrls": ["https://everyayah.com/data/Alafasy_128kbps/021087.mp3"]
     },
     {
@@ -35,6 +36,7 @@
       "durationSec": 18,
       "theme": "night",
       "mediaKey": "dua-musa",
+      "verseKeys": ["20:25", "20:26", "20:27", "20:28"],
       "audioUrls": [
         "https://everyayah.com/data/Alafasy_128kbps/020025.mp3",
         "https://everyayah.com/data/Alafasy_128kbps/020026.mp3",
@@ -57,6 +59,7 @@
       "durationSec": 14,
       "theme": "paper",
       "mediaKey": "dua-adam",
+      "verseKeys": ["7:23"],
       "audioUrls": ["https://everyayah.com/data/Alafasy_128kbps/007023.mp3"]
     },
     {
@@ -74,6 +77,7 @@
       "durationSec": 16,
       "theme": "emerald",
       "mediaKey": "dua-ibrahim",
+      "verseKeys": ["2:127"],
       "audioUrls": ["https://everyayah.com/data/Alafasy_128kbps/002127.mp3"]
     },
     {
@@ -91,6 +95,7 @@
       "durationSec": 14,
       "theme": "night",
       "mediaKey": "dua-ayyub",
+      "verseKeys": ["21:83"],
       "audioUrls": ["https://everyayah.com/data/Alafasy_128kbps/021083.mp3"]
     },
     {
@@ -108,6 +113,7 @@
       "durationSec": 14,
       "theme": "paper",
       "mediaKey": "dua-zakariya",
+      "verseKeys": ["21:89"],
       "audioUrls": ["https://everyayah.com/data/Alafasy_128kbps/021089.mp3"]
     },
     {
@@ -125,6 +131,7 @@
       "durationSec": 22,
       "theme": "emerald",
       "mediaKey": "dua-yusuf",
+      "verseKeys": ["12:101"],
       "audioUrls": ["https://everyayah.com/data/Alafasy_128kbps/012101.mp3"]
     },
     {
@@ -142,6 +149,7 @@
       "durationSec": 18,
       "theme": "night",
       "mediaKey": "dua-nuh",
+      "verseKeys": ["71:28"],
       "audioUrls": ["https://everyayah.com/data/Alafasy_128kbps/071028.mp3"]
     },
     {
@@ -158,6 +166,7 @@
       "durationSec": 42,
       "theme": "emerald",
       "mediaKey": "ayat-al-kursi",
+      "verseKeys": ["2:255"],
       "audioUrls": ["https://everyayah.com/data/Alafasy_128kbps/002255.mp3"],
       "repeatNoteAr": "مرة واحدة صباحاً ومساءً وعند النوم",
       "repeatNoteEn": "Once in the morning, evening, and before sleep"
@@ -194,6 +203,7 @@
       "durationSec": 12,
       "theme": "night",
       "mediaKey": "surah-al-ikhlas",
+      "verseKeys": ["112:1", "112:2", "112:3", "112:4"],
       "audioUrls": [
         "https://everyayah.com/data/Alafasy_128kbps/112001.mp3",
         "https://everyayah.com/data/Alafasy_128kbps/112002.mp3",
