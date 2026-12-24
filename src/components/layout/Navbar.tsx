@@ -129,7 +129,6 @@ export function Navbar({ locale, messages }: NavbarProps) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  prefetch={false}
                   className={`inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-xl px-2 py-1.5 text-xs font-medium transition-colors ${
                     active
                       ? "bg-[var(--accent)] text-[var(--accent-ink)]"
@@ -277,7 +276,6 @@ export function Navbar({ locale, messages }: NavbarProps) {
                   <Link
                     key={item.href}
                     href={item.href}
-                    prefetch={false}
                     onClick={() => setMobileOpen(false)}
                     className={`flex min-w-0 items-center gap-2 rounded-xl px-2.5 py-2 text-xs font-medium sm:px-3 sm:text-sm ${
                       active
