@@ -14,11 +14,26 @@ import {
   Play,
   PlayCircle,
   Share2,
+  Volume2,
   X,
 } from "lucide-react";
 import type { Messages } from "@/lib/i18n";
 import type { AzkarReelCategory, AzkarReelItem, AzkarReelsData, Locale } from "@/types/corpus";
 import { useApp } from "@/components/providers/AppProvider";
+
+type ReelReciterKey = "alafasy" | "husary" | "abdulbasit" | "minshawi";
+
+const REEL_RECITERS: readonly {
+  key: ReelReciterKey;
+  nameAr: string;
+  nameEn: string;
+  everyAyahFolder: string;
+}[] = [
+  { key: "alafasy", nameAr: "مشاري العفاسي", nameEn: "Mishary Alafasy", everyAyahFolder: "Alafasy_128kbps" },
+  { key: "husary", nameAr: "محمود خليل الحصري", nameEn: "Mahmoud Al-Husary", everyAyahFolder: "Husary_128kbps" },
+  { key: "abdulbasit", nameAr: "عبد الباسط عبد الصمد", nameEn: "Abdul Basit", everyAyahFolder: "Abdul_Basit_Murattal_192kbps" },
+  { key: "minshawi", nameAr: "محمد صديق المنشاوي", nameEn: "Muhammad Al-Minshawi", everyAyahFolder: "Minshawy_Murattal_128kbps" },
+];
 
 interface AzkarReelsClientProps {
   locale: Locale;
@@ -39,6 +54,7 @@ export function AzkarReelsClient({
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [sharingId, setSharingId] = useState<string | null>(null);
   const [downloadingId, setDownloadingId] = useState<string | null>(null);
+  const [selectedReciter, setSelectedReciter] = useState<ReelReciterKey>("alafasy");
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [audioTrackIdx, setAudioTrackIdx] = useState(0);
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -67,7 +83,7 @@ export function AzkarReelsClient({
     [data.reels, category]
   );
 
-  // Clean up audio when modal closes or switches
+  // Clean up audio when modal closes, switches reel, or switches reciter
   useEffect(() => {
     setIsPlayingAudio(false);
     setAudioTrackIdx(0);
@@ -75,7 +91,7 @@ export function AzkarReelsClient({
       audioRef.current.pause();
       audioRef.current.currentTime = 0;
     }
-  }, [selectedReel]);
+  }, [selectedReel, selectedReciter]);
 
   useEffect(() => {
     if (!selectedReel) return;
@@ -99,13 +115,33 @@ export function AzkarReelsClient({
     return `${base}\n\n${reel.hashtags.join(" ")}`;
   }
 
+  function getReelVideoUrl(reel: AzkarReelItem, reciter: ReelReciterKey) {
+    if (reciter === "alafasy" || reel.audioUrls.length === 0) {
+      return `${cdnBaseUrl}/${reel.mediaKey}.mp4`;
+    }
+    return `${cdnBaseUrl}/${reciter}/${reel.mediaKey}.mp4`;
+  }
+
+  function getReelFilename(reel: AzkarReelItem, reciter: ReelReciterKey) {
+    if (reciter === "alafasy" || reel.audioUrls.length === 0) {
+      return `${reel.id}.mp4`;
+    }
+    return `${reel.id}-${reciter}.mp4`;
+  }
+
+  function getAudioUrlForReciter(url: string, reciter: ReelReciterKey) {
+    const folder =
+      REEL_RECITERS.find((r) => r.key === reciter)?.everyAyahFolder ?? "Alafasy_128kbps";
+    return url.replace("Alafasy_128kbps", folder);
+  }
+
   async function fetchReelFile(reel: AzkarReelItem): Promise<File> {
-    const res = await fetch(`${cdnBaseUrl}/${reel.mediaKey}.mp4`);
+    const res = await fetch(getReelVideoUrl(reel, selectedReciter));
     if (!res.ok) {
       throw new Error(`Failed to fetch reel video (${res.status})`);
     }
     const blob = await res.blob();
-    return new File([blob], `${reel.id}.mp4`, { type: "video/mp4" });
+    return new File([blob], getReelFilename(reel, selectedReciter), { type: "video/mp4" });
   }
 
   function triggerBlobDownload(blob: Blob, filename: string) {
@@ -124,9 +160,9 @@ export function AzkarReelsClient({
     setDownloadingId(reel.id);
     try {
       const file = await fetchReelFile(reel);
-      triggerBlobDownload(file, `${reel.id}.mp4`);
+      triggerBlobDownload(file, getReelFilename(reel, selectedReciter));
     } catch {
-      window.open(`${cdnBaseUrl}/${reel.mediaKey}.mp4`, "_blank", "noopener,noreferrer");
+      window.open(getReelVideoUrl(reel, selectedReciter), "_blank", "noopener,noreferrer");
     } finally {
       setDownloadingId(null);
     }
@@ -162,7 +198,7 @@ export function AzkarReelsClient({
         });
         return;
       }
-      triggerBlobDownload(file, `${reel.id}.mp4`);
+      triggerBlobDownload(file, getReelFilename(reel, selectedReciter));
     } catch (err) {
       if (err instanceof DOMException && err.name === "AbortError") {
         return;
@@ -180,7 +216,8 @@ export function AzkarReelsClient({
       audio.pause();
       setIsPlayingAudio(false);
     } else {
-      audio.src = reel.audioUrls[audioTrackIdx] || reel.audioUrls[0];
+      const rawUrl = reel.audioUrls[audioTrackIdx] || reel.audioUrls[0];
+      audio.src = getAudioUrlForReciter(rawUrl, selectedReciter);
       audio
         .play()
         .then(() => setIsPlayingAudio(true))
@@ -194,7 +231,7 @@ export function AzkarReelsClient({
       setAudioTrackIdx(nextIdx);
       const audio = audioRef.current;
       if (audio) {
-        audio.src = reel.audioUrls[nextIdx];
+        audio.src = getAudioUrlForReciter(reel.audioUrls[nextIdx], selectedReciter);
         audio.play().catch(() => setIsPlayingAudio(false));
       }
     } else {
@@ -340,11 +377,12 @@ export function AzkarReelsClient({
             <div className="mx-auto w-full max-w-[320px]">
               {cdnBaseUrl ? (
                 <video
+                  key={`${selectedReel.id}-${selectedReciter}`}
                   controls
                   playsInline
                   preload="none"
                   poster={`${cdnBaseUrl}/${selectedReel.mediaKey}.webp`}
-                  src={`${cdnBaseUrl}/${selectedReel.mediaKey}.mp4`}
+                  src={getReelVideoUrl(selectedReel, selectedReciter)}
                   className="aspect-[9/16] w-full rounded-2xl border border-[var(--border)] bg-black object-cover"
                 />
               ) : (
@@ -392,6 +430,34 @@ export function AzkarReelsClient({
                     {selectedReel.hashtags.join(" ")}
                   </p>
                 </div>
+
+                {selectedReel.audioUrls.length > 0 && (
+                  <div className="space-y-2 rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-3.5">
+                    <div className="flex items-center gap-1.5 text-xs font-semibold text-[var(--ink)]">
+                      <Volume2 className="h-3.5 w-3.5 text-[var(--accent)]" />
+                      <span>{messages.audio.reciterLabel}</span>
+                    </div>
+                    <div className="grid grid-cols-2 gap-1.5">
+                      {REEL_RECITERS.map((r) => {
+                        const active = selectedReciter === r.key;
+                        return (
+                          <button
+                            key={r.key}
+                            type="button"
+                            onClick={() => setSelectedReciter(r.key)}
+                            className={`inline-flex min-h-[36px] items-center justify-center rounded-xl px-2.5 py-1.5 text-xs font-semibold transition-colors ${
+                              active
+                                ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                                : "border border-[var(--border)] bg-[var(--surface)] text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--ink)]"
+                            }`}
+                          >
+                            {isRtl ? r.nameAr : r.nameEn}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
               </div>
 
               <div className="space-y-2.5">
