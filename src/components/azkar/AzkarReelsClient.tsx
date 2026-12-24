@@ -26,37 +26,6 @@ interface AzkarReelsClientProps {
   cdnBaseUrl: string;
 }
 
-function getReelThemeClasses(theme: AzkarReelItem["theme"]) {
-  if (theme === "paper") {
-    return {
-      bg: "bg-[#f6f2eb] text-[#1f2421] border-[#d5c5ab]",
-      bgImg: "/reels-bg/islamic-paper.webp",
-      scrim: "bg-[#f6f2eb]/10",
-      accent: "text-[#0f5132]",
-      gold: "text-[#9a7032]",
-      cardBg: "bg-transparent border-transparent",
-    };
-  }
-  if (theme === "night") {
-    return {
-      bg: "bg-[#0e1513] text-[#efeae0] border-[#d4ae6a]/30",
-      bgImg: "/reels-bg/madinah-night.webp",
-      scrim: "bg-gradient-to-b from-[#061811]/70 via-[#061811]/45 to-[#061811]/75",
-      accent: "text-[#5ac8a3]",
-      gold: "text-[#d9b46e]",
-      cardBg: "bg-[#071812]/50 border-[#d4ae6a]/30 backdrop-blur-[2px]",
-    };
-  }
-  return {
-    bg: "bg-[#0b2f21] text-[#f8f3e8] border-[#d9b46e]/35",
-    bgImg: "/reels-bg/makkah-emerald.webp",
-    scrim: "bg-gradient-to-b from-[#061811]/65 via-[#061811]/40 to-[#061811]/75",
-    accent: "text-[#d9b46e]",
-    gold: "text-[#e5c683]",
-    cardBg: "bg-[#071812]/50 border-[#d9b46e]/30 backdrop-blur-[2px]",
-  };
-}
-
 export function AzkarReelsClient({
   locale,
   messages,
@@ -239,11 +208,12 @@ export function AzkarReelsClient({
         </div>
       </section>
 
-      {/* 9:16 Vertical Reels Grid — ZERO video preloading */}
+      {/* 9:16 Vertical Reels Grid — exact QCF V2 WebP posters, ZERO video preloading */}
       <section className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {filteredReels.map((reel) => {
-          const t = getReelThemeClasses(reel.theme);
-          const posterUrl = cdnBaseUrl ? `${cdnBaseUrl}/${reel.mediaKey}.webp` : null;
+          const posterUrl = cdnBaseUrl
+            ? `${cdnBaseUrl}/${reel.mediaKey}.webp`
+            : `/reels-posters/${reel.mediaKey}.webp`;
 
           return (
             <button
@@ -251,97 +221,41 @@ export function AzkarReelsClient({
               id={reel.id}
               type="button"
               onClick={() => setSelectedReel(reel)}
-              className={`group relative flex aspect-[9/16] w-full flex-col justify-between overflow-hidden rounded-3xl border text-start shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-lg ${
-                !posterUrl && reel.theme === "paper" ? "px-9 py-9" : "p-5"
-              } ${t.bg}`}
+              className="group relative flex aspect-[9/16] w-full flex-col justify-between overflow-hidden rounded-3xl border border-[var(--border)] bg-[#0b2f21] p-4 text-start shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
-              {posterUrl ? (
-                <>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={posterUrl}
-                    alt={getTitle(reel)}
-                    loading="lazy"
-                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-black/30" />
-                </>
-              ) : (
-                <>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={t.bgImg}
-                    alt=""
-                    loading="lazy"
-                    aria-hidden="true"
-                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                  />
-                  <div className={`absolute inset-0 ${t.scrim}`} />
-                </>
-              )}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={posterUrl}
+                alt={getTitle(reel)}
+                loading="lazy"
+                className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+              />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-black/35" />
 
               {/* Top metadata */}
               <div className="relative z-10 flex w-full items-center justify-between gap-2">
-                <span
-                  className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold backdrop-blur-sm ${
-                    posterUrl
-                      ? "border-white/25 bg-black/40 text-white"
-                      : `${t.cardBg} ${t.gold}`
-                  }`}
-                >
+                <span className="rounded-full border border-white/25 bg-black/45 px-2.5 py-0.5 text-[11px] font-semibold text-white backdrop-blur-sm">
                   {categoryLabel(reel.category)}
                 </span>
                 <span
                   dir="ltr"
-                  className={`rounded-full px-2 py-0.5 text-[11px] font-bold tabular-nums ${
-                    posterUrl ? "bg-black/45 text-white" : "bg-black/15"
-                  }`}
+                  className="rounded-full bg-black/50 px-2 py-0.5 text-[11px] font-bold text-white tabular-nums backdrop-blur-sm"
                 >
                   {reel.durationSec}s
                 </span>
               </div>
 
-              {/* Center Arabic snippet (when no poster image yet) */}
-              {!posterUrl && (
-                <div
-                  className={`relative z-10 my-auto rounded-2xl border p-4 text-center ${t.cardBg}`}
-                >
-                  <p
-                    lang="ar"
-                    dir="rtl"
-                    className="line-clamp-5 text-lg leading-loose font-normal"
-                    style={{ fontFamily: "var(--font-quran), 'UthmanicHafs', serif" }}
-                  >
-                    {reel.textAr}
-                  </p>
-                </div>
-              )}
-
               {/* Bottom title & play trigger */}
               <div className="relative z-10 mt-auto flex w-full items-end justify-between gap-3">
                 <div className="min-w-0">
-                  <h2
-                    className={`truncate text-base font-bold ${
-                      posterUrl ? "text-white" : ""
-                    }`}
-                  >
+                  <h2 className="truncate text-base font-bold text-white">
                     {getTitle(reel)}
                   </h2>
-                  <p
-                    className={`mt-0.5 truncate text-xs font-medium ${
-                      posterUrl ? "text-white/80" : "opacity-80"
-                    }`}
-                  >
+                  <p className="mt-0.5 truncate text-xs font-medium text-white/85">
                     {getSource(reel)}
                   </p>
                 </div>
-                <span
-                  className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border transition-transform group-hover:scale-105 ${
-                    posterUrl
-                      ? "border-white/40 bg-white/20 text-white backdrop-blur-sm"
-                      : "border-current/30 bg-black/10"
-                  }`}
-                >
+                <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/40 bg-white/20 text-white backdrop-blur-sm transition-transform group-hover:scale-105">
                   <Play className="h-4 w-4 fill-current" />
                 </span>
               </div>
@@ -384,47 +298,12 @@ export function AzkarReelsClient({
                   className="aspect-[9/16] w-full rounded-2xl border border-[var(--border)] bg-black object-cover"
                 />
               ) : (
-                <div
-                  className={`relative flex aspect-[9/16] w-full flex-col justify-between overflow-hidden rounded-2xl border text-center ${
-                    selectedReel.theme === "paper" ? "px-11 py-12" : "p-6"
-                  } ${
-                    getReelThemeClasses(selectedReel.theme).bg
-                  }`}
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={getReelThemeClasses(selectedReel.theme).bgImg}
-                    alt=""
-                    aria-hidden="true"
-                    className="absolute inset-0 h-full w-full object-cover"
-                  />
-                  <div className={`absolute inset-0 ${getReelThemeClasses(selectedReel.theme).scrim}`} />
-                  <p className={`relative z-10 text-sm font-bold ${getReelThemeClasses(selectedReel.theme).gold}`}>
-                    {selectedReel.titleAr}
-                  </p>
-                  <div
-                    className={`relative z-10 rounded-2xl border p-4 ${
-                      selectedReel.theme === "paper" ? "my-auto" : "mt-6 mb-auto"
-                    } ${
-                      getReelThemeClasses(selectedReel.theme).cardBg
-                    }`}
-                  >
-                    <p
-                      lang="ar"
-                      dir="rtl"
-                      className="text-xl leading-[2.15]"
-                      style={{ fontFamily: "var(--font-quran), 'UthmanicHafs', serif" }}
-                    >
-                      {selectedReel.textAr}
-                    </p>
-                  </div>
-                  <div className="relative z-10 space-y-1">
-                    <p className="text-xs font-semibold opacity-90">{selectedReel.sourceAr}</p>
-                    <p className={`text-[11px] font-bold ${getReelThemeClasses(selectedReel.theme).gold}`}>
-                      الأنبياء في القرآن
-                    </p>
-                  </div>
-                </div>
+                /* eslint-disable-next-line @next/next/no-img-element */
+                <img
+                  src={`/reels-posters/${selectedReel.mediaKey}.webp`}
+                  alt={getTitle(selectedReel)}
+                  className="aspect-[9/16] w-full rounded-2xl border border-[var(--border)] object-cover shadow-sm"
+                />
               )}
             </div>
 
