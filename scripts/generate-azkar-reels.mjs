@@ -18,8 +18,27 @@ const ROOT = process.cwd();
 const CORPUS_PATH = path.join(ROOT, "data", "corpus", "azkar-reels.json");
 const FONT_PATH = path.join(ROOT, "src", "fonts", "UthmanicHafs1Ver18.woff2");
 const QCF_DIR = path.join(ROOT, "public", "fonts", "qcf-v2");
+const BG_DIR = path.join(ROOT, "public", "reels-bg");
 const PROPHETS_DIR = path.join(ROOT, "data", "corpus", "prophets");
 const TOPICS_PATH = path.join(ROOT, "data", "corpus", "quran-topics.json");
+
+const BG_MAP = {
+  emerald: "makkah-emerald.webp",
+  night: "madinah-night.webp",
+  paper: "islamic-paper.webp",
+};
+
+const bgCache = new Map();
+function getBgDataUri(theme) {
+  const file = BG_MAP[theme] || BG_MAP.emerald;
+  if (bgCache.has(file)) return bgCache.get(file);
+  const fullPath = path.join(BG_DIR, file);
+  if (!fs.existsSync(fullPath)) return "";
+  const b64 = fs.readFileSync(fullPath).toString("base64");
+  const uri = `data:image/webp;base64,${b64}`;
+  bgCache.set(file, uri);
+  return uri;
+}
 
 const qcfFontCache = new Map();
 
@@ -129,9 +148,11 @@ function getThemeColors(theme) {
 
 function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
   const c = getThemeColors(reel.theme);
+  const isPaper = reel.theme === "paper";
+  const bgUri = getBgDataUri(reel.theme);
   const textLen = reel.textAr.length;
   const fontSizePx =
-    textLen > 240 ? 44 : textLen > 160 ? 52 : textLen > 100 ? 60 : 72;
+    textLen > 240 ? 44 : textLen > 160 ? 52 : textLen > 100 ? 60 : 70;
 
   const useQcf =
     Array.isArray(reel.verseKeys) &&
@@ -177,6 +198,17 @@ function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
     verseInnerHtml = escapeHtml(reel.textAr);
   }
 
+  const scrimCss = isPaper
+    ? "rgba(246, 242, 235, 0.08)"
+    : "linear-gradient(180deg, rgba(6,24,17,0.72) 0%, rgba(6,24,17,0.58) 46%, rgba(6,24,17,0.22) 72%, rgba(6,24,17,0.72) 100%)";
+
+  const centerLayout = isPaper
+    ? "margin: auto 0; padding: 52px 34px; background: transparent; border: none;"
+    : "margin-top: 70px; margin-bottom: auto; padding: 50px 46px; border-radius: 32px; border: 1.5px solid rgba(217,180,110,0.34); background: rgba(7,24,18,0.46); backdrop-filter: blur(6px);";
+
+  const paddingCss = isPaper ? "180px 128px 180px" : "130px 88px 110px";
+  const textShadowCss = isPaper ? "none" : "0 2px 14px rgba(0, 0, 0, 0.5)";
+
   return `<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
@@ -194,42 +226,34 @@ function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
     width: 1080px;
     height: 1920px;
     overflow: hidden;
-    background: radial-gradient(circle at 50% 24%, ${c.bg} 0%, ${c.bg2} 100%);
+    background: ${bgUri ? `url("${bgUri}") center/cover no-repeat` : `radial-gradient(circle at 50% 24%, ${c.bg} 0%, ${c.bg2} 100%)`};
     color: ${c.ink};
     font-family: system-ui, "Segoe UI", Tahoma, sans-serif;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
-    padding: 150px 96px 190px;
+    padding: ${paddingCss};
     position: relative;
   }
-  .frame-outer {
+  .scrim {
     position: absolute;
-    inset: 48px;
-    border: 2px solid ${c.border};
-    border-radius: 44px;
+    inset: 0;
+    background: ${scrimCss};
     pointer-events: none;
-  }
-  .frame-inner {
-    position: absolute;
-    inset: 64px;
-    border: 1px solid ${c.border};
-    border-radius: 34px;
-    opacity: 0.55;
-    pointer-events: none;
+    z-index: 1;
   }
   .top {
     text-align: center;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 18px;
     z-index: 2;
   }
   .emblem {
-    width: 56px;
-    height: 56px;
+    width: 52px;
+    height: 52px;
     position: relative;
     display: flex;
     align-items: center;
@@ -237,29 +261,26 @@ function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
   }
   .emblem span {
     position: absolute;
-    width: 38px;
-    height: 38px;
+    width: 34px;
+    height: 34px;
     border: 2.5px solid ${c.gold};
     border-radius: 5px;
   }
   .emblem span:last-child {
     transform: rotate(45deg);
-    opacity: 0.78;
+    opacity: 0.8;
   }
   .title {
-    font-size: 42px;
+    font-size: 40px;
     font-weight: 700;
     color: ${c.gold};
-    letter-spacing: 0;
+    text-shadow: ${textShadowCss};
   }
   .center {
     width: 100%;
-    padding: 64px 54px;
-    border-radius: 36px;
-    border: 1.5px solid ${c.border};
-    background: ${c.cardBg};
     text-align: center;
     z-index: 2;
+    ${centerLayout}
   }
   .verse {
     font-family: "UthmanicHafs", "Traditional Arabic", serif;
@@ -268,9 +289,10 @@ function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
     color: ${c.ink};
     font-weight: 400;
     font-synthesis: none;
+    text-shadow: ${textShadowCss};
   }
   .verse-qcf {
-    font-size: ${Math.round(fontSizePx * 1.08)}px;
+    font-size: ${Math.round(fontSizePx * 1.06)}px;
     line-height: 2.25;
     word-spacing: 0;
     letter-spacing: 0;
@@ -287,22 +309,24 @@ function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
     font-synthesis: none;
   }
   .repeat {
-    margin-top: 34px;
+    margin-top: 30px;
     display: inline-block;
     padding: 10px 26px;
     border-radius: 999px;
     border: 1.5px solid ${c.border};
-    font-size: 28px;
+    font-size: 26px;
     color: ${c.gold};
     font-weight: 600;
+    background: ${isPaper ? "rgba(255,255,255,0.55)" : "rgba(6,24,17,0.45)"};
   }
   .bottom {
     text-align: center;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 18px;
+    gap: 14px;
     z-index: 2;
+    text-shadow: ${textShadowCss};
   }
   .source {
     font-size: 32px;
@@ -310,10 +334,10 @@ function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
     font-weight: 600;
   }
   .divider {
-    width: 120px;
+    width: 110px;
     height: 2px;
     background: ${c.gold};
-    opacity: 0.6;
+    opacity: 0.7;
   }
   .brand {
     font-size: 30px;
@@ -324,13 +348,12 @@ function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
     font-size: 22px;
     color: ${c.muted};
     direction: ltr;
-    opacity: 0.85;
+    opacity: 0.9;
   }
 </style>
 </head>
 <body>
-  <div class="frame-outer"></div>
-  <div class="frame-inner"></div>
+  <div class="scrim"></div>
 
   <div class="top">
     <div class="emblem"><span></span><span></span></div>

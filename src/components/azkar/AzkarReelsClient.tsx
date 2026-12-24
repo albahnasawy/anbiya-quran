@@ -29,25 +29,31 @@ interface AzkarReelsClientProps {
 function getReelThemeClasses(theme: AzkarReelItem["theme"]) {
   if (theme === "paper") {
     return {
-      bg: "bg-gradient-to-b from-[#f6f2eb] to-[#ebe2d2] text-[#1f2421] border-[#d5c5ab]",
+      bg: "bg-[#f6f2eb] text-[#1f2421] border-[#d5c5ab]",
+      bgImg: "/reels-bg/islamic-paper.webp",
+      scrim: "bg-[#f6f2eb]/10",
       accent: "text-[#0f5132]",
       gold: "text-[#9a7032]",
-      cardBg: "bg-white/75 border-[#d5c5ab]",
+      cardBg: "bg-transparent border-transparent",
     };
   }
   if (theme === "night") {
     return {
-      bg: "bg-gradient-to-b from-[#0e1513] to-[#16241f] text-[#efeae0] border-[#d4ae6a]/30",
+      bg: "bg-[#0e1513] text-[#efeae0] border-[#d4ae6a]/30",
+      bgImg: "/reels-bg/madinah-night.webp",
+      scrim: "bg-gradient-to-b from-[#061811]/70 via-[#061811]/45 to-[#061811]/75",
       accent: "text-[#5ac8a3]",
       gold: "text-[#d9b46e]",
-      cardBg: "bg-[#16211d]/80 border-[#d4ae6a]/25",
+      cardBg: "bg-[#071812]/50 border-[#d4ae6a]/30 backdrop-blur-[2px]",
     };
   }
   return {
-    bg: "bg-gradient-to-b from-[#0b2f21] to-[#061e14] text-[#f8f3e8] border-[#d9b46e]/35",
+    bg: "bg-[#0b2f21] text-[#f8f3e8] border-[#d9b46e]/35",
+    bgImg: "/reels-bg/makkah-emerald.webp",
+    scrim: "bg-gradient-to-b from-[#061811]/65 via-[#061811]/40 to-[#061811]/75",
     accent: "text-[#d9b46e]",
     gold: "text-[#e5c683]",
-    cardBg: "bg-white/5 border-[#d9b46e]/30",
+    cardBg: "bg-[#071812]/50 border-[#d9b46e]/30 backdrop-blur-[2px]",
   };
 }
 
@@ -258,7 +264,19 @@ export function AzkarReelsClient({
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-black/30" />
                 </>
-              ) : null}
+              ) : (
+                <>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={t.bgImg}
+                    alt=""
+                    loading="lazy"
+                    aria-hidden="true"
+                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
+                  <div className={`absolute inset-0 ${t.scrim}`} />
+                </>
+              )}
 
               {/* Top metadata */}
               <div className="relative z-10 flex w-full items-center justify-between gap-2">
@@ -365,15 +383,23 @@ export function AzkarReelsClient({
                 />
               ) : (
                 <div
-                  className={`flex aspect-[9/16] w-full flex-col justify-between rounded-2xl border p-6 text-center ${
+                  className={`relative flex aspect-[9/16] w-full flex-col justify-between overflow-hidden rounded-2xl border p-6 text-center ${
                     getReelThemeClasses(selectedReel.theme).bg
                   }`}
                 >
-                  <p className={`text-sm font-bold ${getReelThemeClasses(selectedReel.theme).gold}`}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={getReelThemeClasses(selectedReel.theme).bgImg}
+                    alt=""
+                    aria-hidden="true"
+                    className="absolute inset-0 h-full w-full object-cover"
+                  />
+                  <div className={`absolute inset-0 ${getReelThemeClasses(selectedReel.theme).scrim}`} />
+                  <p className={`relative z-10 text-sm font-bold ${getReelThemeClasses(selectedReel.theme).gold}`}>
                     {selectedReel.titleAr}
                   </p>
                   <div
-                    className={`my-auto rounded-2xl border p-4 ${
+                    className={`relative z-10 mt-6 mb-auto rounded-2xl border p-4 ${
                       getReelThemeClasses(selectedReel.theme).cardBg
                     }`}
                   >
@@ -386,8 +412,8 @@ export function AzkarReelsClient({
                       {selectedReel.textAr}
                     </p>
                   </div>
-                  <div className="space-y-1">
-                    <p className="text-xs font-semibold opacity-85">{selectedReel.sourceAr}</p>
+                  <div className="relative z-10 space-y-1">
+                    <p className="text-xs font-semibold opacity-90">{selectedReel.sourceAr}</p>
                     <p className={`text-[11px] font-bold ${getReelThemeClasses(selectedReel.theme).gold}`}>
                       الأنبياء في القرآن
                     </p>
