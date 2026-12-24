@@ -87,13 +87,23 @@ export function ExplorerClient({
     [analytics.prophetsStats, messages.prophets]
   );
 
+  const formatAyahRef = (surahNum: number, label: string) => {
+    if (locale === "ar" || locale === "ur") return label;
+    const nums = label.match(/\d+/g);
+    if (!nums || nums.length === 0) return label;
+    if (nums.length === 1) return `${surahNum}:${nums[0]}`;
+    return `${surahNum}:${nums[0]}–${nums[1]}`;
+  };
+
+  const isArabicLike = locale === "ar" || locale === "ur";
+
   const topSurahsChart = useMemo(
     () =>
       analytics.topSurahsByProphets.slice(0, 12).map((s) => ({
-        name: s.nameAr,
+        name: isArabicLike ? s.nameAr : (s as { nameEn?: string }).nameEn || s.nameAr,
         prophetsCount: s.prophetsCount,
       })),
-    [analytics.topSurahsByProphets]
+    [analytics.topSurahsByProphets, isArabicLike]
   );
 
   return (
@@ -194,7 +204,7 @@ export function ExplorerClient({
                     }`}
                   >
                     <span className="font-semibold">
-                      {formatNum(s.surahNumber)}. {s.nameAr}
+                      {formatNum(s.surahNumber)}. {isArabicLike ? s.nameAr : s.nameEn}
                     </span>
                     <span className="opacity-80">
                       {s.distinctProphetSlugs.length > 0
@@ -289,11 +299,14 @@ export function ExplorerClient({
                             {messages.prophets[app.slug as keyof typeof messages.prophets] ||
                               app.prophetNameAr}
                           </p>
-                          <p lang="ar" dir="rtl" className="mt-1 font-medium text-[var(--ink)]">
+                          <p className="mt-1 font-medium text-[var(--ink)]">
                             {app.stageTitle}
                           </p>
-                          <p lang="ar" dir="rtl" className="mt-0.5 text-[var(--ink-muted)]">
-                            {app.ayahRangeLabel}
+                          <p
+                            dir={isArabicLike ? "rtl" : "ltr"}
+                            className="mt-0.5 text-[var(--ink-muted)] tabular-nums"
+                          >
+                            {formatAyahRef(activeSurah.surahNumber, app.ayahRangeLabel)}
                           </p>
                         </Link>
                       ))}
@@ -315,7 +328,7 @@ export function ExplorerClient({
                       href={`/${locale}/relationships#${r.id}`}
                       className="rounded-xl bg-[var(--accent-soft)] px-3 py-1.5 text-xs font-medium text-[var(--accent)] hover:underline"
                     >
-                      {r.title} ({r.ayahRangeLabel})
+                      {r.title} ({formatAyahRef(activeSurah.surahNumber, r.ayahRangeLabel)})
                     </Link>
                   ))}
                 </div>
