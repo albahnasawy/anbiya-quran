@@ -251,7 +251,9 @@ export function AzkarReelsClient({
               id={reel.id}
               type="button"
               onClick={() => setSelectedReel(reel)}
-              className={`group relative flex aspect-[9/16] w-full flex-col justify-between overflow-hidden rounded-3xl border p-5 text-start shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-lg ${t.bg}`}
+              className={`group relative flex aspect-[9/16] w-full flex-col justify-between overflow-hidden rounded-3xl border text-start shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-lg ${
+                !posterUrl && reel.theme === "paper" ? "px-9 py-9" : "p-5"
+              } ${t.bg}`}
             >
               {posterUrl ? (
                 <>
@@ -383,7 +385,9 @@ export function AzkarReelsClient({
                 />
               ) : (
                 <div
-                  className={`relative flex aspect-[9/16] w-full flex-col justify-between overflow-hidden rounded-2xl border p-6 text-center ${
+                  className={`relative flex aspect-[9/16] w-full flex-col justify-between overflow-hidden rounded-2xl border text-center ${
+                    selectedReel.theme === "paper" ? "px-11 py-12" : "p-6"
+                  } ${
                     getReelThemeClasses(selectedReel.theme).bg
                   }`}
                 >
@@ -399,7 +403,9 @@ export function AzkarReelsClient({
                     {selectedReel.titleAr}
                   </p>
                   <div
-                    className={`relative z-10 mt-6 mb-auto rounded-2xl border p-4 ${
+                    className={`relative z-10 rounded-2xl border p-4 ${
+                      selectedReel.theme === "paper" ? "my-auto" : "mt-6 mb-auto"
+                    } ${
                       getReelThemeClasses(selectedReel.theme).cardBg
                     }`}
                   >
