@@ -17,6 +17,7 @@ import type { Messages } from "@/lib/i18n";
 import type { Locale, MasterIndexData } from "@/types/corpus";
 import { useApp } from "@/components/providers/AppProvider";
 import { InstallPwaControl } from "@/components/pwa/InstallPwaControl";
+import { HairlineFolioRiffle } from "@/components/ui/HairlineFolioRiffle";
 
 interface LibraryClientProps {
   locale: Locale;
@@ -104,6 +105,8 @@ export function LibraryClient({ locale, messages, indexData }: LibraryClientProp
             </h1>
             <p className="mt-1 text-sm text-[var(--ink-muted)]">{messages.about.offlineBody}</p>
           </div>
+
+          <HairlineFolioRiffle className="hidden md:flex" />
 
           <div className="inline-flex flex-wrap rounded-xl border border-[var(--border)] bg-[var(--bg)] p-1">
             {(

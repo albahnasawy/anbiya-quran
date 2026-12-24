@@ -14,6 +14,7 @@ import {
   YAxis,
 } from "recharts";
 import { normalizeArabic, toArabicIndicDigits } from "@/lib/arabic-normalize";
+import { HairlineChronicleDial } from "@/components/ui/HairlineChronicleDial";
 import type { Messages } from "@/lib/i18n";
 import type { AnalyticsData, Locale, SurahIndexItem } from "@/types/corpus";
 
@@ -106,6 +107,8 @@ export function ExplorerClient({
             </h1>
             <p className="mt-1 text-sm text-[var(--ink-muted)]">{messages.home.exploreSurahDesc}</p>
           </div>
+
+          <HairlineChronicleDial locale={locale} className="hidden sm:flex" />
 
           <div className="inline-flex rounded-xl border border-[var(--border)] bg-[var(--bg)] p-1">
             <button

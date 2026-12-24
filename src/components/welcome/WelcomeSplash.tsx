@@ -105,11 +105,19 @@ export function WelcomeSplash() {
         {/* Animated Logo Container with Delicate Orbital Geometry */}
         <div className="relative mb-6 flex items-center justify-center">
           <div
-            className="animate-welcome-orbit pointer-events-none absolute -inset-5 rounded-full border border-dashed border-[var(--gold)]/40"
+            className="animate-welcome-halo pointer-events-none absolute -inset-8 rounded-full"
+            style={{
+              background:
+                "radial-gradient(circle, var(--gold-soft) 0%, var(--accent-soft) 45%, transparent 72%)",
+            }}
             aria-hidden="true"
           />
           <div
-            className="pointer-events-none absolute -inset-2 rounded-[28px] border border-[var(--accent)]/20"
+            className="animate-welcome-orbit pointer-events-none absolute -inset-5 rounded-full border border-dashed border-[var(--gold)]/60"
+            aria-hidden="true"
+          />
+          <div
+            className="pointer-events-none absolute -inset-2 rounded-[28px] border border-[var(--accent)]/30"
             aria-hidden="true"
           />
           <BrandLogo size="hero" animated />
