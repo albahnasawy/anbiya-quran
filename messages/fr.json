@@ -8,13 +8,13 @@
     "home": "Index",
     "relationships": "Lignées",
     "legislations": "Législations",
-    "explorer": "Sourates & Analyses",
+    "explorer": "Sourates",
     "compare": "Comparer",
-    "library": "Ma Bibliothèque",
+    "library": "Bibliothèque",
     "about": "Méthodologie",
     "search": "Rechercher",
     "searchShortcut": "Ctrl+K",
-    "topics": "Thèmes du Coran"
+    "topics": "Thèmes"
   },
   "themes": {
     "label": "Thème",

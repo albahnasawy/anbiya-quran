@@ -119,7 +119,7 @@ export function Navbar({ locale, messages }: NavbarProps) {
 
           {/* Desktop Navigation */}
           <nav
-            className="hidden min-w-0 flex-1 items-center justify-center gap-0.5 xl:flex"
+            className="hidden min-w-0 flex-1 items-center justify-center gap-0.5 overflow-x-auto xl:flex"
             aria-label="Main navigation"
           >
             {navItems.map((item) => {
@@ -135,7 +135,9 @@ export function Navbar({ locale, messages }: NavbarProps) {
                       : "text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)]/70 hover:text-[var(--ink)]"
                   }`}
                 >
-                  <Icon className="hidden h-3.5 w-3.5 shrink-0 2xl:inline" />
+                  {locale !== "fr" && (
+                    <Icon className="hidden h-3.5 w-3.5 shrink-0 2xl:inline" />
+                  )}
                   <span>{item.label}</span>
                 </Link>
               );
