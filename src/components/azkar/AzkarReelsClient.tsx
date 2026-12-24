@@ -233,13 +233,6 @@ export function AzkarReelsClient({
         </div>
       </section>
 
-      {/* Hint when CDN URL is not connected yet */}
-      {!cdnBaseUrl && (
-        <div className="rounded-2xl border border-[var(--gold)]/40 bg-[var(--gold-soft)]/50 px-5 py-3 text-xs font-medium text-[var(--ink)]">
-          {az.noVideoYetHint}
-        </div>
-      )}
-
       {/* 9:16 Vertical Reels Grid — ZERO video preloading */}
       <section className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {filteredReels.map((reel) => {
