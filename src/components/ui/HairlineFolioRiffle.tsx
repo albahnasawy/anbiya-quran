@@ -25,29 +25,11 @@ export function HairlineFolioRiffle({ className = "" }: { className?: string }) 
   const bodyRefs = useRef<Array<SVGPathElement | null>>([]);
   const lineRefs = useRef<Array<SVGLineElement | null>>([]);
   const dotRefs = useRef<Array<SVGCircleElement | null>>([]);
-  const readoutRef = useRef<HTMLSpanElement | null>(null);
   const pointerRef = useRef({ active: false, hover: -1 });
 
   useEffect(() => {
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const springsY: SpringState[] = Array.from({ length: SHEET_COUNT }, () => ({ x: 0, v: 0 }));
     const springsX: SpringState[] = Array.from({ length: SHEET_COUNT }, () => ({ x: 0, v: 0 }));
-
-    function applyRest() {
-      for (let i = 0; i < SHEET_COUNT; i++) {
-        groupRefs.current[i]?.setAttribute("transform", "translate(0, 0)");
-        bodyRefs.current[i]?.setAttribute("stroke", "var(--border)");
-        bodyRefs.current[i]?.setAttribute("stroke-width", "1.35");
-        lineRefs.current[i]?.setAttribute("stroke", "var(--border)");
-        dotRefs.current[i]?.setAttribute("fill", "var(--bg)");
-      }
-      if (readoutRef.current) readoutRef.current.textContent = "rest";
-    }
-
-    if (reducedMotion) {
-      applyRest();
-      return;
-    }
 
     let rafId = 0;
     let last = performance.now();
@@ -83,10 +65,6 @@ export function HairlineFolioRiffle({ className = "" }: { className?: string }) 
         dotRefs.current[i]?.setAttribute("fill", hi ? "var(--gold)" : "var(--bg)");
       }
 
-      if (readoutRef.current) {
-        readoutRef.current.textContent =
-          hoverIdx >= 0 ? `folio ${String(hoverIdx + 1).padStart(2, "0")}` : "rest";
-      }
       rafId = requestAnimationFrame(tick);
     };
 
@@ -159,14 +137,6 @@ export function HairlineFolioRiffle({ className = "" }: { className?: string }) 
           );
         })}
       </svg>
-
-      <span
-        ref={readoutRef}
-        dir="ltr"
-        className="pointer-events-none absolute bottom-1 end-2 rounded-lg border border-[var(--border)] bg-[var(--surface)]/95 px-2 py-0.5 font-mono text-[10px] font-bold text-[var(--accent)] shadow-sm"
-      >
-        rest
-      </span>
     </div>
   );
 }

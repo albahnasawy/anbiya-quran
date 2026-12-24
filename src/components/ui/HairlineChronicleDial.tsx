@@ -49,8 +49,6 @@ export function HairlineChronicleDial({
   const [activeProphet, setActiveProphet] = useState(CHRONICLE_PROPHETS[0]);
 
   useEffect(() => {
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
     function layout(angle: number) {
       let topIdx = 0;
       let minY = 999;
@@ -83,7 +81,6 @@ export function HairlineChronicleDial({
     }
 
     layout(0);
-    if (reducedMotion) return;
 
     let rafId = 0;
     let last = performance.now();

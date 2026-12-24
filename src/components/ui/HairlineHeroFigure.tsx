@@ -14,8 +14,6 @@ function stepSpring(s: SpringState, target: number, k: number, d: number, dt: nu
   return s.x;
 }
 
-const LAYER_LABELS = ["السور", "المراحل", "الآيات", "النجمة"];
-
 /**
  * Hairline Idea 2 — Layered Mushaf.
  * Real spring-physics isometric planes representing surahs, stages, verses, and the Rub el Hizb emblem.
@@ -25,11 +23,9 @@ export function HairlineHeroFigure() {
   const stageRef = useRef<HTMLDivElement | null>(null);
   const layerRefs = useRef<Array<SVGGElement | null>>([null, null, null, null]);
   const mainStrokeRefs = useRef<Array<SVGElement | null>>([null, null, null, null]);
-  const readoutRef = useRef<HTMLSpanElement | null>(null);
   const pointerRef = useRef({ active: false, gapTarget: 16, pick: -1 });
 
   useEffect(() => {
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const gapSpring: SpringState = { x: 16, v: 0 };
     const baseStrokes = ["var(--border)", "var(--accent)", "var(--border)", "var(--gold)"];
 
@@ -45,14 +41,6 @@ export function HairlineHeroFigure() {
           m.setAttribute("stroke-width", hi ? "2.15" : i === 1 ? "1.6" : "1.35");
         }
       }
-      if (readoutRef.current) {
-        readoutRef.current.textContent = pick >= 0 ? LAYER_LABELS[pick] : "rest";
-      }
-    }
-
-    if (reducedMotion) {
-      applyFrame(16, -1);
-      return;
     }
 
     let rafId = 0;
@@ -175,13 +163,6 @@ export function HairlineHeroFigure() {
           <circle cx="120" cy="114" r="3.5" fill="var(--bg)" stroke="var(--accent)" strokeWidth="1.4" />
         </g>
       </svg>
-
-      <span
-        ref={readoutRef}
-        className="pointer-events-none absolute bottom-1 start-1/2 -translate-x-1/2 rounded-lg border border-[var(--border)] bg-[var(--surface)]/95 px-2.5 py-0.5 text-[11px] font-bold text-[var(--accent)] shadow-sm"
-      >
-        rest
-      </span>
     </div>
   );
 }
