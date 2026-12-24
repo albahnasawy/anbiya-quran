@@ -15,13 +15,17 @@ interface TopicVolumeClientProps {
   volume: QuranTopicVolume;
 }
 
-const PAGE_SIZE = 6;
+const PAGE_SIZE = 12;
 
 export function TopicVolumeClient({ locale, messages, volume }: TopicVolumeClientProps) {
   const { hydrated, isBookmarked, toggleBookmark } = useApp();
   const [activeSectionId, setActiveSectionId] = useState<string>("all");
   const [query, setQuery] = useState("");
-  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [visibleCount, setVisibleCount] = useState(12);
+  const [openPassageIds, setOpenPassageIds] = useState<Set<string>>(() => {
+    const first = volume.sections.find((s) => s.passages.length > 0)?.passages[0]?.id;
+    return first ? new Set([first]) : new Set();
+  });
   const [, startTransition] = useTransition();
 
   const t = messages.topics;
@@ -46,8 +50,31 @@ export function TopicVolumeClient({ locale, messages, volume }: TopicVolumeClien
     startTransition(() => {
       setActiveSectionId(secId);
       setVisibleCount(PAGE_SIZE);
+      const targetFirst = volume.sections
+        .filter((s) => secId === "all" || s.id === secId)
+        .find((s) => s.passages.length > 0)?.passages[0]?.id;
+      setOpenPassageIds(targetFirst ? new Set([targetFirst]) : new Set());
     });
   };
+
+  function togglePassage(id: string) {
+    setOpenPassageIds((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  }
+
+  function toggleAllVisible() {
+    const visibleIds = visibleItems.map((i) => i.passage.id);
+    const allOpen = visibleIds.length > 0 && visibleIds.every((id) => openPassageIds.has(id));
+    if (allOpen) {
+      setOpenPassageIds(new Set());
+    } else {
+      setOpenPassageIds(new Set(visibleIds));
+    }
+  }
 
   // Pre-compute normalized search text once per volume for instant filtering
   const indexedItems = useMemo(() => {
@@ -180,7 +207,7 @@ export function TopicVolumeClient({ locale, messages, volume }: TopicVolumeClien
         </div>
       </div>
 
-      {/* Passages */}
+      {/* Passages (collapsible accordion cards like Prophets — only first open by default) */}
       {visibleItems.length === 0 ? (
         <div className="editorial-card flex flex-col items-center justify-center gap-2 rounded-2xl p-12 text-center">
           <BookOpen className="h-7 w-7 text-[var(--ink-muted)] opacity-60" />
@@ -189,31 +216,73 @@ export function TopicVolumeClient({ locale, messages, volume }: TopicVolumeClien
           </p>
         </div>
       ) : (
-        <section className="space-y-4">
-          {visibleItems.map((item) => (
-            <div key={item.passage.id} className="space-y-1.5">
-              <div className="flex items-center gap-2 px-1">
-                <span className="rounded-full bg-[var(--gold-soft)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--gold)]">
-                  {getSecTitle(item.sectionId, item.sectionTitle)}
-                </span>
-              </div>
-              <PassageCard
-                passage={item.passage}
-                locale={locale}
-                messages={messages}
-                bookmarked={hydrated && isBookmarked(`passage:${item.passage.id}`)}
-                onToggleBookmark={() =>
-                  toggleBookmark({
-                    id: `passage:${item.passage.id}`,
-                    kind: "topic",
-                    title: getSecTitle(item.sectionId, item.sectionTitle),
-                    subtitle: `سورة ${item.passage.surahName} (${item.passage.ayahRangeLabel})`,
-                    href: `/topics/${volume.id}#${item.passage.id}`,
-                  })
-                }
-              />
+        <section className="space-y-3">
+          {visibleItems.length > 1 && (
+            <div className="flex justify-end">
+              <button
+                type="button"
+                onClick={toggleAllVisible}
+                className="inline-flex min-h-[36px] items-center rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-1.5 text-xs font-semibold text-[var(--ink-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+              >
+                {visibleItems.every((i) => openPassageIds.has(i.passage.id))
+                  ? messages.ui.collapseAll
+                  : messages.ui.expandAll}
+              </button>
             </div>
-          ))}
+          )}
+
+          {visibleItems.map((item) => {
+            const isOpen = openPassageIds.has(item.passage.id);
+            return (
+              <div key={item.passage.id} className="space-y-2">
+                <button
+                  type="button"
+                  onClick={() => togglePassage(item.passage.id)}
+                  aria-expanded={isOpen}
+                  className={`flex min-h-[48px] w-full flex-wrap items-center justify-between gap-2 rounded-2xl border px-4 py-3 text-start transition-colors ${
+                    isOpen
+                      ? "border-[var(--accent)]/50 bg-[var(--accent-soft)]/50"
+                      : "border-[var(--border)] bg-[var(--surface)] hover:border-[var(--accent)]/50"
+                  }`}
+                >
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="rounded-full bg-[var(--gold-soft)] px-2.5 py-0.5 text-[11px] font-semibold text-[var(--gold)]">
+                      {getSecTitle(item.sectionId, item.sectionTitle)}
+                    </span>
+                    <span lang="ar" dir="rtl" className="text-sm font-bold text-[var(--ink)]">
+                      سورة {item.passage.surahName}
+                    </span>
+                    <span lang="ar" dir="rtl" className="text-xs font-medium text-[var(--ink-muted)]">
+                      {item.passage.ayahRangeLabel}
+                    </span>
+                  </div>
+                  <ChevronDown
+                    className={`h-4 w-4 shrink-0 text-[var(--ink-muted)] transition-transform ${
+                      isOpen ? "rotate-180 text-[var(--accent)]" : ""
+                    }`}
+                  />
+                </button>
+
+                {isOpen && (
+                  <PassageCard
+                    passage={item.passage}
+                    locale={locale}
+                    messages={messages}
+                    bookmarked={hydrated && isBookmarked(`passage:${item.passage.id}`)}
+                    onToggleBookmark={() =>
+                      toggleBookmark({
+                        id: `passage:${item.passage.id}`,
+                        kind: "topic",
+                        title: getSecTitle(item.sectionId, item.sectionTitle),
+                        subtitle: `سورة ${item.passage.surahName} (${item.passage.ayahRangeLabel})`,
+                        href: `/topics/${volume.id}#${item.passage.id}`,
+                      })
+                    }
+                  />
+                )}
+              </div>
+            );
+          })}
 
           {hasMore && (
             <div className="flex justify-center pt-4">
