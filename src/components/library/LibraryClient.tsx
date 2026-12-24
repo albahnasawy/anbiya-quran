@@ -94,58 +94,60 @@ export function LibraryClient({ locale, messages, indexData }: LibraryClientProp
 
       {/* Header */}
       <section className="editorial-card rounded-3xl p-6 sm:p-8">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <div>
-            <span className="font-kufi inline-flex items-center gap-2 rounded-full bg-[var(--accent-soft)] px-3 py-1 text-xs font-semibold text-[var(--accent)]">
-              <BookMarked className="h-3.5 w-3.5" />
-              {messages.nav.library}
-            </span>
-            <h1 className="font-calligraphy mt-2 text-3xl font-bold text-[var(--ink)] sm:text-4xl">
-              {messages.nav.library}
-            </h1>
-            <p className="mt-1 text-sm text-[var(--ink-muted)]">{messages.about.offlineBody}</p>
+        <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <div className="min-w-0 flex-1 space-y-4">
+            <div>
+              <span className="font-kufi inline-flex items-center gap-2 rounded-full bg-[var(--accent-soft)] px-3 py-1 text-xs font-semibold text-[var(--accent)]">
+                <BookMarked className="h-3.5 w-3.5" />
+                {messages.nav.library}
+              </span>
+              <h1 className="font-calligraphy mt-2 text-3xl font-bold text-[var(--ink)] sm:text-4xl">
+                {messages.nav.library}
+              </h1>
+              <p className="mt-1 text-sm text-[var(--ink-muted)]">{messages.about.offlineBody}</p>
+            </div>
+
+            <div className="inline-flex flex-wrap rounded-xl border border-[var(--border)] bg-[var(--bg)] p-1">
+              {(
+                [
+                  { id: "progress", label: messages.phase4.tabProgress, icon: CheckCircle2 },
+                  {
+                    id: "bookmarks",
+                    label: `${messages.phase4.tabBookmarks} (${formatNum(
+                      hydrated ? state.bookmarks.length : 0
+                    )})`,
+                    icon: Bookmark,
+                  },
+                  {
+                    id: "notes",
+                    label: `${messages.phase4.tabNotes} (${formatNum(
+                      hydrated ? state.notes.length : 0
+                    )})`,
+                    icon: NotebookPen,
+                  },
+                ] as const
+              ).map((t) => {
+                const Icon = t.icon;
+                return (
+                  <button
+                    key={t.id}
+                    type="button"
+                    onClick={() => setTab(t.id)}
+                    className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-semibold ${
+                      tab === t.id
+                        ? "bg-[var(--accent)] text-[var(--accent-ink)]"
+                        : "text-[var(--ink-muted)] hover:text-[var(--ink)]"
+                    }`}
+                  >
+                    <Icon className="h-3.5 w-3.5" />
+                    <span>{t.label}</span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
-          <HairlineFolioRiffle className="hidden md:flex" />
-
-          <div className="inline-flex flex-wrap rounded-xl border border-[var(--border)] bg-[var(--bg)] p-1">
-            {(
-              [
-                { id: "progress", label: messages.phase4.tabProgress, icon: CheckCircle2 },
-                {
-                  id: "bookmarks",
-                  label: `${messages.phase4.tabBookmarks} (${formatNum(
-                    hydrated ? state.bookmarks.length : 0
-                  )})`,
-                  icon: Bookmark,
-                },
-                {
-                  id: "notes",
-                  label: `${messages.phase4.tabNotes} (${formatNum(
-                    hydrated ? state.notes.length : 0
-                  )})`,
-                  icon: NotebookPen,
-                },
-              ] as const
-            ).map((t) => {
-              const Icon = t.icon;
-              return (
-                <button
-                  key={t.id}
-                  type="button"
-                  onClick={() => setTab(t.id)}
-                  className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-xs font-semibold ${
-                    tab === t.id
-                      ? "bg-[var(--accent)] text-[var(--accent-ink)]"
-                      : "text-[var(--ink-muted)] hover:text-[var(--ink)]"
-                  }`}
-                >
-                  <Icon className="h-3.5 w-3.5" />
-                  <span>{t.label}</span>
-                </button>
-              );
-            })}
-          </div>
+          <HairlineFolioRiffle className="hidden shrink-0 md:flex" />
         </div>
       </section>
 

@@ -80,6 +80,14 @@ body {
   font-family: var(--font-urdu), var(--font-arabic), system-ui, sans-serif;
 }
 
+/* Give tall Urdu Nastaliq glyphs generous vertical room so text never clips outside buttons/cards/selects */
+[lang="ur"] button,
+[lang="ur"] select,
+[lang="ur"] a,
+[lang="ur"] label > span {
+  line-height: 2;
+}
+
 [lang="en"] body,
 [lang="id"] body,
 [lang="tr"] body,

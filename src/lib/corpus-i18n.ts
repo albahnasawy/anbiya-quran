@@ -173,6 +173,7 @@ export function localizeLegislationsData(
     ...data,
     title: tr.title ?? data.title,
     intro: tr.intro ?? data.intro,
+    methodologyText: tr.intro ?? data.methodologyText,
     sections: data.sections.map((sec) => ({
       ...sec,
       title: tr.sections?.[sec.id] ?? sec.title,

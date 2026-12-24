@@ -45,6 +45,7 @@ export function LegislationsClient({ locale, messages, data }: LegislationsClien
     }
   }
 
+  const isRtl = locale === "ar" || locale === "ur";
   const formatNum = (n: number) => n.toLocaleString("en-US");
 
   const topics = useMemo(() => {
@@ -100,7 +101,13 @@ export function LegislationsClient({ locale, messages, data }: LegislationsClien
             <h1 className="font-calligraphy text-3xl font-bold text-[var(--ink)] sm:text-4xl">
               {data.title}
             </h1>
-            <p className="arabic-prose text-[var(--ink-muted)]" lang="ar" dir="rtl">
+            <p
+              className={
+                isRtl
+                  ? "arabic-prose text-[var(--ink-muted)]"
+                  : "text-sm leading-relaxed text-[var(--ink-muted)] sm:text-base"
+              }
+            >
               {data.methodologyText}
             </p>
           </div>
@@ -215,8 +222,10 @@ export function LegislationsClient({ locale, messages, data }: LegislationsClien
                   aria-expanded={isOpen}
                   className="flex min-h-[36px] flex-1 items-center justify-between gap-3 text-start"
                 >
-                  <h2 lang="ar" dir="rtl" className="text-lg font-bold text-[var(--ink)] sm:text-xl">
-                    <span className="text-[var(--accent)]">{toArabicIndicDigits(sec.order)}. </span>
+                  <h2 className="text-lg font-bold text-[var(--ink)] sm:text-xl">
+                    <span className="text-[var(--accent)]">
+                      {isRtl ? toArabicIndicDigits(sec.order) : sec.order}.{" "}
+                    </span>
                     {sec.title}
                     <span className="ms-2 text-xs font-medium text-[var(--ink-muted)]">
                       ({formatNum(sec.entries.length)})
@@ -251,14 +260,22 @@ export function LegislationsClient({ locale, messages, data }: LegislationsClien
                       id={entry.id}
                       className="editorial-card scroll-mt-24 space-y-4 rounded-2xl p-6"
                     >
-                      <div lang="ar" dir="rtl" className="space-y-2">
+                      <div className="space-y-2">
                         <div className="flex flex-wrap items-center justify-between gap-2">
                           <h3 className="text-xl font-bold text-[var(--ink)]">{entry.title}</h3>
                           <span className="rounded-full bg-[var(--gold-soft)] px-3 py-1 text-xs font-semibold text-[var(--gold)]">
                             {entry.topicCategory}
                           </span>
                         </div>
-                        <p className="arabic-prose text-[var(--ink-muted)]">{entry.summary}</p>
+                        <p
+                          className={
+                            isRtl
+                              ? "arabic-prose text-[var(--ink-muted)]"
+                              : "text-sm leading-relaxed text-[var(--ink-muted)] sm:text-base"
+                          }
+                        >
+                          {entry.summary}
+                        </p>
                       </div>
 
                       <div className="space-y-3">

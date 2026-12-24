@@ -61,6 +61,7 @@ export function RelationshipsClient({
     }
   }
 
+  const isRtl = locale === "ar" || locale === "ur";
   const formatNum = (n: number) => n.toLocaleString("en-US");
 
   // Position 25 nodes in a balanced 5x5 chronological grid
@@ -69,8 +70,8 @@ export function RelationshipsClient({
     return sorted.map((node, idx) => {
       const row = Math.floor(idx / 5);
       const col = idx % 5;
-      const x = 95 + col * 177;
-      const y = 55 + row * 82;
+      const x = 100 + col * 200;
+      const y = 55 + row * 84;
       return { ...node, x, y };
     });
   }, [graph.nodes]);
@@ -126,7 +127,13 @@ export function RelationshipsClient({
             <h1 className="font-calligraphy text-3xl font-bold text-[var(--ink)] sm:text-4xl">
               {data.title}
             </h1>
-            <p className="arabic-prose text-[var(--ink-muted)]" lang="ar" dir="rtl">
+            <p
+              className={
+                isRtl
+                  ? "arabic-prose text-[var(--ink-muted)]"
+                  : "text-sm leading-relaxed text-[var(--ink-muted)] sm:text-base"
+              }
+            >
               {data.intro}
             </p>
           </div>
@@ -285,9 +292,9 @@ export function RelationshipsClient({
 
           <div className="overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-2">
             <svg
-              viewBox="0 0 900 440"
+              viewBox="0 0 1000 448"
               className="w-full origin-top-left transition-all duration-150"
-              style={{ minWidth: `${Math.round(700 * mapZoom)}px` }}
+              style={{ minWidth: `${Math.round(780 * mapZoom)}px` }}
             >
               {/* Edges */}
               {graph.edges.map((edge) => {
@@ -335,10 +342,10 @@ export function RelationshipsClient({
                     }}
                   >
                     <rect
-                      x={node.x - 56}
-                      y={node.y - 20}
-                      width="112"
-                      height="40"
+                      x={node.x - 84}
+                      y={node.y - 21}
+                      width="168"
+                      height="42"
                       rx="14"
                       fill={
                         isSelected
@@ -360,7 +367,7 @@ export function RelationshipsClient({
                       x={node.x}
                       y={node.y + 4}
                       textAnchor="middle"
-                      fontSize="12.5"
+                      fontSize={label.length > 16 ? "10.5" : label.length > 12 ? "11.5" : "12.5"}
                       fontWeight="700"
                       fill={isSelected ? "var(--accent-ink)" : "var(--ink)"}
                     >
@@ -448,7 +455,9 @@ export function RelationshipsClient({
                 className="flex min-h-[44px] w-full items-center justify-between gap-3 rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3 text-start transition-colors hover:border-[var(--accent)]/60"
               >
                 <h2 className="text-lg font-bold text-[var(--ink)] sm:text-xl">
-                  <span className="text-[var(--accent)]">{toArabicIndicDigits(sec.order)}. </span>
+                  <span className="text-[var(--accent)]">
+                    {isRtl ? toArabicIndicDigits(sec.order) : sec.order}.{" "}
+                  </span>
                   {sec.title}
                   <span className="ms-2 text-xs font-medium text-[var(--ink-muted)]">
                     ({formatNum(sec.entries.length)})
@@ -469,7 +478,7 @@ export function RelationshipsClient({
                       id={entry.id}
                       className="editorial-card scroll-mt-24 space-y-4 rounded-2xl p-6"
                     >
-                      <div lang="ar" dir="rtl" className="space-y-2">
+                      <div className="space-y-2">
                         <div className="flex flex-wrap items-center justify-between gap-2">
                           <h3 className="text-xl font-bold text-[var(--ink)]">{entry.title}</h3>
                           <span
@@ -482,7 +491,15 @@ export function RelationshipsClient({
                             {entry.basisLabel}
                           </span>
                         </div>
-                        <p className="arabic-prose text-[var(--ink-muted)]">{entry.summary}</p>
+                        <p
+                          className={
+                            isRtl
+                              ? "arabic-prose text-[var(--ink-muted)]"
+                              : "text-sm leading-relaxed text-[var(--ink-muted)] sm:text-base"
+                          }
+                        >
+                          {entry.summary}
+                        </p>
                         {entry.tafsirCitation && (
                           <p className="text-xs font-semibold text-[var(--gold)]">
                             {entry.tafsirCitation}

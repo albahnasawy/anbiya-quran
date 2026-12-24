@@ -268,6 +268,8 @@ export function TopicVolumeClient({ locale, messages, volume }: TopicVolumeClien
                           {item.passage.ayahStart === item.passage.ayahEnd
                             ? `${item.passage.surahNumber}:${item.passage.ayahStart}`
                             : `${item.passage.surahNumber}:${item.passage.ayahStart}–${item.passage.ayahEnd}`}
+                          {" · "}
+                          {formatNum(item.passage.verses.length)} {messages.ui.versesCount}
                         </span>
                       </>
                     )}

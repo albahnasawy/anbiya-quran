@@ -351,7 +351,7 @@ export function ExplorerClient({
                       href={`/${locale}/legislations#${l.id}`}
                       className="rounded-xl bg-[var(--gold-soft)] px-3 py-1.5 text-xs font-medium text-[var(--gold)] hover:underline"
                     >
-                      {l.title} ({l.ayahRangeLabel})
+                      {l.title} ({formatAyahRef(activeSurah.surahNumber, l.ayahRangeLabel)})
                     </Link>
                   ))}
                 </div>

@@ -34,6 +34,7 @@ export function CompareClient({
   const [firstSlug, setFirstSlug] = useState("musa");
   const [secondSlug, setSecondSlug] = useState("ibrahim");
 
+  const isRtl = locale === "ar" || locale === "ur";
   const formatNum = (n: number) => n.toLocaleString("en-US");
 
   const statsMap = useMemo(
@@ -161,12 +162,16 @@ export function CompareClient({
 
         {/* Selectors */}
         <div className="mt-5 grid gap-4 sm:grid-cols-2">
-          <label className="space-y-1.5 text-xs font-semibold text-[var(--ink-muted)]">
-            <span>{messages.phase4.compareFirst}</span>
+          <label className="flex flex-col gap-2 text-xs font-semibold text-[var(--ink-muted)]">
+            <span className={locale === "ur" ? "leading-loose" : ""}>
+              {messages.phase4.compareFirst}
+            </span>
             <select
               value={firstSlug}
               onChange={(e) => setFirstSlug(e.target.value)}
-              className="w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2.5 text-sm font-bold text-[var(--ink)]"
+              className={`w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2.5 text-sm font-bold text-[var(--ink)] ${
+                locale === "ur" ? "leading-loose" : ""
+              }`}
             >
               {analytics.prophetsStats.map((p) => (
                 <option key={p.slug} value={p.slug}>
@@ -176,12 +181,16 @@ export function CompareClient({
             </select>
           </label>
 
-          <label className="space-y-1.5 text-xs font-semibold text-[var(--ink-muted)]">
-            <span>{messages.phase4.compareSecond}</span>
+          <label className="flex flex-col gap-2 text-xs font-semibold text-[var(--ink-muted)]">
+            <span className={locale === "ur" ? "leading-loose" : ""}>
+              {messages.phase4.compareSecond}
+            </span>
             <select
               value={secondSlug}
               onChange={(e) => setSecondSlug(e.target.value)}
-              className="w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2.5 text-sm font-bold text-[var(--ink)]"
+              className={`w-full rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2.5 text-sm font-bold text-[var(--ink)] ${
+                locale === "ur" ? "leading-loose" : ""
+              }`}
             >
               {analytics.prophetsStats.map((p) => (
                 <option key={p.slug} value={p.slug}>
@@ -293,14 +302,18 @@ export function CompareClient({
                 className="block rounded-xl border border-[var(--border)] bg-[var(--bg)] p-4 transition-colors hover:border-[var(--accent)]"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <h3 lang="ar" dir="rtl" className="font-bold text-[var(--ink)]">
-                    {rel.title}
-                  </h3>
+                  <h3 className="font-bold text-[var(--ink)]">{rel.title}</h3>
                   <span className="rounded-full bg-[var(--accent-soft)] px-2.5 py-0.5 text-xs font-semibold text-[var(--accent)]">
                     {rel.basisLabel}
                   </span>
                 </div>
-                <p lang="ar" dir="rtl" className="arabic-prose mt-1.5 text-[var(--ink-muted)]">
+                <p
+                  className={
+                    isRtl
+                      ? "arabic-prose mt-1.5 text-[var(--ink-muted)]"
+                      : "mt-1.5 text-sm leading-relaxed text-[var(--ink-muted)]"
+                  }
+                >
                   {rel.summary}
                 </p>
               </Link>
@@ -316,7 +329,7 @@ export function CompareClient({
             {nameOf(firstStat.slug, firstStat.nameAr)} — {messages.prophet.tabLegislations} (
             {formatNum(firstLegislations.length)})
           </h3>
-          <ul lang="ar" dir="rtl" className="mt-3 list-disc space-y-1.5 ps-5 text-sm text-[var(--ink)]">
+          <ul className="mt-3 list-disc space-y-1.5 ps-5 text-sm text-[var(--ink)]">
             {firstLegislations.length === 0 ? (
               <li className="list-none text-[var(--ink-muted)]">
                 {messages.prophet.noLegislations}
@@ -332,7 +345,7 @@ export function CompareClient({
             {nameOf(secondStat.slug, secondStat.nameAr)} — {messages.prophet.tabLegislations} (
             {formatNum(secondLegislations.length)})
           </h3>
-          <ul lang="ar" dir="rtl" className="mt-3 list-disc space-y-1.5 ps-5 text-sm text-[var(--ink)]">
+          <ul className="mt-3 list-disc space-y-1.5 ps-5 text-sm text-[var(--ink)]">
             {secondLegislations.length === 0 ? (
               <li className="list-none text-[var(--ink-muted)]">
                 {messages.prophet.noLegislations}
