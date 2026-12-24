@@ -6,7 +6,7 @@ const CSP_DIRECTIVES = [
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob: https://*.r2.dev https://*.public.blob.vercel-storage.com",
   "font-src 'self' data:",
-  "connect-src 'self' https://api.quran.com https://verses.quran.foundation https://audio.qurancdn.com https://everyayah.com",
+  "connect-src 'self' https://api.quran.com https://verses.quran.foundation https://audio.qurancdn.com https://everyayah.com https://*.r2.dev https://*.public.blob.vercel-storage.com",
   "media-src 'self' https://verses.quran.foundation https://audio.qurancdn.com https://everyayah.com https://*.r2.dev https://*.public.blob.vercel-storage.com",
   "object-src 'none'",
   "base-uri 'self'",

@@ -9,6 +9,7 @@ import {
   Check,
   Copy,
   Download,
+  Loader2,
   Pause,
   Play,
   PlayCircle,
@@ -36,6 +37,8 @@ export function AzkarReelsClient({
   const [category, setCategory] = useState<"all" | AzkarReelCategory>("all");
   const [selectedReel, setSelectedReel] = useState<AzkarReelItem | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [sharingId, setSharingId] = useState<string | null>(null);
+  const [downloadingId, setDownloadingId] = useState<string | null>(null);
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [audioTrackIdx, setAudioTrackIdx] = useState(0);
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -93,7 +96,40 @@ export function AzkarReelsClient({
 
   function getCaption(reel: AzkarReelItem) {
     const base = isRtl ? reel.captionAr : reel.captionEn;
-    return `${base}\n\n${reel.hashtags.join(" ")}\n\nanbiya-quran.vercel.app/${locale}/azkar`;
+    return `${base}\n\n${reel.hashtags.join(" ")}`;
+  }
+
+  async function fetchReelFile(reel: AzkarReelItem): Promise<File> {
+    const res = await fetch(`${cdnBaseUrl}/${reel.mediaKey}.mp4`);
+    if (!res.ok) {
+      throw new Error(`Failed to fetch reel video (${res.status})`);
+    }
+    const blob = await res.blob();
+    return new File([blob], `${reel.id}.mp4`, { type: "video/mp4" });
+  }
+
+  function triggerBlobDownload(blob: Blob, filename: string) {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  async function handleDownload(reel: AzkarReelItem) {
+    if (!cdnBaseUrl || downloadingId === reel.id) return;
+    setDownloadingId(reel.id);
+    try {
+      const file = await fetchReelFile(reel);
+      triggerBlobDownload(file, `${reel.id}.mp4`);
+    } catch {
+      window.open(`${cdnBaseUrl}/${reel.mediaKey}.mp4`, "_blank", "noopener,noreferrer");
+    } finally {
+      setDownloadingId(null);
+    }
   }
 
   async function handleCopyCaption(reel: AzkarReelItem) {
@@ -107,20 +143,34 @@ export function AzkarReelsClient({
   }
 
   async function handleShare(reel: AzkarReelItem) {
-    const shareUrl = `${window.location.origin}/${locale}/azkar#${reel.id}`;
-    if (typeof navigator.share === "function") {
-      try {
+    if (!cdnBaseUrl) {
+      await handleCopyCaption(reel);
+      return;
+    }
+    if (sharingId === reel.id) return;
+    setSharingId(reel.id);
+    try {
+      const file = await fetchReelFile(reel);
+      if (
+        typeof navigator.canShare === "function" &&
+        navigator.canShare({ files: [file] })
+      ) {
         await navigator.share({
+          files: [file],
           title: getTitle(reel),
           text: isRtl ? reel.captionAr : reel.captionEn,
-          url: shareUrl,
         });
         return;
-      } catch {
-        // Fallback to copy
       }
+      triggerBlobDownload(file, `${reel.id}.mp4`);
+    } catch (err) {
+      if (err instanceof DOMException && err.name === "AbortError") {
+        return;
+      }
+      await handleCopyCaption(reel);
+    } finally {
+      setSharingId(null);
     }
-    await handleCopyCaption(reel);
   }
 
   function toggleAudioPreview(reel: AzkarReelItem) {
@@ -375,16 +425,19 @@ export function AzkarReelsClient({
 
                 {/* Direct MP4 Download when CDN is live */}
                 {cdnBaseUrl && (
-                  <a
-                    href={`${cdnBaseUrl}/${selectedReel.mediaKey}.mp4`}
-                    download={`${selectedReel.id}.mp4`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2 text-sm font-semibold text-[var(--accent-ink)] transition-opacity hover:opacity-90"
+                  <button
+                    type="button"
+                    onClick={() => handleDownload(selectedReel)}
+                    disabled={downloadingId === selectedReel.id}
+                    className="inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2 text-sm font-semibold text-[var(--accent-ink)] transition-opacity hover:opacity-90 disabled:opacity-60"
                   >
-                    <Download className="h-4 w-4" />
+                    {downloadingId === selectedReel.id ? (
+                      <Loader2 className="h-4 w-4 animate-spin" />
+                    ) : (
+                      <Download className="h-4 w-4" />
+                    )}
                     <span>{az.downloadReel}</span>
-                  </a>
+                  </button>
                 )}
 
                 <div className="grid grid-cols-2 gap-2">
@@ -409,9 +462,14 @@ export function AzkarReelsClient({
                   <button
                     type="button"
                     onClick={() => handleShare(selectedReel)}
-                    className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-xs font-semibold text-[var(--ink)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                    disabled={sharingId === selectedReel.id}
+                    className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-xs font-semibold text-[var(--ink)] hover:border-[var(--accent)] hover:text-[var(--accent)] disabled:opacity-60"
                   >
-                    <Share2 className="h-3.5 w-3.5" />
+                    {sharingId === selectedReel.id ? (
+                      <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                    ) : (
+                      <Share2 className="h-3.5 w-3.5" />
+                    )}
                     <span>{az.shareReel}</span>
                   </button>
                 </div>
