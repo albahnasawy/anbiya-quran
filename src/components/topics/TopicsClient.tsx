@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState, useTransition } from "react";
 import { BookOpen, ChevronDown, Loader2, Search, Sparkles } from "lucide-react";
 import { normalizeArabic, toArabicIndicDigits } from "@/lib/arabic-normalize";
 import type { Messages } from "@/lib/i18n";
@@ -38,6 +38,7 @@ export function TopicsClient({
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [loadedVolumes, setLoadedVolumes] = useState<Record<string, QuranTopicVolume>>({});
   const [loadingVolId, setLoadingVolId] = useState<string | null>(null);
+  const [, startTransition] = useTransition();
   const inflightRef = useRef<Set<string>>(new Set());
 
   const t = messages.topics;
@@ -87,41 +88,55 @@ export function TopicsClient({
   }, [loadedVolumes, activeVolId, initialVolume]);
 
   const handleSelectVolume = (volId: string) => {
-    setActiveVolId(volId);
-    setActiveSectionId("all");
-    setVisibleCount(PAGE_SIZE);
     void ensureVolumeLoaded(volId);
+    startTransition(() => {
+      setActiveVolId(volId);
+      setActiveSectionId("all");
+      setVisibleCount(PAGE_SIZE);
+    });
   };
 
   const handleSelectSection = (secId: string) => {
-    setActiveSectionId(secId);
-    setVisibleCount(PAGE_SIZE);
     void ensureVolumeLoaded(activeVolId);
+    startTransition(() => {
+      setActiveSectionId(secId);
+      setVisibleCount(PAGE_SIZE);
+    });
   };
 
-  const filteredItems = useMemo(() => {
+  // Pre-compute normalized search text once per volume so typing/filtering is instant
+  const indexedItems = useMemo(() => {
     if (!activeVolumeData) return [];
-    const normQ = normalizeArabic(query);
     const list: Array<{
       sectionId: string;
       sectionTitle: string;
+      searchText: string;
       passage: QuranTopicVolume["sections"][number]["passages"][number];
     }> = [];
 
     for (const sec of activeVolumeData.sections) {
-      if (activeSectionId !== "all" && sec.id !== activeSectionId) continue;
       for (const ps of sec.passages) {
-        if (normQ) {
-          const hay = normalizeArabic(
+        list.push({
+          sectionId: sec.id,
+          sectionTitle: sec.title,
+          searchText: normalizeArabic(
             `${ps.surahName} ${sec.title} ${ps.verses.map((v) => v.textUthmani).join(" ")}`
-          );
-          if (!hay.includes(normQ)) continue;
-        }
-        list.push({ sectionId: sec.id, sectionTitle: sec.title, passage: ps });
+          ),
+          passage: ps,
+        });
       }
     }
     return list;
-  }, [activeVolumeData, activeSectionId, query]);
+  }, [activeVolumeData]);
+
+  const filteredItems = useMemo(() => {
+    const normQ = normalizeArabic(query);
+    return indexedItems.filter((item) => {
+      if (activeSectionId !== "all" && item.sectionId !== activeSectionId) return false;
+      if (normQ && !item.searchText.includes(normQ)) return false;
+      return true;
+    });
+  }, [indexedItems, activeSectionId, query]);
 
   const visibleItems = filteredItems.slice(0, visibleCount);
   const isFullActiveLoaded = Boolean(loadedVolumes[activeVolId]);
@@ -165,6 +180,8 @@ export function TopicsClient({
               <button
                 key={vol.id}
                 type="button"
+                onPointerEnter={() => void ensureVolumeLoaded(vol.id)}
+                onFocus={() => void ensureVolumeLoaded(vol.id)}
                 onClick={() => handleSelectVolume(vol.id)}
                 className={`flex flex-col items-start gap-1 rounded-2xl border p-4 text-start transition-all ${
                   active
@@ -196,7 +213,7 @@ export function TopicsClient({
       </section>
 
       {/* Sticky Sub-topic & Search Bar */}
-      <div className="sticky top-[74px] z-30 rounded-2xl border border-[var(--border)] bg-[var(--surface)]/95 p-3 shadow-sm backdrop-blur-md">
+      <div className="sticky top-[74px] z-30 rounded-2xl border border-[var(--border)] bg-[var(--surface)]/98 p-3 shadow-sm">
         <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 lg:pb-0">
             <button
