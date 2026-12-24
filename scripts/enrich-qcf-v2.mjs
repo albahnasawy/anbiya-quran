@@ -48,12 +48,36 @@ function collectFromSections(doc, versesList, surahSet) {
   }
 }
 
+function collectFromTopics(doc, versesList, surahSet) {
+  if (!Array.isArray(doc.volumes)) return;
+  for (const vol of doc.volumes) {
+    collectFromSections(vol, versesList, surahSet);
+  }
+}
+
+async function fetchWithRetry(url, opts = {}, retries = 4) {
+  for (let attempt = 1; attempt <= retries; attempt++) {
+    try {
+      const res = await fetch(url, opts);
+      if (res.ok) return res;
+      if ((res.status === 429 || res.status >= 500) && attempt < retries) {
+        await new Promise((r) => setTimeout(r, 800 * attempt));
+        continue;
+      }
+      return res;
+    } catch (err) {
+      if (attempt === retries) throw err;
+      await new Promise((r) => setTimeout(r, 800 * attempt));
+    }
+  }
+}
+
 async function fetchSurahQcfV2(surahNumber) {
   const map = new Map();
   let page = 1;
   while (true) {
     const url = `https://api.quran.com/api/v4/verses/by_chapter/${surahNumber}?words=true&word_fields=code_v2,page_number&per_page=300&page=${page}`;
-    const res = await fetch(url, { headers: { Accept: "application/json" } });
+    const res = await fetchWithRetry(url, { headers: { Accept: "application/json" } });
     if (!res.ok) {
       throw new Error(`HTTP ${res.status} for surah ${surahNumber} page ${page}`);
     }
@@ -97,7 +121,7 @@ async function downloadPageFont(pageNumber) {
     if (stat.size > 1000) return false;
   }
   const url = `${QCF_CDN_BASE}/p${pageNumber}.woff2`;
-  const res = await fetch(url);
+  const res = await fetchWithRetry(url);
   if (!res.ok) {
     throw new Error(`Failed to download ${url}: HTTP ${res.status}`);
   }
@@ -115,6 +139,7 @@ async function main() {
   }
   files.push({ filePath: path.join(CORPUS_DIR, "legislations.json"), type: "sections" });
   files.push({ filePath: path.join(CORPUS_DIR, "relationships.json"), type: "sections" });
+  files.push({ filePath: path.join(CORPUS_DIR, "quran-topics.json"), type: "topics" });
 
   const docs = [];
   const surahSet = new Set();
@@ -125,6 +150,8 @@ async function main() {
     const verses = [];
     if (f.type === "story") {
       collectFromStory(doc, verses, surahSet);
+    } else if (f.type === "topics") {
+      collectFromTopics(doc, verses, surahSet);
     } else {
       collectFromSections(doc, verses, surahSet);
     }
@@ -137,7 +164,7 @@ async function main() {
 
   const qcfMap = new Map();
   const surahQueue = [...surahs];
-  const surahWorkers = Array.from({ length: 6 }, async () => {
+  const surahWorkers = Array.from({ length: 3 }, async () => {
     while (surahQueue.length > 0) {
       const s = surahQueue.shift();
       if (!s) break;
@@ -180,7 +207,7 @@ async function main() {
   await fs.mkdir(FONTS_DIR, { recursive: true });
   let downloaded = 0;
   const pageQueue = [...sortedPages];
-  const fontWorkers = Array.from({ length: 12 }, async () => {
+  const fontWorkers = Array.from({ length: 8 }, async () => {
     while (pageQueue.length > 0) {
       const p = pageQueue.shift();
       if (!p) break;

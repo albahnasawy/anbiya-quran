@@ -241,6 +241,60 @@ body {
   }
 }
 
+@keyframes heroFloatBase {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+@keyframes heroFloatMid {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes heroFloatTop {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes heroEmblemSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-hero-float-base {
+  animation: heroFloatBase 6.5s ease-in-out infinite;
+}
+
+.animate-hero-float-mid {
+  animation: heroFloatMid 5.2s ease-in-out infinite;
+}
+
+.animate-hero-float-top {
+  animation: heroFloatTop 4.4s ease-in-out infinite;
+}
+
+.animate-hero-emblem-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: heroEmblemSpin 28s linear infinite;
+}
+
 .animate-welcome-up {
   animation: welcomeFadeUp 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }

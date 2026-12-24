@@ -47,6 +47,7 @@ export function HairlineHeroFigure() {
             transition: "transform 260ms cubic-bezier(0.22, 1, 0.36, 1)",
           }}
         >
+          <g className="animate-hero-float-base">
           <path
             d="M110 42 L176 80 L110 118 L44 80 Z"
             stroke="var(--border)"
@@ -67,6 +68,7 @@ export function HairlineHeroFigure() {
             strokeLinecap="round"
             strokeLinejoin="round"
           />
+          </g>
         </g>
 
         {/* Middle emerald timeline plane */}
@@ -76,6 +78,7 @@ export function HairlineHeroFigure() {
             transition: "transform 220ms cubic-bezier(0.22, 1, 0.36, 1)",
           }}
         >
+          <g className="animate-hero-float-mid">
           <path
             d="M110 56 L160 85 L110 114 L60 85 Z"
             stroke="var(--accent)"
@@ -89,6 +92,7 @@ export function HairlineHeroFigure() {
           <circle cx="132" cy="85" r="2.6" stroke="var(--accent)" strokeWidth="1.3" fill="var(--bg)" />
           <line x1="91" y1="85" x2="107" y2="85" stroke="var(--accent)" strokeOpacity="0.55" strokeWidth="1.2" />
           <line x1="113" y1="85" x2="129" y2="85" stroke="var(--accent)" strokeOpacity="0.55" strokeWidth="1.2" />
+          </g>
         </g>
 
         {/* Subtle geometric Rub el Hizb emblem above */}
@@ -98,27 +102,31 @@ export function HairlineHeroFigure() {
             transition: "transform 180ms cubic-bezier(0.22, 1, 0.36, 1)",
           }}
         >
-          <rect
-            x="96"
-            y="18"
-            width="28"
-            height="28"
-            rx="3"
-            stroke="var(--gold)"
-            strokeWidth="1.35"
-          />
-          <rect
-            x="96"
-            y="18"
-            width="28"
-            height="28"
-            rx="3"
-            transform="rotate(45 110 32)"
-            stroke="var(--gold)"
-            strokeOpacity="0.7"
-            strokeWidth="1.25"
-          />
-          <circle cx="110" cy="32" r="3.2" stroke="var(--accent)" strokeWidth="1.3" />
+          <g className="animate-hero-float-top">
+            <g className="animate-hero-emblem-spin">
+              <rect
+                x="96"
+                y="18"
+                width="28"
+                height="28"
+                rx="3"
+                stroke="var(--gold)"
+                strokeWidth="1.35"
+              />
+              <rect
+                x="96"
+                y="18"
+                width="28"
+                height="28"
+                rx="3"
+                transform="rotate(45 110 32)"
+                stroke="var(--gold)"
+                strokeOpacity="0.7"
+                strokeWidth="1.25"
+              />
+            </g>
+            <circle cx="110" cy="32" r="3.2" stroke="var(--accent)" strokeWidth="1.3" />
+          </g>
         </g>
       </svg>
     </div>
