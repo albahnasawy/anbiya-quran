@@ -11,37 +11,13 @@ import type { AppStorageState } from "@/lib/sanitize";
 import { DEFAULT_APP_STATE, loadAppState, saveAppState } from "@/lib/storage";
 import type { Locale, ThemeMode } from "@/types/corpus";
 
-const GATEWAY_CARDS: Record<
-  Locale,
-  {
-    subtitle: string;
-    cta: string;
-  }
-> = {
-  ar: {
-    subtitle: "موسوعة تفاعلية بالرسم العثماني",
-    cta: "ادخل للموسوعة",
-  },
-  en: {
-    subtitle: "Interactive Encyclopedia • The Noble Quran",
-    cta: "Enter Encyclopedia",
-  },
-  ur: {
-    subtitle: "رسمِ عثمانی میں علمی انسائیکلوپیڈیا",
-    cta: "انسائیکلوپیڈیا کھولیں",
-  },
-  id: {
-    subtitle: "Ensiklopedia Interaktif Rasm Utsmani",
-    cta: "Masuk Ensiklopedia",
-  },
-  tr: {
-    subtitle: "Osmanlı Hattıyla Etkileşimli Ansiklopedi",
-    cta: "Ansiklopediye Gir",
-  },
-  fr: {
-    subtitle: "Encyclopédie en graphie othmanienne",
-    cta: "Entrer dans l'encyclopédie",
-  },
+const GATEWAY_CARDS: Record<Locale, { cta: string }> = {
+  ar: { cta: "دخول" },
+  en: { cta: "Enter" },
+  ur: { cta: "داخل ہوں" },
+  id: { cta: "Masuk" },
+  tr: { cta: "Giriş" },
+  fr: { cta: "Entrer" },
 };
 
 export function WelcomeSplash() {
@@ -89,11 +65,7 @@ export function WelcomeSplash() {
       />
 
       {/* Top Bar: Theme Toggle & Install App */}
-      <div dir="ltr" className="mx-auto flex w-full max-w-5xl flex-wrap items-center justify-between gap-2">
-        <span lang="en" dir="ltr" className="text-xs font-medium text-[var(--ink-muted)]">
-          25 Prophets • 29 Compilations • PWA Offline
-        </span>
-
+      <div dir="ltr" className="mx-auto flex w-full max-w-5xl flex-wrap items-center justify-end gap-2">
         <div className="flex items-center gap-2">
           <div dir="rtl" lang="ar">
             <InstallPwaControl locale="ar" messages={getMessages("ar")} variant="compact" />
@@ -168,7 +140,7 @@ export function WelcomeSplash() {
             dir="rtl"
             className="arabic-prose font-medium mx-auto max-w-2xl text-[var(--ink-muted)]"
           >
-            موسوعة قرآنية موثقة بالرسم العثماني — اختر لغتك للدخول
+            اختر لغتك للدخول
           </p>
         </div>
 
@@ -213,15 +185,10 @@ export function WelcomeSplash() {
                 onClick={() => handleSelectLocale(loc)}
                 className="editorial-card group flex flex-col justify-between rounded-2xl p-5 text-start transition-all hover:-translate-y-0.5 hover:border-[var(--accent)] hover:shadow-md"
               >
-                <div className="flex items-start justify-between gap-2">
-                  <div>
-                    <span className="text-lg font-bold text-[var(--ink)] group-hover:text-[var(--accent)]">
-                      {meta.nativeName}
-                    </span>
-                    <p className="mt-1 text-xs leading-relaxed text-[var(--ink-muted)]">
-                      {card.subtitle}
-                    </p>
-                  </div>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-lg font-bold text-[var(--ink)] group-hover:text-[var(--accent)]">
+                    {meta.nativeName}
+                  </span>
                   <span className="rounded-lg bg-[var(--accent-soft)] px-2 py-0.5 text-[10px] font-bold text-[var(--accent)] uppercase">
                     {loc}
                   </span>
