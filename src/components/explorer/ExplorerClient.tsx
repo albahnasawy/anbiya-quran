@@ -212,11 +212,23 @@ export function ExplorerClient({
           <section className="editorial-card space-y-6 rounded-2xl p-6">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-4">
               <div>
-                <h2 className="font-calligraphy text-2xl font-bold text-[var(--ink)] sm:text-3xl">
-                  سورة {activeSurah.nameAr}
-                </h2>
-                <p className="mt-0.5 text-xs text-[var(--ink-muted)]">
-                  {activeSurah.nameEn} •{" "}
+                {locale === "ar" || locale === "ur" ? (
+                  <h2 className="font-calligraphy text-2xl font-bold text-[var(--ink)] sm:text-3xl">
+                    سورة {activeSurah.nameAr}
+                  </h2>
+                ) : (
+                  <h2 className="flex flex-wrap items-baseline gap-2.5 text-2xl font-bold tracking-tight text-[var(--ink)] sm:text-3xl">
+                    <span>Surah {activeSurah.nameEn}</span>
+                    <span
+                      lang="ar"
+                      dir="rtl"
+                      className="text-lg font-semibold text-[var(--ink-muted)] sm:text-xl"
+                    >
+                      ({activeSurah.nameAr})
+                    </span>
+                  </h2>
+                )}
+                <p className="mt-1 text-xs font-medium text-[var(--ink-muted)]">
                   {activeSurah.revelationType === "makki"
                     ? messages.phase4.makki
                     : messages.phase4.madani}{" "}

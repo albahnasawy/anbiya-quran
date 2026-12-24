@@ -126,17 +126,28 @@ export function RelationshipsClient({
             <h1 className="font-calligraphy text-3xl font-bold text-[var(--ink)] sm:text-4xl">
               {data.title}
             </h1>
-            <p className="arabic-prose text-[var(--ink-muted)]">
+            <p className="arabic-prose text-[var(--ink-muted)]" lang="ar" dir="rtl">
               {data.intro}
             </p>
           </div>
 
           <div className="flex flex-wrap gap-2">
-            <span className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2 text-xs font-bold text-[var(--accent)]">
-              {formatNum(data.declaredStats.sectionsCount)} أقسام •{" "}
-              {formatNum(data.declaredStats.entriesCount)} بنداً •{" "}
-              {formatNum(data.declaredStats.versesCount)} آية
-            </span>
+            {locale === "ar" ? (
+              <span
+                lang="ar"
+                dir="rtl"
+                className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2 text-xs font-bold text-[var(--accent)] tabular-nums"
+              >
+                {formatNum(data.declaredStats.sectionsCount)} أقسام •{" "}
+                {formatNum(data.declaredStats.entriesCount)} بنداً •{" "}
+                {formatNum(data.declaredStats.versesCount)} آية
+              </span>
+            ) : (
+              <span className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-2 text-xs font-bold text-[var(--accent)] tabular-nums">
+                {formatNum(data.declaredStats.sectionsCount)} {messages.topics.sectionPlural} •{" "}
+                {formatNum(data.declaredStats.versesCount)} {messages.ui.versesCount}
+              </span>
+            )}
           </div>
         </div>
 

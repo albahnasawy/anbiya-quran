@@ -105,11 +105,22 @@ export function LegislationsClient({ locale, messages, data }: LegislationsClien
             </p>
           </div>
 
-          <div className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3.5 py-2 text-xs font-bold text-[var(--accent)]">
-            {formatNum(data.declaredStats.sectionsCount)} قسماً •{" "}
-            {formatNum(data.declaredStats.entriesCount)} بنداً •{" "}
-            {formatNum(data.declaredStats.versesCount)} آية
-          </div>
+          {locale === "ar" ? (
+            <div
+              lang="ar"
+              dir="rtl"
+              className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3.5 py-2 text-xs font-bold text-[var(--accent)] tabular-nums"
+            >
+              {formatNum(data.declaredStats.sectionsCount)} قسماً •{" "}
+              {formatNum(data.declaredStats.entriesCount)} بنداً •{" "}
+              {formatNum(data.declaredStats.versesCount)} آية
+            </div>
+          ) : (
+            <div className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3.5 py-2 text-xs font-bold text-[var(--accent)] tabular-nums">
+              {formatNum(data.declaredStats.sectionsCount)} {messages.topics.sectionPlural} •{" "}
+              {formatNum(data.declaredStats.versesCount)} {messages.ui.versesCount}
+            </div>
+          )}
         </div>
 
         {/* Filters */}
