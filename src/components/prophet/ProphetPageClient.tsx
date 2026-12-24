@@ -193,7 +193,7 @@ export function ProphetPageClient({
                 <button
                   type="button"
                   onClick={() => setQuranFontScale(state.quranFontScale - 0.1)}
-                  className="rounded-lg p-1 text-[var(--ink-muted)] hover:text-[var(--ink)]"
+                  className="inline-flex min-h-[36px] min-w-[36px] items-center justify-center rounded-lg text-[var(--ink-muted)] hover:text-[var(--ink)]"
                   aria-label="Decrease font size"
                 >
                   <Minus className="h-3.5 w-3.5" />
@@ -204,7 +204,7 @@ export function ProphetPageClient({
                 <button
                   type="button"
                   onClick={() => setQuranFontScale(state.quranFontScale + 0.1)}
-                  className="rounded-lg p-1 text-[var(--ink-muted)] hover:text-[var(--ink)]"
+                  className="inline-flex min-h-[36px] min-w-[36px] items-center justify-center rounded-lg text-[var(--ink-muted)] hover:text-[var(--ink)]"
                   aria-label="Increase font size"
                 >
                   <Plus className="h-3.5 w-3.5" />
@@ -859,7 +859,7 @@ export function ProphetPageClient({
                 <button
                   type="button"
                   onClick={() => setQuranFontScale(state.quranFontScale - 0.1)}
-                  className="rounded-lg p-1.5 text-[var(--ink)] hover:bg-[var(--bg-subtle)]"
+                  className="inline-flex min-h-[36px] min-w-[36px] items-center justify-center rounded-lg text-[var(--ink)] hover:bg-[var(--bg-subtle)]"
                   aria-label="Decrease font size"
                 >
                   <Minus className="h-3.5 w-3.5" />
@@ -870,7 +870,7 @@ export function ProphetPageClient({
                 <button
                   type="button"
                   onClick={() => setQuranFontScale(state.quranFontScale + 0.1)}
-                  className="rounded-lg p-1.5 text-[var(--ink)] hover:bg-[var(--bg-subtle)]"
+                  className="inline-flex min-h-[36px] min-w-[36px] items-center justify-center rounded-lg text-[var(--ink)] hover:bg-[var(--bg-subtle)]"
                   aria-label="Increase font size"
                 >
                   <Plus className="h-3.5 w-3.5" />

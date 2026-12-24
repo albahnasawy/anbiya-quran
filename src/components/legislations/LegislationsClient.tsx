@@ -2,7 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
-import { Scale, Search } from "lucide-react";
+import { ChevronDown, Scale, Search } from "lucide-react";
 import { normalizeArabic, toArabicIndicDigits } from "@/lib/arabic-normalize";
 import type { Messages } from "@/lib/i18n";
 import type { LegislationsData, Locale } from "@/types/corpus";
@@ -20,6 +20,30 @@ export function LegislationsClient({ locale, messages, data }: LegislationsClien
   const [selectedTopic, setSelectedTopic] = useState<string>("all");
   const [selectedProphet, setSelectedProphet] = useState<string>("all");
   const [query, setQuery] = useState("");
+  const [openSectionIds, setOpenSectionIds] = useState<Set<string>>(() => {
+    const first = data.sections[0]?.id;
+    return first ? new Set([first]) : new Set();
+  });
+
+  const isFiltering =
+    selectedTopic !== "all" || selectedProphet !== "all" || query.trim().length > 0;
+
+  function toggleSection(id: string) {
+    setOpenSectionIds((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  }
+
+  function toggleAllSections() {
+    if (openSectionIds.size >= filteredSections.length) {
+      setOpenSectionIds(new Set());
+    } else {
+      setOpenSectionIds(new Set(filteredSections.map((s) => s.id)));
+    }
+  }
 
   const formatNum = (n: number) => n.toLocaleString("en-US");
 
@@ -124,7 +148,7 @@ export function LegislationsClient({ locale, messages, data }: LegislationsClien
           <button
             type="button"
             onClick={() => setSelectedTopic("all")}
-            className={`shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+            className={`inline-flex min-h-[36px] shrink-0 items-center rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
               selectedTopic === "all"
                 ? "bg-[var(--accent)] text-[var(--accent-ink)]"
                 : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
@@ -140,7 +164,7 @@ export function LegislationsClient({ locale, messages, data }: LegislationsClien
                 setSelectedTopic(topic);
                 window.scrollTo({ top: 0, behavior: "smooth" });
               }}
-              className={`shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+              className={`inline-flex min-h-[36px] shrink-0 items-center rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
                 selectedTopic === topic
                   ? "bg-[var(--accent)] text-[var(--accent-ink)]"
                   : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
@@ -152,72 +176,107 @@ export function LegislationsClient({ locale, messages, data }: LegislationsClien
         </div>
       </div>
 
+      {/* Sections Controls */}
+      {!isFiltering && filteredSections.length > 1 && (
+        <div className="flex justify-end">
+          <button
+            type="button"
+            onClick={toggleAllSections}
+            className="inline-flex min-h-[36px] items-center rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-1.5 text-xs font-semibold text-[var(--ink-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+          >
+            {openSectionIds.size >= filteredSections.length
+              ? messages.ui.collapseAll
+              : messages.ui.expandAll}
+          </button>
+        </div>
+      )}
+
       {/* Sections & Entries */}
-      <section className="space-y-8">
-        {filteredSections.map((sec) => (
-          <div key={sec.id} className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-2">
-              <h2 lang="ar" dir="rtl" className="text-xl font-bold text-[var(--ink)]">
-                <span className="text-[var(--accent)]">{toArabicIndicDigits(sec.order)}. </span>
-                {sec.title}
-              </h2>
-              {sec.sectionProphets.length > 0 && (
-                <div className="flex flex-wrap gap-1.5">
-                  {sec.sectionProphets.map((slug) => (
-                    <Link
-                      key={slug}
-                      href={`/${locale}/prophets/${slug}`}
-                      className="rounded-lg bg-[var(--accent-soft)] px-2.5 py-1 text-xs font-semibold text-[var(--accent)] hover:underline"
+      <section className="space-y-4">
+        {filteredSections.map((sec) => {
+          const isOpen = isFiltering || openSectionIds.has(sec.id);
+          return (
+            <div key={sec.id} className="space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-4 py-3">
+                <button
+                  type="button"
+                  onClick={() => toggleSection(sec.id)}
+                  aria-expanded={isOpen}
+                  className="flex min-h-[36px] flex-1 items-center justify-between gap-3 text-start"
+                >
+                  <h2 lang="ar" dir="rtl" className="text-lg font-bold text-[var(--ink)] sm:text-xl">
+                    <span className="text-[var(--accent)]">{toArabicIndicDigits(sec.order)}. </span>
+                    {sec.title}
+                    <span className="ms-2 text-xs font-medium text-[var(--ink-muted)]">
+                      ({formatNum(sec.entries.length)})
+                    </span>
+                  </h2>
+                  <ChevronDown
+                    className={`h-4 w-4 shrink-0 text-[var(--ink-muted)] transition-transform ${
+                      isOpen ? "rotate-180 text-[var(--accent)]" : ""
+                    }`}
+                  />
+                </button>
+                {sec.sectionProphets.length > 0 && (
+                  <div className="flex flex-wrap gap-1.5">
+                    {sec.sectionProphets.map((slug) => (
+                      <Link
+                        key={slug}
+                        href={`/${locale}/prophets/${slug}`}
+                        className="inline-flex min-h-[36px] items-center rounded-lg bg-[var(--accent-soft)] px-2.5 py-1 text-xs font-semibold text-[var(--accent)] hover:underline"
+                      >
+                        {messages.prophets[slug as keyof typeof messages.prophets] || slug}
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              {isOpen && (
+                <div className="space-y-4">
+                  {sec.entries.map((entry) => (
+                    <article
+                      key={entry.id}
+                      id={entry.id}
+                      className="editorial-card scroll-mt-24 space-y-4 rounded-2xl p-6"
                     >
-                      {messages.prophets[slug as keyof typeof messages.prophets] || slug}
-                    </Link>
+                      <div lang="ar" dir="rtl" className="space-y-2">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <h3 className="text-xl font-bold text-[var(--ink)]">{entry.title}</h3>
+                          <span className="rounded-full bg-[var(--gold-soft)] px-3 py-1 text-xs font-semibold text-[var(--gold)]">
+                            {entry.topicCategory}
+                          </span>
+                        </div>
+                        <p className="arabic-prose text-[var(--ink-muted)]">{entry.summary}</p>
+                      </div>
+
+                      <div className="space-y-3">
+                        {entry.passages.map((ps) => (
+                          <PassageCard
+                            key={ps.id}
+                            passage={ps}
+                            locale={locale}
+                            messages={messages}
+                            bookmarked={hydrated && isBookmarked(`passage:${ps.id}`)}
+                            onToggleBookmark={() =>
+                              toggleBookmark({
+                                id: `passage:${ps.id}`,
+                                kind: "legislation",
+                                title: entry.title,
+                                subtitle: `سورة ${ps.surahName} (${ps.ayahRangeLabel})`,
+                                href: `/legislations#${entry.id}`,
+                              })
+                            }
+                          />
+                        ))}
+                      </div>
+                    </article>
                   ))}
                 </div>
               )}
             </div>
-
-            <div className="space-y-4">
-              {sec.entries.map((entry) => (
-                <article
-                  key={entry.id}
-                  id={entry.id}
-                  className="editorial-card scroll-mt-24 space-y-4 rounded-2xl p-6"
-                >
-                  <div lang="ar" dir="rtl" className="space-y-2">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <h3 className="text-xl font-bold text-[var(--ink)]">{entry.title}</h3>
-                      <span className="rounded-full bg-[var(--gold-soft)] px-3 py-1 text-xs font-semibold text-[var(--gold)]">
-                        {entry.topicCategory}
-                      </span>
-                    </div>
-                    <p className="arabic-prose text-[var(--ink-muted)]">{entry.summary}</p>
-                  </div>
-
-                  <div className="space-y-3">
-                    {entry.passages.map((ps) => (
-                      <PassageCard
-                        key={ps.id}
-                        passage={ps}
-                        locale={locale}
-                        messages={messages}
-                        bookmarked={hydrated && isBookmarked(`passage:${ps.id}`)}
-                        onToggleBookmark={() =>
-                          toggleBookmark({
-                            id: `passage:${ps.id}`,
-                            kind: "legislation",
-                            title: entry.title,
-                            subtitle: `سورة ${ps.surahName} (${ps.ayahRangeLabel})`,
-                            href: `/legislations#${entry.id}`,
-                          })
-                        }
-                      />
-                    ))}
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        ))}
+          );
+        })}
       </section>
     </div>
   );

@@ -1,27 +1,44 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
-import { BookOpen, ChevronDown, Search, Sparkles } from "lucide-react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { BookOpen, ChevronDown, Loader2, Search, Sparkles } from "lucide-react";
 import { normalizeArabic, toArabicIndicDigits } from "@/lib/arabic-normalize";
 import type { Messages } from "@/lib/i18n";
-import type { Locale, QuranTopicsData } from "@/types/corpus";
+import type { Locale, QuranTopicSection, QuranTopicVolume } from "@/types/corpus";
 import { useApp } from "@/components/providers/AppProvider";
 import { PassageCard } from "@/components/reading/PassageCard";
+
+export interface TopicVolumeMeta extends Omit<QuranTopicVolume, "sections"> {
+  sections: Array<Omit<QuranTopicSection, "passages">>;
+}
 
 interface TopicsClientProps {
   locale: Locale;
   messages: Messages;
-  data: QuranTopicsData;
+  totalVolumes: number;
+  totalVerses: number;
+  volumeMetas: TopicVolumeMeta[];
+  initialVolume: QuranTopicVolume | null;
 }
 
 const PAGE_SIZE = 24;
 
-export function TopicsClient({ locale, messages, data }: TopicsClientProps) {
+export function TopicsClient({
+  locale,
+  messages,
+  totalVolumes,
+  totalVerses,
+  volumeMetas,
+  initialVolume,
+}: TopicsClientProps) {
   const { hydrated, isBookmarked, toggleBookmark } = useApp();
-  const [activeVolId, setActiveVolId] = useState<string>(data.volumes[0]?.id || "creed");
+  const [activeVolId, setActiveVolId] = useState<string>(volumeMetas[0]?.id || "creed");
   const [activeSectionId, setActiveSectionId] = useState<string>("all");
   const [query, setQuery] = useState("");
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [loadedVolumes, setLoadedVolumes] = useState<Record<string, QuranTopicVolume>>({});
+  const [loadingVolId, setLoadingVolId] = useState<string | null>(null);
+  const inflightRef = useRef<Set<string>>(new Set());
 
   const t = messages.topics;
   const isRtl = locale === "ar" || locale === "ur";
@@ -34,32 +51,64 @@ export function TopicsClient({ locale, messages, data }: TopicsClientProps) {
   const getSecTitle = (secId: string, fallback: string) =>
     t.sections[secId as keyof typeof t.sections] || fallback;
 
-  const activeVolume = useMemo(
-    () => data.volumes.find((v) => v.id === activeVolId) || data.volumes[0],
-    [data.volumes, activeVolId]
+  const ensureVolumeLoaded = useCallback(async (volId: string) => {
+    if (loadedVolumes[volId] || inflightRef.current.has(volId)) return;
+    inflightRef.current.add(volId);
+    setLoadingVolId(volId);
+    try {
+      const res = await fetch(`/data/topics/${encodeURIComponent(volId)}.json`);
+      if (!res.ok) return;
+      const vol = (await res.json()) as QuranTopicVolume;
+      setLoadedVolumes((prev) => ({ ...prev, [volId]: vol }));
+    } catch {
+      // Keep initial fallback or empty state silently
+    } finally {
+      inflightRef.current.delete(volId);
+      setLoadingVolId((curr) => (curr === volId ? null : curr));
+    }
+  }, [loadedVolumes]);
+
+  // Pre-warm the full active volume silently once hydrated on idle
+  useEffect(() => {
+    if (!loadedVolumes[activeVolId] && (activeVolId !== initialVolume?.id || activeSectionId !== "all" || query.trim().length > 0 || visibleCount > PAGE_SIZE)) {
+      void ensureVolumeLoaded(activeVolId);
+    }
+  }, [activeVolId, activeSectionId, query, visibleCount, initialVolume?.id, loadedVolumes, ensureVolumeLoaded]);
+
+  const activeMeta = useMemo(
+    () => volumeMetas.find((v) => v.id === activeVolId) || volumeMetas[0],
+    [volumeMetas, activeVolId]
   );
+
+  const activeVolumeData = useMemo(() => {
+    if (loadedVolumes[activeVolId]) return loadedVolumes[activeVolId];
+    if (initialVolume && initialVolume.id === activeVolId) return initialVolume;
+    return null;
+  }, [loadedVolumes, activeVolId, initialVolume]);
 
   const handleSelectVolume = (volId: string) => {
     setActiveVolId(volId);
     setActiveSectionId("all");
     setVisibleCount(PAGE_SIZE);
+    void ensureVolumeLoaded(volId);
   };
 
   const handleSelectSection = (secId: string) => {
     setActiveSectionId(secId);
     setVisibleCount(PAGE_SIZE);
+    void ensureVolumeLoaded(activeVolId);
   };
 
   const filteredItems = useMemo(() => {
-    if (!activeVolume) return [];
+    if (!activeVolumeData) return [];
     const normQ = normalizeArabic(query);
     const list: Array<{
       sectionId: string;
       sectionTitle: string;
-      passage: (typeof activeVolume.sections)[number]["passages"][number];
+      passage: QuranTopicVolume["sections"][number]["passages"][number];
     }> = [];
 
-    for (const sec of activeVolume.sections) {
+    for (const sec of activeVolumeData.sections) {
       if (activeSectionId !== "all" && sec.id !== activeSectionId) continue;
       for (const ps of sec.passages) {
         if (normQ) {
@@ -72,10 +121,12 @@ export function TopicsClient({ locale, messages, data }: TopicsClientProps) {
       }
     }
     return list;
-  }, [activeVolume, activeSectionId, query]);
+  }, [activeVolumeData, activeSectionId, query]);
 
   const visibleItems = filteredItems.slice(0, visibleCount);
-  const hasMore = visibleCount < filteredItems.length;
+  const isFullActiveLoaded = Boolean(loadedVolumes[activeVolId]);
+  const isLoadingActive = loadingVolId === activeVolId && !activeVolumeData;
+  const hasMore = isFullActiveLoaded ? visibleCount < filteredItems.length : true;
 
   return (
     <div className="space-y-6">
@@ -97,19 +148,19 @@ export function TopicsClient({ locale, messages, data }: TopicsClientProps) {
             <p
               className={isRtl ? "arabic-prose text-[var(--ink-muted)]" : "text-sm leading-relaxed text-[var(--ink-muted)]"}
             >
-              {activeVolume ? getVolDesc(activeVolume.id, activeVolume.description) : ""}
+              {activeMeta ? getVolDesc(activeMeta.id, activeMeta.description) : ""}
             </p>
           </div>
 
           <div className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3.5 py-2 text-xs font-bold text-[var(--accent)]">
-            {formatNum(data.totalVolumes)} {t.volumesLabel} • {formatNum(data.totalVerses)} {t.versesLabel}
+            {formatNum(totalVolumes)} {t.volumesLabel} • {formatNum(totalVerses)} {t.versesLabel}
           </div>
         </div>
 
         {/* 4 Volume Tabs */}
         <div className="mt-6 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-          {data.volumes.map((vol) => {
-            const active = vol.id === activeVolume?.id;
+          {volumeMetas.map((vol) => {
+            const active = vol.id === activeMeta?.id;
             return (
               <button
                 key={vol.id}
@@ -151,20 +202,20 @@ export function TopicsClient({ locale, messages, data }: TopicsClientProps) {
             <button
               type="button"
               onClick={() => handleSelectSection("all")}
-              className={`shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+              className={`inline-flex min-h-[36px] shrink-0 items-center rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
                 activeSectionId === "all"
                   ? "bg-[var(--accent)] text-[var(--accent-ink)]"
                   : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
               }`}
             >
-              {messages.phase4.allTopics} ({formatNum(activeVolume?.versesCount || 0)})
+              {messages.phase4.allTopics} ({formatNum(activeMeta?.versesCount || 0)})
             </button>
-            {activeVolume?.sections.map((sec) => (
+            {activeMeta?.sections.map((sec) => (
               <button
                 key={sec.id}
                 type="button"
                 onClick={() => handleSelectSection(sec.id)}
-                className={`shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+                className={`inline-flex min-h-[36px] shrink-0 items-center rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
                   activeSectionId === sec.id
                     ? "bg-[var(--accent)] text-[var(--accent-ink)]"
                     : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
@@ -192,7 +243,11 @@ export function TopicsClient({ locale, messages, data }: TopicsClientProps) {
       </div>
 
       {/* Passages */}
-      {visibleItems.length === 0 ? (
+      {isLoadingActive ? (
+        <div className="editorial-card flex flex-col items-center justify-center gap-3 rounded-2xl p-12 text-center">
+          <Loader2 className="h-6 w-6 animate-spin text-[var(--accent)]" />
+        </div>
+      ) : visibleItems.length === 0 ? (
         <div className="editorial-card flex flex-col items-center justify-center gap-2 rounded-2xl p-12 text-center">
           <BookOpen className="h-7 w-7 text-[var(--ink-muted)] opacity-60" />
           <p className="text-sm font-semibold text-[var(--ink)]">{messages.ui.noSearchResultsTitle}</p>
@@ -228,12 +283,24 @@ export function TopicsClient({ locale, messages, data }: TopicsClientProps) {
             <div className="flex justify-center pt-4">
               <button
                 type="button"
-                onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
+                onClick={() => {
+                  if (!isFullActiveLoaded) {
+                    void ensureVolumeLoaded(activeVolId);
+                  }
+                  setVisibleCount((c) => c + PAGE_SIZE);
+                }}
                 className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface)] px-6 py-2.5 text-sm font-semibold text-[var(--ink)] shadow-sm transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
               >
-                <ChevronDown className="h-4 w-4" />
+                {loadingVolId === activeVolId ? (
+                  <Loader2 className="h-4 w-4 animate-spin text-[var(--accent)]" />
+                ) : (
+                  <ChevronDown className="h-4 w-4" />
+                )}
                 <span>
-                  {t.loadMore} ({formatNum(filteredItems.length - visibleCount)} {t.remainingPassages})
+                  {t.loadMore}
+                  {isFullActiveLoaded
+                    ? ` (${formatNum(filteredItems.length - visibleCount)} ${t.remainingPassages})`
+                    : ""}
                 </span>
               </button>
             </div>

@@ -165,7 +165,7 @@ export function ExplorerClient({
                   key={f.id}
                   type="button"
                   onClick={() => setSurahFilter(f.id)}
-                  className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold ${
+                  className={`inline-flex min-h-[36px] items-center rounded-lg px-2.5 py-1 text-[11px] font-semibold ${
                     surahFilter === f.id
                       ? "bg-[var(--accent)] text-[var(--accent-ink)]"
                       : "bg-[var(--bg)] text-[var(--ink-muted)]"
@@ -184,7 +184,7 @@ export function ExplorerClient({
                     key={s.surahNumber}
                     type="button"
                     onClick={() => setSelectedSurahNum(s.surahNumber)}
-                    className={`flex w-full items-center justify-between rounded-xl px-3 py-2 text-start text-xs transition-colors ${
+                    className={`flex min-h-[36px] w-full items-center justify-between rounded-xl px-3 py-2 text-start text-xs transition-colors ${
                       active
                         ? "bg-[var(--accent)] text-[var(--accent-ink)]"
                         : "hover:bg-[var(--bg-subtle)]"
@@ -224,7 +224,7 @@ export function ExplorerClient({
                 href={`https://quran.com/${activeSurah.surahNumber}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-semibold text-[var(--accent)] hover:border-[var(--accent)]"
+                className="inline-flex min-h-[36px] items-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-semibold text-[var(--accent)] hover:border-[var(--accent)]"
               >
                 {messages.prophet.openQuranCom}
               </a>
@@ -246,7 +246,7 @@ export function ExplorerClient({
                         <Link
                           key={p.slug}
                           href={`/${locale}/prophets/${p.slug}`}
-                          className="rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-semibold text-[var(--ink)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                          className="inline-flex min-h-[36px] items-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-semibold text-[var(--ink)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
                         >
                           {messages.prophets[p.slug as keyof typeof messages.prophets] || p.nameAr}
                         </Link>
