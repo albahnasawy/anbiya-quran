@@ -31,7 +31,7 @@ export function Footer({ locale, messages }: { locale: Locale; messages: Message
                 </span>
               )}
             </Link>
-            <p className="text-xs leading-relaxed text-[var(--ink-muted)]">
+            <p className="text-sm font-medium leading-relaxed text-[var(--ink)]/85">
               {messages.brand.tagline}
             </p>
             <div className="pt-1">
@@ -41,10 +41,10 @@ export function Footer({ locale, messages }: { locale: Locale; messages: Message
 
           {/* Column 2: Encyclopedia Navigation */}
           <div className="space-y-3">
-            <h2 className="text-xs font-bold tracking-wide text-[var(--ink)] uppercase">
+            <h2 className="text-sm font-bold tracking-wide text-[var(--ink)]">
               {messages.footer.navigationHeading}
             </h2>
-            <ul className="space-y-0.5 text-xs text-[var(--ink-muted)]">
+            <ul className="space-y-0.5 text-sm font-medium text-[var(--ink)]/85">
               <li>
                 <Link href={`/${locale}`} className="inline-flex min-h-[36px] items-center py-1 hover:text-[var(--accent)]">
                   {messages.nav.home}
@@ -80,10 +80,10 @@ export function Footer({ locale, messages }: { locale: Locale; messages: Message
 
           {/* Column 3: Legal & Governance */}
           <div className="space-y-3">
-            <h2 className="text-xs font-bold tracking-wide text-[var(--ink)] uppercase">
+            <h2 className="text-sm font-bold tracking-wide text-[var(--ink)]">
               {messages.footer.legalHeading}
             </h2>
-            <ul className="space-y-0.5 text-xs text-[var(--ink-muted)]">
+            <ul className="space-y-0.5 text-sm font-medium text-[var(--ink)]/85">
               <li>
                 <Link
                   href={`/${locale}/about`}
@@ -117,37 +117,37 @@ export function Footer({ locale, messages }: { locale: Locale; messages: Message
 
           {/* Column 4: Verified Sources & Quranic Sanctity Notice */}
           <div className="space-y-3">
-            <h2 className="text-xs font-bold tracking-wide text-[var(--ink)] uppercase">
+            <h2 className="text-sm font-bold tracking-wide text-[var(--ink)]">
               {messages.footer.sourcesHeading}
             </h2>
-            <ul className="space-y-2 text-xs text-[var(--ink-muted)]">
+            <ul className="space-y-2 text-sm font-medium text-[var(--ink)]/85">
               <li>
                 <a
                   href="https://quran.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-[36px] items-center gap-1 font-medium text-[var(--ink)] hover:text-[var(--accent)]"
+                  className="inline-flex min-h-[36px] items-center gap-1 font-semibold text-[var(--ink)] hover:text-[var(--accent)]"
                 >
                   <span>{messages.footer.sourceQuran}</span>
-                  <ExternalLink className="h-3 w-3" />
+                  <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               </li>
               <li>{messages.footer.sourceIbnKathir}</li>
               <li>{messages.footer.sourceDarIfta}</li>
             </ul>
-            <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)]/75 p-2.5 text-[11px] leading-relaxed text-[var(--ink-muted)]">
+            <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3 text-xs font-medium leading-relaxed text-[var(--ink)]/85">
               {messages.footer.quranTextNotice}
             </p>
           </div>
         </div>
 
         {/* Bottom Rights Signature Bar */}
-        <div className="mt-10 flex flex-col gap-3 border-t border-[var(--border)] pt-6 text-xs text-[var(--ink-muted)] sm:pe-14">
+        <div className="mt-10 flex flex-col gap-3 border-t border-[var(--border)] pt-6 text-sm text-[var(--ink)]/85 sm:pe-14">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-            <p className="font-medium text-[var(--ink)]">{messages.footer.rightsNotice}</p>
-            <p>{messages.brand.sourcesShort}</p>
+            <p className="font-semibold text-[var(--ink)]">{messages.footer.rightsNotice}</p>
+            <p className="text-xs font-medium text-[var(--ink)]/80">{messages.brand.sourcesShort}</p>
           </div>
-          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11.5px]">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium text-[var(--ink)]/80">
             <span>{messages.footer.creditPrefix}</span>
             <a
               href="https://rightadvisorgroup.com/studio"
