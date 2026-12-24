@@ -8,7 +8,7 @@ import { TopicsClient } from "@/components/topics/TopicsClient";
 
 import type { QuranTopicVolume } from "@/types/corpus";
 
-const INITIAL_TOPICS_PASSAGES = 24;
+const INITIAL_TOPICS_PASSAGES = 6;
 
 export async function generateMetadata({
   params,

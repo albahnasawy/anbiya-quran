@@ -21,7 +21,7 @@ interface TopicsClientProps {
   initialVolume: QuranTopicVolume | null;
 }
 
-const PAGE_SIZE = 24;
+const PAGE_SIZE = 6;
 
 export function TopicsClient({
   locale,
