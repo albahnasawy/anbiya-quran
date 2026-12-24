@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import type {
   AnalyticsData,
+  AzkarReelsData,
   LegislationEntry,
   LegislationsData,
   MasterIndexData,
@@ -51,6 +52,10 @@ export function getLegislations(): LegislationsData {
 
 export function getQuranTopics(): QuranTopicsData {
   return readJsonCached<QuranTopicsData>(path.join(CORPUS_DIR, "quran-topics.json"));
+}
+
+export function getAzkarReels(): AzkarReelsData {
+  return readJsonCached<AzkarReelsData>(path.join(CORPUS_DIR, "azkar-reels.json"));
 }
 
 export function getSurahIndex(): SurahIndexItem[] {

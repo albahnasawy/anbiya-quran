@@ -14,7 +14,8 @@
     "about": "Metodoloji",
     "search": "Ara",
     "searchShortcut": "Ctrl+K",
-    "topics": "Kur’an Konuları"
+    "topics": "Kur’an Konuları",
+    "azkar": "Zikir Reels"
   },
   "themes": {
     "label": "Tema",
@@ -62,7 +63,8 @@
     "exploreLegDesc": "Peygamberlere göre ilahi emirler ve Ahkam ayetleri bölümleri.",
     "exploreSurahDesc": "114 surenin tamamında geçen peygamberleri ve etkileşimli grafikleri inceleyin.",
     "exploreCompareDesc": "İki peygamberi ortak sureler, aşamalar ve hükümler açısından karşılaştırın.",
-    "readingTimeUnit": "dk okuma"
+    "readingTimeUnit": "dk okuma",
+    "exploreAzkarDesc": "Sosyal medyada paylaşmaya hazır, peygamber duaları ve sahih zikirlerden oluşan sakin 9:16 dikey videolar."
   },
   "prophet": {
     "backToIndex": "Dizine Dön",
@@ -374,5 +376,25 @@
       "stories-seerah": "Siyer ve Davet Olayları",
       "stories-believers": "Müminler ve Ümmet"
     }
+  },
+  "azkar": {
+    "pageTitle": "Zikir ve Peygamber Duaları Reels",
+    "pageSubtitle": "Kur’an ve sahih sünnetten doğrulanmış 9:16 dikey kartlar ve videolar; izlemeye, indirmeye ve paylaşmaya hazır.",
+    "catAll": "Tümü",
+    "catProphetsDuas": "Peygamber Duaları",
+    "catMorning": "Sabah Zikirleri",
+    "catEvening": "Akşam Zikirleri",
+    "catSleep": "Uyku Zikirleri",
+    "catTasbih": "Kısa Tesbihler",
+    "playPreview": "Tilaveti Dinle",
+    "pausePreview": "Duraklat",
+    "downloadReel": "MP4 İndir",
+    "copyCaption": "Metni ve Etiketleri Kopyala",
+    "copiedCaption": "Kopyalandı!",
+    "shareReel": "Paylaş",
+    "readProphetStory": "Kıssayı Oku",
+    "sourceLabel": "Kaynak",
+    "socialReadyBadge": "9:16 Paylaşıma Hazır",
+    "noVideoYetHint": "npm run reels:generate ile 1080×1920 MP4 + WebP üretip Cloudflare R2’ye yükleyebilirsiniz."
   }
 }

@@ -14,7 +14,8 @@
     "about": "Metodologi",
     "search": "Cari",
     "searchShortcut": "Ctrl+K",
-    "topics": "Topik Al-Quran"
+    "topics": "Topik Al-Quran",
+    "azkar": "Dzikir Reels"
   },
   "themes": {
     "label": "Tema",
@@ -62,7 +63,8 @@
     "exploreLegDesc": "Hukum ilahi per nabi serta bab-bab Ayat al-Ahkam.",
     "exploreSurahDesc": "Jelajahi 114 surah dan lihat nabi yang disebut beserta statistik interaktif.",
     "exploreCompareDesc": "Bandingkan dua nabi secara berdampingan dalam surah, tahap, dan syariat.",
-    "readingTimeUnit": "mnt baca"
+    "readingTimeUnit": "mnt baca",
+    "exploreAzkarDesc": "Reels vertikal 9:16 yang tenang berisi doa para nabi dan dzikir sahih, siap diunduh dan dibagikan."
   },
   "prophet": {
     "backToIndex": "Kembali ke Indeks",
@@ -374,5 +376,25 @@
       "stories-seerah": "Sirah & Peristiwa Dakwah",
       "stories-believers": "Kaum Mukmin & Umat"
     }
+  },
+  "azkar": {
+    "pageTitle": "Reels Dzikir & Doa Para Nabi",
+    "pageSubtitle": "Kartu dan reels vertikal 9:16 bersumber dari Al-Quran dan Sunnah sahih, siap ditonton, diunduh, dan dibagikan.",
+    "catAll": "Semua",
+    "catProphetsDuas": "Doa Para Nabi",
+    "catMorning": "Dzikir Pagi",
+    "catEvening": "Dzikir Petang",
+    "catSleep": "Dzikir Tidur",
+    "catTasbih": "Tasbih Singkat",
+    "playPreview": "Putar Tilawah",
+    "pausePreview": "Jeda",
+    "downloadReel": "Unduh MP4",
+    "copyCaption": "Salin Teks & Tagar",
+    "copiedCaption": "Teks disalin!",
+    "shareReel": "Bagikan",
+    "readProphetStory": "Baca Kisah Nabi",
+    "sourceLabel": "Sumber",
+    "socialReadyBadge": "9:16 Siap Bagikan",
+    "noVideoYetHint": "Buat file MP4 + WebP 1080×1920 dengan npm run reels:generate lalu unggah ke Cloudflare R2."
   }
 }

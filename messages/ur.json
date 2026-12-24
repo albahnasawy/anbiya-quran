@@ -14,7 +14,8 @@
     "about": "منہجِ تدوین",
     "search": "تلاش",
     "searchShortcut": "Ctrl+K",
-    "topics": "قرآنی موضوعات"
+    "topics": "قرآنی موضوعات",
+    "azkar": "اذکار ریلز"
   },
   "themes": {
     "label": "تھیم",
@@ -62,7 +63,8 @@
     "exploreLegDesc": "انبیاء کے لحاظ سے قرآنی احکام اور آیاتِ احکام کے عنوانات۔",
     "exploreSurahDesc": "تمام 114 سورتوں میں انبیاء کا ذکر اور بصری اعداد و شمار۔",
     "exploreCompareDesc": "کسی بھی دو انبیاء کے درمیان مشترک سورتوں اور مراحل کا موازنہ۔",
-    "readingTimeUnit": "منٹ مطالعہ"
+    "readingTimeUnit": "منٹ مطالعہ",
+    "exploreAzkarDesc": "سوشل میڈیا پر شیئر کرنے کے لیے انبیاء کی دعاؤں اور مستند اذکار کی پرسکون عمودی ریلز۔"
   },
   "prophet": {
     "backToIndex": "فہرست پر واپس",
@@ -374,5 +376,25 @@
       "stories-seerah": "سیرت اور واقعاتِ دعوت",
       "stories-believers": "مؤمنین اور امت"
     }
+  },
+  "azkar": {
+    "pageTitle": "اذکار اور انبیاء کی دعاؤں کی ریلز",
+    "pageSubtitle": "قرآن کریم اور صحیح سنت سے ماخوذ مستند 9:16 ریلز، مشاہدے، ڈاؤن لوڈ اور شیئر کرنے کے لیے تیار۔",
+    "catAll": "سب",
+    "catProphetsDuas": "انبیاء کی دعائیں",
+    "catMorning": "صبح کے اذکار",
+    "catEvening": "شام کے اذکار",
+    "catSleep": "سونے کے اذکار",
+    "catTasbih": "مختصر تسبیح",
+    "playPreview": "تلاوت سنیں",
+    "pausePreview": "روکیں",
+    "downloadReel": "MP4 ڈاؤن لوڈ",
+    "copyCaption": "متن اور ہیش ٹیگ کاپی کریں",
+    "copiedCaption": "کاپی ہو گیا!",
+    "shareReel": "شیئر کریں",
+    "readProphetStory": "نبی کا قصہ پڑھیں",
+    "sourceLabel": "ماخذ",
+    "socialReadyBadge": "9:16 تیار",
+    "noVideoYetHint": "npm run reels:generate سے 1080×1920 ویڈیو اور WebP تیار کر کے Cloudflare R2 پر اپلوڈ کریں۔"
   }
 }

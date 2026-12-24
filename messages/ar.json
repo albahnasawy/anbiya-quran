@@ -14,7 +14,8 @@
     "about": "عن المنهج",
     "search": "بحث شامل",
     "searchShortcut": "Ctrl+K",
-    "topics": "موضوعات القرآن"
+    "topics": "موضوعات القرآن",
+    "azkar": "أذكار وريلز"
   },
   "themes": {
     "label": "المظهر",
@@ -62,7 +63,8 @@
     "exploreLegDesc": "أحكام وأوامر ونواهي الآيات موزعة على الأنبياء، مع أبواب آيات الأحكام في القرآن.",
     "exploreSurahDesc": "تصفح السور الـ 114 واكتشف الأنبياء المذكورين فيها مع إحصائيات تفاعلية.",
     "exploreCompareDesc": "قارن بين أي نبيين في السور المشتركة والمراحل والصلات والتشريعات.",
-    "readingTimeUnit": "دقيقة للقراءة"
+    "readingTimeUnit": "دقيقة للقراءة",
+    "exploreAzkarDesc": "ريلز عمودية هادئة للأذكار وأدعية الأنبياء جاهزة للمشاهدة والتحميل والنشر على السوشيال ميديا."
   },
   "prophet": {
     "backToIndex": "العودة للفهرس",
@@ -374,5 +376,25 @@
       "stories-seerah": "السيرة وأحداث الدعوة",
       "stories-believers": "المؤمنون والأمة"
     }
+  },
+  "azkar": {
+    "pageTitle": "ريلز الأذكار وأدعية الأنبياء",
+    "pageSubtitle": "مقاطع عمودية 9:16 موثّقة من القرآن والسنة الصحيحة، جاهزة للمشاهدة الهادئة والتحميل والمشاركة المباشرة على السوشيال ميديا.",
+    "catAll": "الكل",
+    "catProphetsDuas": "أدعية الأنبياء",
+    "catMorning": "أذكار الصباح",
+    "catEvening": "أذكار المساء",
+    "catSleep": "أذكار النوم",
+    "catTasbih": "تسابيح قصيرة",
+    "playPreview": "تشغيل التلاوة",
+    "pausePreview": "إيقاف مؤقت",
+    "downloadReel": "تحميل MP4",
+    "copyCaption": "نسخ النص والهاشتاجات",
+    "copiedCaption": "تم نسخ الوصف!",
+    "shareReel": "مشاركة",
+    "readProphetStory": "اقرأ قصة النبي",
+    "sourceLabel": "المصدر",
+    "socialReadyBadge": "9:16 جاهز للنشر",
+    "noVideoYetHint": "يمكنك توليد ملفات الفيديو (1080×1920 MP4 + WebP) تلقائياً بالأمر npm run reels:generate ثم رفعها إلى Cloudflare R2."
   }
 }

@@ -11,6 +11,7 @@ import {
   Compass,
   GitBranch,
   LayoutGrid,
+  PlayCircle,
   Scale,
   Search,
   Sparkles,
@@ -449,8 +450,14 @@ export function ProphetIndexClient({
         <h2 className="text-xl font-bold text-[var(--ink)]">
           {messages.home.exploreSectionsTitle}
         </h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {[
+            {
+              href: `/${locale}/azkar`,
+              title: messages.nav.azkar,
+              desc: messages.home.exploreAzkarDesc,
+              icon: PlayCircle,
+            },
             {
               href: `/${locale}/relationships`,
               title: messages.nav.relationships,

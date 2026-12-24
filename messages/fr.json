@@ -14,7 +14,8 @@
     "about": "Méthodologie",
     "search": "Rechercher",
     "searchShortcut": "Ctrl+K",
-    "topics": "Thèmes"
+    "topics": "Thèmes",
+    "azkar": "Rappels"
   },
   "themes": {
     "label": "Thème",
@@ -62,7 +63,8 @@
     "exploreLegDesc": "Prescriptions divines par prophète et chapitres d'Ayat al-Ahkam.",
     "exploreSurahDesc": "Parcourez les 114 sourates pour voir quels prophètes y figurent.",
     "exploreCompareDesc": "Comparez deux prophètes côte à côte : sourates communes, étapes et lois.",
-    "readingTimeUnit": "min de lecture"
+    "readingTimeUnit": "min de lecture",
+    "exploreAzkarDesc": "Reels verticaux 9:16 apaisants d’invocations des prophètes et de rappels authentiques, prêts à partager."
   },
   "prophet": {
     "backToIndex": "Retour à l'index",
@@ -374,5 +376,25 @@
       "stories-seerah": "Sîra et Événements de la Mission",
       "stories-believers": "Les Croyants et la Communauté"
     }
+  },
+  "azkar": {
+    "pageTitle": "Reels de Rappels & Invocations",
+    "pageSubtitle": "Cartes et reels verticaux 9:16 tirés du Coran et de la Sunna authentique, prêts à regarder, télécharger et partager.",
+    "catAll": "Tout",
+    "catProphetsDuas": "Invocations des Prophètes",
+    "catMorning": "Matin",
+    "catEvening": "Soir",
+    "catSleep": "Avant de dormir",
+    "catTasbih": "Courts rappels",
+    "playPreview": "Écouter",
+    "pausePreview": "Pause",
+    "downloadReel": "Télécharger MP4",
+    "copyCaption": "Copier le texte & hashtags",
+    "copiedCaption": "Copié !",
+    "shareReel": "Partager",
+    "readProphetStory": "Lire le récit du prophète",
+    "sourceLabel": "Source",
+    "socialReadyBadge": "9:16 Prêt à partager",
+    "noVideoYetHint": "Générez les fichiers MP4 + WebP 1080×1920 avec npm run reels:generate puis téléversez-les sur Cloudflare R2."
   }
 }

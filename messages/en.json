@@ -14,7 +14,8 @@
     "about": "Methodology",
     "search": "Search",
     "searchShortcut": "Ctrl+K",
-    "topics": "Quran Topics"
+    "topics": "Quran Topics",
+    "azkar": "Azkar Reels"
   },
   "themes": {
     "label": "Theme",
@@ -62,7 +63,8 @@
     "exploreLegDesc": "Comprehensive Quranic divine rulings organized by prophet and Ayat al-Ahkam chapters.",
     "exploreSurahDesc": "Browse all 114 Surahs to see which prophets appear in each, plus analytical charts.",
     "exploreCompareDesc": "Compare any two prophets side-by-side across Surahs, stages, and rulings.",
-    "readingTimeUnit": "min read"
+    "readingTimeUnit": "min read",
+    "exploreAzkarDesc": "Serene vertical 9:16 reels of verified Azkar and Prophets’ duas, ready to watch, download, and share on social media."
   },
   "prophet": {
     "backToIndex": "Back to Index",
@@ -374,5 +376,25 @@
       "stories-seerah": "Seerah & Mission Events",
       "stories-believers": "The Believers & The Ummah"
     }
+  },
+  "azkar": {
+    "pageTitle": "Azkar & Prophets’ Duas Reels",
+    "pageSubtitle": "Verified 9:16 vertical cards and reels from the Noble Quran and Sahih Sunnah, ready for calm viewing, download, and social sharing.",
+    "catAll": "All",
+    "catProphetsDuas": "Prophets’ Duas",
+    "catMorning": "Morning Azkar",
+    "catEvening": "Evening Azkar",
+    "catSleep": "Sleep Azkar",
+    "catTasbih": "Short Tasbih",
+    "playPreview": "Play Recitation",
+    "pausePreview": "Pause",
+    "downloadReel": "Download MP4",
+    "copyCaption": "Copy Caption & Hashtags",
+    "copiedCaption": "Caption copied!",
+    "shareReel": "Share",
+    "readProphetStory": "Read Prophet’s Story",
+    "sourceLabel": "Source",
+    "socialReadyBadge": "9:16 Social Ready",
+    "noVideoYetHint": "Generate 1080×1920 MP4 + WebP files locally with npm run reels:generate and upload them to Cloudflare R2."
   }
 }

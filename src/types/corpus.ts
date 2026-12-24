@@ -349,3 +349,37 @@ export interface QuranTopicsData {
   totalVolumes: number;
   volumes: QuranTopicVolume[];
 }
+
+export type AzkarReelCategory =
+  | "prophets-duas"
+  | "morning"
+  | "evening"
+  | "sleep"
+  | "tasbih";
+
+export interface AzkarReelItem {
+  id: string;
+  category: AzkarReelCategory;
+  titleAr: string;
+  titleEn: string;
+  textAr: string;
+  sourceAr: string;
+  sourceEn: string;
+  captionAr: string;
+  captionEn: string;
+  hashtags: string[];
+  prophetSlug?: string;
+  durationSec: number;
+  theme: "emerald" | "paper" | "night";
+  mediaKey: string;
+  audioUrls: string[];
+  repeatNoteAr?: string;
+  repeatNoteEn?: string;
+}
+
+export interface AzkarReelsData {
+  titleAr: string;
+  titleEn: string;
+  totalReels: number;
+  reels: AzkarReelItem[];
+}

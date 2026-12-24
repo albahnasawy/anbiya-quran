@@ -51,6 +51,11 @@ export function Footer({ locale, messages }: { locale: Locale; messages: Message
                 </Link>
               </li>
               <li>
+                <Link href={`/${locale}/azkar`} className="inline-flex min-h-[36px] items-center py-1 hover:text-[var(--accent)]">
+                  {messages.nav.azkar}
+                </Link>
+              </li>
+              <li>
                 <Link href={`/${locale}/relationships`} className="inline-flex min-h-[36px] items-center py-1 hover:text-[var(--accent)]">
                   {messages.nav.relationships}
                 </Link>

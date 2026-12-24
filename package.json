@@ -11,7 +11,8 @@
     "corpus:fetch": "node scripts/fetch-instinct-files.mjs",
     "corpus:parse": "node scripts/parse-corpus.mjs",
     "corpus:derive": "node scripts/build-derived-indexes.mjs",
-    "corpus:verify": "node scripts/verify-corpus.mjs"
+    "corpus:verify": "node scripts/verify-corpus.mjs",
+    "reels:generate": "node scripts/generate-azkar-reels.mjs"
   },
   "dependencies": {
     "isomorphic-dompurify": "^2.22.0",

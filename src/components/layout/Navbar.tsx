@@ -13,6 +13,7 @@ import {
   Info,
   Menu,
   Moon,
+  PlayCircle,
   Scale,
   Search,
   Sparkles,
@@ -63,6 +64,7 @@ export function Navbar({ locale, messages }: NavbarProps) {
   const navItems = [
     { href: `/${locale}`, label: messages.nav.home, icon: SwatchBook, exact: true },
     { href: `/${locale}/topics`, label: messages.nav.topics, icon: Sparkles },
+    { href: `/${locale}/azkar`, label: messages.nav.azkar, icon: PlayCircle },
     { href: `/${locale}/relationships`, label: messages.nav.relationships, icon: GitBranch },
     { href: `/${locale}/legislations`, label: messages.nav.legislations, icon: Scale },
     { href: `/${locale}/explorer`, label: messages.nav.explorer, icon: Compass },

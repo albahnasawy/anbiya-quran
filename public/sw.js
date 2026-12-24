@@ -1,4 +1,4 @@
-const CACHE_NAME = "anbiya-quran-v28";
+const CACHE_NAME = "anbiya-quran-v29";
 const PRECACHE_URLS = [
   "/",
   "/ar",
@@ -36,8 +36,12 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Never intercept Next.js RSC flight data requests with stale cache
-  if (request.headers.get("RSC") === "1" || url.searchParams.has("_rsc")) {
+  // Never intercept Next.js RSC flight data requests or video files with stale cache
+  if (
+    request.headers.get("RSC") === "1" ||
+    url.searchParams.has("_rsc") ||
+    url.pathname.endsWith(".mp4")
+  ) {
     return;
   }
 
