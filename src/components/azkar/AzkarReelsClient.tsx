@@ -66,11 +66,15 @@ export function AzkarReelsClient({
   const categories: Array<{ id: "all" | AzkarReelCategory; label: string }> = [
     { id: "all", label: az.catAll },
     { id: "prophets-duas", label: az.catProphetsDuas },
+    { id: "patience", label: az.catPatience },
     { id: "morning", label: az.catMorning },
     { id: "evening", label: az.catEvening },
     { id: "sleep", label: az.catSleep },
     { id: "tasbih", label: az.catTasbih },
   ];
+
+  const hasMultiReciter = (reel: AzkarReelItem) =>
+    reel.audioUrls.some((u) => u.includes("/Alafasy_128kbps/"));
 
   const categoryLabel = (cat: AzkarReelCategory) =>
     categories.find((c) => c.id === cat)?.label || cat;
@@ -116,20 +120,21 @@ export function AzkarReelsClient({
   }
 
   function getReelVideoUrl(reel: AzkarReelItem, reciter: ReelReciterKey) {
-    if (reciter === "alafasy" || reel.audioUrls.length === 0) {
+    if (reciter === "alafasy" || !hasMultiReciter(reel)) {
       return `${cdnBaseUrl}/${reel.mediaKey}.mp4`;
     }
     return `${cdnBaseUrl}/${reciter}/${reel.mediaKey}.mp4`;
   }
 
   function getReelFilename(reel: AzkarReelItem, reciter: ReelReciterKey) {
-    if (reciter === "alafasy" || reel.audioUrls.length === 0) {
+    if (reciter === "alafasy" || !hasMultiReciter(reel)) {
       return `${reel.id}.mp4`;
     }
     return `${reel.id}-${reciter}.mp4`;
   }
 
   function getAudioUrlForReciter(url: string, reciter: ReelReciterKey) {
+    if (!url.includes("/Alafasy_128kbps/")) return url;
     const folder =
       REEL_RECITERS.find((r) => r.key === reciter)?.everyAyahFolder ?? "Alafasy_128kbps";
     return url.replace("Alafasy_128kbps", folder);
@@ -431,7 +436,7 @@ export function AzkarReelsClient({
                   </p>
                 </div>
 
-                {selectedReel.audioUrls.length > 0 && (
+                {hasMultiReciter(selectedReel) && (
                   <div className="space-y-2 rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-3.5">
                     <div className="flex items-center gap-1.5 text-xs font-semibold text-[var(--ink)]">
                       <Volume2 className="h-3.5 w-3.5 text-[var(--accent)]" />

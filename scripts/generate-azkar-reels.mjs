@@ -29,6 +29,10 @@ const BG_MAP = {
   emerald: "makkah-emerald.webp",
   night: "madinah-night.webp",
   paper: "islamic-paper.webp",
+  "blue-quran": "blue-quran.webp",
+  "waqar-charcoal": "waqar-charcoal.webp",
+  "fajr-sakina": "fajr-sakina.webp",
+  "obsidian-mushaf": "obsidian-mushaf.webp",
 };
 
 const bgCache = new Map();
@@ -139,6 +143,79 @@ function getThemeColors(theme) {
       gold: "#a98142",
       border: "rgba(169, 129, 66, 0.35)",
       cardBg: "rgba(255, 255, 255, 0.72)",
+      scrimCss: "rgba(246, 242, 235, 0.08)",
+      centerCss: "margin: auto 0; padding: 52px 34px; background: transparent; border: none;",
+      paddingCss: "180px 128px 180px",
+      textShadowCss: "none",
+      repeatBg: "rgba(255,255,255,0.55)",
+    };
+  }
+  if (theme === "blue-quran") {
+    return {
+      bg: "#09142a",
+      bg2: "#050b18",
+      ink: "#f7f1e3",
+      muted: "#c2cfe2",
+      accent: "#e6c373",
+      gold: "#e6c373",
+      border: "rgba(230, 195, 115, 0.36)",
+      cardBg: "rgba(9, 20, 42, 0.45)",
+      scrimCss: "rgba(6, 14, 30, 0.04)",
+      centerCss: "margin: auto 0; padding: 44px 28px; background: transparent; border: none;",
+      paddingCss: "260px 124px 205px",
+      textShadowCss: "0 2px 12px rgba(4, 10, 24, 0.55)",
+      repeatBg: "rgba(9, 20, 42, 0.55)",
+    };
+  }
+  if (theme === "waqar-charcoal") {
+    return {
+      bg: "#111315",
+      bg2: "#08090b",
+      ink: "#f2efe9",
+      muted: "#a8a298",
+      accent: "#c9bfb0",
+      gold: "#c9bfb0",
+      border: "rgba(201, 191, 176, 0.34)",
+      cardBg: "rgba(15, 17, 20, 0.55)",
+      scrimCss: "transparent",
+      centerCss: "margin: auto 0; padding: 52px 26px; background: transparent; border: none;",
+      paddingCss: "175px 124px 170px",
+      textShadowCss: "0 2px 10px rgba(0, 0, 0, 0.38)",
+      repeatBg: "rgba(15, 17, 20, 0.65)",
+    };
+  }
+  if (theme === "obsidian-mushaf") {
+    return {
+      bg: "#101614",
+      bg2: "#090d0c",
+      ink: "#f6f0e4",
+      muted: "#bfb7a8",
+      accent: "#e2be70",
+      gold: "#e2be70",
+      border: "rgba(226, 190, 112, 0.36)",
+      cardBg: "rgba(12, 18, 16, 0.55)",
+      scrimCss: "rgba(10, 14, 13, 0.02)",
+      centerCss: "margin: auto 0; padding: 52px 26px; background: transparent; border: none;",
+      paddingCss: "195px 140px 190px",
+      textShadowCss: "0 2px 10px rgba(0, 0, 0, 0.45)",
+      repeatBg: "rgba(12, 18, 16, 0.65)",
+    };
+  }
+  if (theme === "fajr-sakina") {
+    return {
+      bg: "#0a1b2a",
+      bg2: "#06101a",
+      ink: "#faf5ea",
+      muted: "#d2dce2",
+      accent: "#e8c684",
+      gold: "#e8c684",
+      border: "rgba(232, 198, 132, 0.36)",
+      cardBg: "rgba(8, 22, 32, 0.48)",
+      scrimCss: "linear-gradient(180deg, rgba(6,16,26,0.34) 0%, rgba(6,16,26,0.18) 46%, rgba(6,16,26,0.06) 72%, rgba(5,10,15,0.42) 100%)",
+      centerCss: "margin-top: 112px; margin-bottom: auto; padding: 54px 36px; border-radius: 32px; border: 1.5px solid rgba(232, 198, 132, 0.36); background: rgba(8, 22, 32, 0.48); backdrop-filter: blur(8px);",
+      paddingCss: "130px 88px 115px",
+      textShadowCss: "0 2px 14px rgba(0, 0, 0, 0.50)",
+      repeatBg: "rgba(8, 22, 32, 0.55)",
     };
   }
   if (theme === "night") {
@@ -151,6 +228,11 @@ function getThemeColors(theme) {
       gold: "#d9b46e",
       border: "rgba(217, 180, 110, 0.32)",
       cardBg: "rgba(22, 33, 29, 0.72)",
+      scrimCss: "linear-gradient(180deg, rgba(6,24,17,0.72) 0%, rgba(6,24,17,0.58) 46%, rgba(6,24,17,0.22) 72%, rgba(6,24,17,0.72) 100%)",
+      centerCss: "margin-top: 70px; margin-bottom: auto; padding: 50px 46px; border-radius: 32px; border: 1.5px solid rgba(217,180,110,0.34); background: rgba(7,24,18,0.46); backdrop-filter: blur(6px);",
+      paddingCss: "130px 88px 110px",
+      textShadowCss: "0 2px 14px rgba(0, 0, 0, 0.5)",
+      repeatBg: "rgba(6,24,17,0.45)",
     };
   }
   return {
@@ -162,16 +244,22 @@ function getThemeColors(theme) {
     gold: "#e5c683",
     border: "rgba(217, 180, 110, 0.4)",
     cardBg: "rgba(255, 255, 255, 0.06)",
+    scrimCss: "linear-gradient(180deg, rgba(6,24,17,0.72) 0%, rgba(6,24,17,0.58) 46%, rgba(6,24,17,0.22) 72%, rgba(6,24,17,0.72) 100%)",
+    centerCss: "margin-top: 70px; margin-bottom: auto; padding: 50px 46px; border-radius: 32px; border: 1.5px solid rgba(217,180,110,0.34); background: rgba(7,24,18,0.46); backdrop-filter: blur(6px);",
+    paddingCss: "130px 88px 110px",
+    textShadowCss: "0 2px 14px rgba(0, 0, 0, 0.5)",
+    repeatBg: "rgba(6,24,17,0.45)",
   };
 }
 
 function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
   const c = getThemeColors(reel.theme);
-  const isPaper = reel.theme === "paper";
   const bgUri = getBgDataUri(reel.theme);
   const textLen = reel.textAr.length;
-  const fontSizePx =
+  const computedFontPx =
     textLen > 240 ? 44 : textLen > 160 ? 52 : textLen > 100 ? 60 : 70;
+  const fontSizePx = reel.fontSizePx || computedFontPx;
+  const qcfFontSizePx = reel.fontSizePx || Math.round(computedFontPx * 1.06);
 
   const useQcf =
     Array.isArray(reel.verseKeys) &&
@@ -217,16 +305,10 @@ function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
     verseInnerHtml = escapeHtml(reel.textAr);
   }
 
-  const scrimCss = isPaper
-    ? "rgba(246, 242, 235, 0.08)"
-    : "linear-gradient(180deg, rgba(6,24,17,0.72) 0%, rgba(6,24,17,0.58) 46%, rgba(6,24,17,0.22) 72%, rgba(6,24,17,0.72) 100%)";
-
-  const centerLayout = isPaper
-    ? "margin: auto 0; padding: 52px 34px; background: transparent; border: none;"
-    : "margin-top: 70px; margin-bottom: auto; padding: 50px 46px; border-radius: 32px; border: 1.5px solid rgba(217,180,110,0.34); background: rgba(7,24,18,0.46); backdrop-filter: blur(6px);";
-
-  const paddingCss = isPaper ? "180px 128px 180px" : "130px 88px 110px";
-  const textShadowCss = isPaper ? "none" : "0 2px 14px rgba(0, 0, 0, 0.5)";
+  const scrimCss = c.scrimCss;
+  const centerLayout = c.centerCss;
+  const paddingCss = c.paddingCss;
+  const textShadowCss = c.textShadowCss;
 
   return `<!doctype html>
 <html lang="ar" dir="rtl">
@@ -311,8 +393,8 @@ function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
     text-shadow: ${textShadowCss};
   }
   .verse-qcf {
-    font-size: ${Math.round(fontSizePx * 1.06)}px;
-    line-height: 2.25;
+    font-size: ${qcfFontSizePx}px;
+    line-height: 2.28;
     word-spacing: 0;
     letter-spacing: 0;
     font-synthesis: none;
@@ -322,7 +404,7 @@ function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    margin-inline: 6px;
+    margin-inline: 8px;
     line-height: 1;
     font-weight: 400;
     font-synthesis: none;
@@ -336,7 +418,7 @@ function buildReelHtml(reel, fontDataUri, qcfVerseMap) {
     font-size: 26px;
     color: ${c.gold};
     font-weight: 600;
-    background: ${isPaper ? "rgba(255,255,255,0.55)" : "rgba(6,24,17,0.45)"};
+    background: ${c.repeatBg};
   }
   .bottom {
     text-align: center;
@@ -417,7 +499,7 @@ async function launchBrowser() {
 }
 
 async function downloadFile(url, destPath) {
-  const res = await fetch(url);
+  const res = await fetch(url, { redirect: "follow" });
   if (!res.ok) throw new Error(`HTTP ${res.status} downloading ${url}`);
   const buf = Buffer.from(await res.arrayBuffer());
   fs.writeFileSync(destPath, buf);
@@ -452,7 +534,10 @@ async function buildAudio(reel, tmpDir, reciterFolder) {
 
   const partPaths = [];
   for (let i = 0; i < reel.audioUrls.length; i++) {
-    const url = reel.audioUrls[i].replace("/Alafasy_128kbps/", `/${reciterFolder}/`);
+    const raw = reel.audioUrls[i];
+    const url = raw.includes("/Alafasy_128kbps/")
+      ? raw.replace("/Alafasy_128kbps/", `/${reciterFolder}/`)
+      : raw;
     const dest = path.join(tmpDir, `${reel.id}-part-${i}.mp3`);
     await downloadFile(url, dest);
     partPaths.push(dest);

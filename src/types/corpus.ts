@@ -352,6 +352,7 @@ export interface QuranTopicsData {
 
 export type AzkarReelCategory =
   | "prophets-duas"
+  | "patience"
   | "morning"
   | "evening"
   | "sleep"
@@ -370,10 +371,18 @@ export interface AzkarReelItem {
   hashtags: string[];
   prophetSlug?: string;
   durationSec: number;
-  theme: "emerald" | "paper" | "night";
+  theme:
+    | "emerald"
+    | "paper"
+    | "night"
+    | "blue-quran"
+    | "waqar-charcoal"
+    | "fajr-sakina"
+    | "obsidian-mushaf";
   mediaKey: string;
   audioUrls: string[];
   verseKeys?: string[];
+  fontSizePx?: number;
   repeatNoteAr?: string;
   repeatNoteEn?: string;
 }
