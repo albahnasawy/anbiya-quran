@@ -75,6 +75,7 @@ export function AzkarReelsClient({
   ];
 
   const hasMultiReciter = (reel: AzkarReelItem) =>
+    reel.multiReciter !== false &&
     reel.audioUrls.some((u) => u.includes("/Alafasy_128kbps/"));
 
   const categoryLabel = (cat: AzkarReelCategory) =>

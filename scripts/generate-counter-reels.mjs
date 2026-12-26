@@ -101,6 +101,9 @@ const PRESETS = [
     hadithAr: "«كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَـٰنِ»",
     sourceAr: "صحيح البخاري (6406) — صحيح مسلم (2694)",
     audioUrl: "https://www.hisnmuslim.com/audio/ar/256.mp3",
+    introLocalFile: "data/azkar-audio/tasbih-intro.mp3",
+    spokenDhikrFile: "data/azkar-audio/tasbih-once.mp3",
+    spokenGapSec: 0.22,
   },
   {
     id: "hamd-counter",
@@ -128,6 +131,8 @@ const PRESETS = [
     verseFontPx: 54,
     sourceAr: "سورة الفاتحة — الآية 2",
     audioUrl: "https://everyayah.com/data/Alafasy_128kbps/001002.mp3",
+    spokenDhikrFile: "data/azkar-audio/hamd-once.mp3",
+    spokenGapSec: 0.18,
   },
   {
     id: "takbir-counter",
@@ -158,6 +163,8 @@ const PRESETS = [
     verseFontPx: 58,
     sourceAr: "سورة المدثر — الآية 3",
     audioUrl: "https://everyayah.com/data/Alafasy_128kbps/074003.mp3",
+    spokenDhikrFile: "data/azkar-audio/takbir-once.mp3",
+    spokenGapSec: 0.18,
   },
 ];
 
@@ -342,8 +349,9 @@ function synthesizeCounterSfx(destPath, totalDur, countStart, countStep, repeatC
     }
   }
 
-  // 3) Warm peaceful harmonic chime at completion (count 33)
-  const chimeTime = countStart + (repeatCount - 1) * countStep + 0.08;
+  // 3) Warm peaceful harmonic chime at completion (after final count completes)
+  const chimeTime =
+    (typeof arguments[5] === "number" ? arguments[5] : countStart + (repeatCount - 1) * countStep + 0.08);
   const cStart = Math.floor(chimeTime * SAMPLE_RATE);
   const chimeLen = Math.floor(2.0 * SAMPLE_RATE);
   const notes = [
@@ -1262,9 +1270,28 @@ function buildCounterHtml(preset, uthmanicUri, qcfVerseMap, timing, style = "flo
       }
     }
 
+    // 2b) Subtle breathing golden glow on supporting verse/hadith card during intro recitation
+    const supCard = document.querySelector(".support-card");
+    if (supCard && T.introStart !== undefined && t >= T.introStart && t < T.countStart) {
+      const pulseIntro = 0.55 + 0.45 * Math.sin(t * 2.8);
+      supCard.style.borderColor = "rgba(250, 227, 166, " + (0.55 + pulseIntro * 0.30).toFixed(2) + ")";
+      supCard.style.boxShadow = "0 14px 36px rgba(0,0,0,0.34), 0 0 " + Math.round(18 + pulseIntro * 18) + "px rgba(231, 197, 116, 0.32)";
+    } else if (supCard) {
+      supCard.style.borderColor = "";
+      supCard.style.boxShadow = "";
+    }
+
     // 5) Karaoke active word highlight
     if (KARAOKE_COUNT > 0) {
-      const activeIdx = count > 0 ? (count - 1) % KARAOKE_COUNT : -1;
+      let activeIdx = -1;
+      if (count > 0) {
+        if (T.spokenDur && T.spokenDur > 0 && t < T.countStart + REPEAT * T.countStep) {
+          const frac = clamp(beatAge / T.spokenDur, 0, 0.9999);
+          activeIdx = Math.floor(frac * KARAOKE_COUNT);
+        } else {
+          activeIdx = (count - 1) % KARAOKE_COUNT;
+        }
+      }
       for (let i = 0; i < KARAOKE_COUNT; i++) {
         const kp = document.getElementById("kp-" + i);
         if (!kp) continue;
@@ -1371,6 +1398,92 @@ function probeDurationSec(filePath) {
   ).trim();
   const n = Number(out);
   return Number.isFinite(n) && n > 0 ? n : null;
+}
+
+function decodeToStereoFloat32(audioPath, tmpDir, tag) {
+  const rawPath = path.join(tmpDir, `${tag}.f32`);
+  execFileSync(
+    "ffmpeg",
+    ["-y", "-i", audioPath, "-f", "f32le", "-acodec", "pcm_f32le", "-ac", "2", "-ar", String(SAMPLE_RATE), rawPath],
+    { stdio: "ignore" }
+  );
+  const buf = fs.readFileSync(rawPath);
+  fs.rmSync(rawPath, { force: true });
+  return new Float32Array(buf.buffer, buf.byteOffset, Math.floor(buf.byteLength / 4));
+}
+
+function addClipIntoStereo(L, R, clipStereo, startSec, gain = 1.0) {
+  const startIdx = Math.floor(startSec * SAMPLE_RATE);
+  const frames = Math.floor(clipStereo.length / 2);
+  for (let i = 0; i < frames; i++) {
+    const idx = startIdx + i;
+    if (idx < 0 || idx >= L.length) continue;
+    L[idx] += clipStereo[i * 2] * gain;
+    R[idx] += clipStereo[i * 2 + 1] * gain;
+  }
+}
+
+async function buildSpoken33Audio(preset, reciterFolder, tmpDir, timing) {
+  const sfxWav = path.join(tmpDir, `${preset.id}-sfx.wav`);
+  const chimeTime = timing.countStart + (preset.repeatCount - 1) * timing.countStep + timing.spokenDur + 0.08;
+  synthesizeCounterSfx(
+    sfxWav,
+    timing.totalDur,
+    timing.countStart,
+    timing.countStep,
+    preset.repeatCount,
+    chimeTime
+  );
+
+  // Prepare intro verse/hadith audio
+  let introPath;
+  if (preset.introLocalFile) {
+    introPath = path.resolve(ROOT, preset.introLocalFile);
+  } else {
+    const resolvedUrl = preset.audioUrl.includes("/Alafasy_128kbps/")
+      ? preset.audioUrl.replace("/Alafasy_128kbps/", `/${reciterFolder}/`)
+      : preset.audioUrl;
+    introPath = path.join(tmpDir, `${preset.id}-intro.mp3`);
+    if (!fs.existsSync(introPath)) await downloadFile(resolvedUrl, introPath);
+  }
+  const spokenPath = path.resolve(ROOT, preset.spokenDhikrFile);
+
+  // Sample-accurate stereo PCM assembly: intro verse/hadith + 33x spoken Dhikr!
+  const totalSamples = Math.ceil(timing.totalDur * SAMPLE_RATE);
+  const vL = new Float32Array(totalSamples);
+  const vR = new Float32Array(totalSamples);
+
+  const introPcm = decodeToStereoFloat32(introPath, tmpDir, `${preset.id}-intro`);
+  const spokenPcm = decodeToStereoFloat32(spokenPath, tmpDir, `${preset.id}-spoken`);
+
+  addClipIntoStereo(vL, vR, introPcm, timing.introStart, 1.0);
+  for (let c = 0; c < preset.repeatCount; c++) {
+    const t0 = timing.countStart + c * timing.countStep;
+    addClipIntoStereo(vL, vR, spokenPcm, t0, 1.0);
+  }
+
+  const voiceWav = path.join(tmpDir, `${preset.id}-voice.wav`);
+  writeStereoWav(voiceWav, vL, vR);
+
+  const mixedWav = path.join(tmpDir, `${preset.id}-mixed-spoken33.wav`);
+  const fadeOutSt = Math.max(1, timing.totalDur - 0.85).toFixed(2);
+  execFileSync(
+    "ffmpeg",
+    [
+      "-y",
+      "-i", sfxWav,
+      "-i", voiceWav,
+      "-filter_complex",
+      `[0:a]volume=0.28[sfx];[1:a]volume=1.0[vox];[sfx][vox]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.95,afade=t=out:st=${fadeOutSt}:d=0.8[out]`,
+      "-map", "[out]",
+      "-t", String(timing.totalDur),
+      "-ar", String(SAMPLE_RATE),
+      "-ac", "2",
+      mixedWav,
+    ],
+    { stdio: "ignore" }
+  );
+  return mixedWav;
 }
 
 async function buildMixedAudio(preset, reciterFolder, tmpDir, timing, customAudioPath = null, suffix = "") {
@@ -1520,7 +1633,7 @@ async function launchBrowser() {
   throw new Error("Could not launch Edge, Chrome, or Playwright Chromium.");
 }
 
-function encodeFramesToMp4(page, totalFrames, audioPath, mp4Path, storyboardConfig) {
+function encodeFramesToMp4(page, totalFrames, audioPath, mp4Path, storyboardConfig, crf = 21, presetName = "medium") {
   return new Promise(async (resolve, reject) => {
     const ffmpeg = spawn(
       "ffmpeg",
@@ -1532,8 +1645,8 @@ function encodeFramesToMp4(page, totalFrames, audioPath, mp4Path, storyboardConf
         "-i", "pipe:0",
         "-i", audioPath,
         "-c:v", "libx264",
-        "-preset", "medium",
-        "-crf", "21",
+        "-preset", presetName,
+        "-crf", String(crf),
         "-pix_fmt", "yuv420p",
         "-c:a", "aac",
         "-b:a", "128k",
@@ -1627,9 +1740,30 @@ async function main() {
         outroStart: 24.6,
         totalDur: 28.0,
       };
-      const isMulti = !customAudio && allReciters && Boolean(preset.audioUrl?.includes("/Alafasy_128kbps/"));
+      const isSpoken33 = Boolean(!customAudio && preset.spokenDhikrFile);
+      const isMulti = !customAudio && !isSpoken33 && allReciters && Boolean(preset.audioUrl?.includes("/Alafasy_128kbps/"));
 
-      if (customAudio) {
+      if (isSpoken33) {
+        let introDur = 0;
+        if (preset.introLocalFile) {
+          introDur = probeDurationSec(path.resolve(ROOT, preset.introLocalFile)) || 0;
+        } else if (preset.audioUrl) {
+          const probeUrl = preset.audioUrl.includes("/Alafasy_128kbps/")
+            ? preset.audioUrl.replace("/Alafasy_128kbps/", `/${reciterFolder}/`)
+            : preset.audioUrl;
+          const introPath = path.join(tmpDir, `${preset.id}-intro.mp3`);
+          await downloadFile(probeUrl, introPath);
+          introDur = probeDurationSec(introPath) || 0;
+        }
+        const spokenDur = probeDurationSec(path.resolve(ROOT, preset.spokenDhikrFile)) || 1.5;
+        const gap = preset.spokenGapSec ?? 0.18;
+        timing.introStart = 0.8;
+        timing.spokenDur = Number(spokenDur.toFixed(3));
+        timing.countStart = Number((timing.introStart + introDur + 0.65).toFixed(2));
+        timing.countStep = Number((spokenDur + gap).toFixed(3));
+        timing.outroStart = Number((timing.countStart + preset.repeatCount * timing.countStep + 1.4).toFixed(1));
+        timing.totalDur = Number((timing.outroStart + 3.4).toFixed(1));
+      } else if (customAudio) {
         const recDur = probeDurationSec(customAudio) || 0;
         const minOutroStart = Math.max(24.6, timing.countStart + recDur + 1.0);
         timing.outroStart = Math.ceil(minOutroStart * 10) / 10;
@@ -1711,6 +1845,13 @@ async function main() {
         }
         const webpKB = Math.round(fs.statSync(posterWebp).size / 1024);
         console.log(`done (WebP ${webpKB}KB)`);
+      } else if (isSpoken33) {
+        const audioPath = await buildSpoken33Audio(preset, reciterFolder, tmpDir, timing);
+        const mp4Path = path.join(outDir, `${preset.id}.mp4`);
+        await encodeFramesToMp4(page, totalFrames, audioPath, mp4Path, sbConfig, 23, "fast");
+        const mp4KB = Math.round(fs.statSync(mp4Path).size / 1024);
+        const webpKB = Math.round(fs.statSync(posterWebp).size / 1024);
+        console.log(`done (spoken-33, ${timing.totalDur}s, MP4 ${mp4KB}KB, WebP ${webpKB}KB)`);
       } else {
         const audioPath = await buildMixedAudio(preset, reciterFolder, tmpDir, timing, customAudio, "default");
         const mp4Path = path.join(outDir, `${preset.id}.mp4`);

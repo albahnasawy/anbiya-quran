@@ -382,6 +382,7 @@ export interface AzkarReelItem {
     | "obsidian-mushaf";
   mediaKey: string;
   audioUrls: string[];
+  multiReciter?: boolean;
   verseKeys?: string[];
   fontSizePx?: number;
   repeatNoteAr?: string;
