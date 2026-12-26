@@ -66,6 +66,7 @@ export function AzkarReelsClient({
   const categories: Array<{ id: "all" | AzkarReelCategory; label: string }> = [
     { id: "all", label: az.catAll },
     { id: "prophets-duas", label: az.catProphetsDuas },
+    { id: "counter", label: az.catCounter },
     { id: "patience", label: az.catPatience },
     { id: "morning", label: az.catMorning },
     { id: "evening", label: az.catEvening },
@@ -198,8 +199,6 @@ export function AzkarReelsClient({
       ) {
         await navigator.share({
           files: [file],
-          title: getTitle(reel),
-          text: isRtl ? reel.captionAr : reel.captionEn,
         });
         return;
       }

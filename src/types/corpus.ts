@@ -352,6 +352,7 @@ export interface QuranTopicsData {
 
 export type AzkarReelCategory =
   | "prophets-duas"
+  | "counter"
   | "patience"
   | "morning"
   | "evening"

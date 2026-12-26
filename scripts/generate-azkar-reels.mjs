@@ -7,6 +7,7 @@
  *   npm run reels:generate
  *   node scripts/generate-azkar-reels.mjs --only=dua-yunus,dua-musa
  *   node scripts/generate-azkar-reels.mjs --reciter=husary --only=dua-yunus
+ *   node scripts/generate-azkar-reels.mjs --motion --only=dua-yunus
  *   node scripts/generate-azkar-reels.mjs --out=out/reels
  *
  * Reciters: alafasy (default), husary, abdulbasit, minshawi
@@ -108,6 +109,7 @@ function parseArgs() {
   let only = null;
   let outDir = path.join(ROOT, "out", "reels");
   let reciter = "alafasy";
+  let motion = false;
   for (const arg of args) {
     if (arg.startsWith("--only=")) {
       only = new Set(
@@ -121,6 +123,8 @@ function parseArgs() {
       outDir = path.resolve(ROOT, arg.slice("--out=".length));
     } else if (arg.startsWith("--reciter=")) {
       reciter = arg.slice("--reciter=".length).trim().toLowerCase();
+    } else if (arg === "--motion") {
+      motion = true;
     }
   }
   const reciterFolder = RECITERS_MAP[reciter];
@@ -129,7 +133,7 @@ function parseArgs() {
       `Unknown reciter "${reciter}". Choose one of: ${Object.keys(RECITERS_MAP).join(", ")}`
     );
   }
-  return { only, outDir, reciter, reciterFolder };
+  return { only, outDir, reciter, reciterFolder, motion };
 }
 
 function getThemeColors(theme) {
@@ -563,8 +567,8 @@ async function buildAudio(reel, tmpDir, reciterFolder) {
 }
 
 async function main() {
-  const { only, outDir, reciter, reciterFolder } = parseArgs();
-  console.log(`Using reciter: ${reciter} (${reciterFolder})`);
+  const { only, outDir, reciter, reciterFolder, motion } = parseArgs();
+  console.log(`Using reciter: ${reciter} (${reciterFolder})${motion ? " | motion=ON" : ""}`);
   const data = JSON.parse(fs.readFileSync(CORPUS_PATH, "utf8"));
   const fontB64 = fs.readFileSync(FONT_PATH).toString("base64");
   const fontDataUri = `data:font/woff2;base64,${fontB64}`;
@@ -623,52 +627,104 @@ async function main() {
       const totalDur = Math.max(reel.durationSec || 12, audioDur ? Math.ceil(audioDur + 1.5) : 12);
       const fadeOutStart = Math.max(0.5, totalDur - 0.7).toFixed(2);
 
-      const vf = [
-        "scale=1080:1920",
-        "format=yuv420p",
-        `fade=t=in:st=0:d=0.6`,
-        `fade=t=out:st=${fadeOutStart}:d=0.7`,
-      ].join(",");
+      let bokehPng = null;
+      if (motion) {
+        bokehPng = path.join(tmpDir, `${reel.id}-bokeh.png`);
+        const bokehDots = [];
+        for (let k = 0; k < 28; k++) {
+          const s = (k * 9301 + 49297) % 233280;
+          const px = 48 + ((s * 37) % 984);
+          const py = 60 + ((s * 73) % 1800);
+          const isSoft = k % 3 === 0;
+          const r = isSoft ? 14 + ((s * 13) % 20) : 2.6 + ((s * 13) % 30) / 10;
+          const op = isSoft
+            ? (0.14 + ((s * 11) % 12) / 100).toFixed(2)
+            : (0.28 + ((s * 11) % 28) / 100).toFixed(2);
+          // Tile both at py and py+1920 so vertical scroll loops seamlessly
+          bokehDots.push(`<circle cx="${px}" cy="${py}" r="${r.toFixed(1)}" fill="${isSoft ? "url(#mbokeh)" : "#fae3a6"}" opacity="${op}"/>`);
+          bokehDots.push(`<circle cx="${px}" cy="${py + 1920}" r="${r.toFixed(1)}" fill="${isSoft ? "url(#mbokeh)" : "#fae3a6"}" opacity="${op}"/>`);
+        }
+        const bokehHtml = `<!doctype html><html><body style="margin:0;background:transparent;width:1080px;height:3840px;overflow:hidden;">
+          <svg width="1080" height="3840" viewBox="0 0 1080 3840" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="mbokeh" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#fae3a6" stop-opacity="0.95"/>
+                <stop offset="55%" stop-color="#e5c683" stop-opacity="0.32"/>
+                <stop offset="100%" stop-color="#e5c683" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            ${bokehDots.join("")}
+          </svg>
+        </body></html>`;
+        const bPage = await context.newPage();
+        await bPage.setViewportSize({ width: 1080, height: 3840 });
+        await bPage.setContent(bokehHtml, { waitUntil: "load" });
+        await bPage.screenshot({ path: bokehPng, omitBackground: true });
+        await bPage.close();
+      }
 
-      const ffmpegArgs = audioPath
+      const vf = motion
         ? [
-            "-y",
-            "-loop", "1",
-            "-framerate", "30",
-            "-t", String(totalDur),
-            "-i", pngPath,
-            "-i", audioPath,
-            "-filter_complex", `[0:v]${vf}[v];[1:a]apad=pad_dur=2,afade=t=out:st=${fadeOutStart}:d=0.6[a]`,
-            "-map", "[v]",
-            "-map", "[a]",
-            "-c:v", "libx264",
-            "-preset", "medium",
-            "-crf", "24",
-            "-c:a", "aac",
-            "-b:a", "128k",
-            "-shortest",
-            "-movflags", "+faststart",
-            mp4Path,
-          ]
+            `zoompan=z='min(1+0.032*on/${Math.max(1, totalDur * 30)},1.035)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30`,
+            "format=yuv420p",
+          ].join(",")
         : [
-            "-y",
-            "-loop", "1",
-            "-framerate", "30",
-            "-t", String(totalDur),
-            "-i", pngPath,
-            "-f", "lavfi",
-            "-t", String(totalDur),
-            "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
-            "-vf", vf,
-            "-c:v", "libx264",
-            "-preset", "medium",
-            "-crf", "24",
-            "-c:a", "aac",
-            "-b:a", "96k",
-            "-shortest",
-            "-movflags", "+faststart",
-            mp4Path,
-          ];
+            "scale=1080:1920",
+            "format=yuv420p",
+            `fade=t=in:st=0:d=0.6`,
+            `fade=t=out:st=${fadeOutStart}:d=0.7`,
+          ].join(",");
+
+      const ffmpegArgs = motion && bokehPng
+        ? audioPath
+          ? [
+              "-y",
+              "-loop", "1", "-framerate", "30", "-t", String(totalDur), "-i", pngPath,
+              "-loop", "1", "-framerate", "30", "-t", String(totalDur), "-i", bokehPng,
+              "-i", audioPath,
+              "-filter_complex",
+              `[0:v]${vf}[bg];[bg][1:v]overlay=0:'-mod(t*26,1920)':format=auto,format=yuv420p,fade=t=in:st=0:d=0.6,fade=t=out:st=${fadeOutStart}:d=0.7[v];[2:a]apad=pad_dur=2,afade=t=out:st=${fadeOutStart}:d=0.6[a]`,
+              "-map", "[v]", "-map", "[a]",
+              "-c:v", "libx264", "-preset", "medium", "-crf", "24",
+              "-c:a", "aac", "-b:a", "128k",
+              "-shortest", "-movflags", "+faststart",
+              mp4Path,
+            ]
+          : [
+              "-y",
+              "-loop", "1", "-framerate", "30", "-t", String(totalDur), "-i", pngPath,
+              "-loop", "1", "-framerate", "30", "-t", String(totalDur), "-i", bokehPng,
+              "-f", "lavfi", "-t", String(totalDur), "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
+              "-filter_complex",
+              `[0:v]${vf}[bg];[bg][1:v]overlay=0:'-mod(t*26,1920)':format=auto,format=yuv420p,fade=t=in:st=0:d=0.6,fade=t=out:st=${fadeOutStart}:d=0.7[v]`,
+              "-map", "[v]", "-map", "2:a",
+              "-c:v", "libx264", "-preset", "medium", "-crf", "24",
+              "-c:a", "aac", "-b:a", "96k",
+              "-shortest", "-movflags", "+faststart",
+              mp4Path,
+            ]
+        : audioPath
+          ? [
+              "-y",
+              "-loop", "1", "-framerate", "30", "-t", String(totalDur), "-i", pngPath,
+              "-i", audioPath,
+              "-filter_complex", `[0:v]${vf}[v];[1:a]apad=pad_dur=2,afade=t=out:st=${fadeOutStart}:d=0.6[a]`,
+              "-map", "[v]", "-map", "[a]",
+              "-c:v", "libx264", "-preset", "medium", "-crf", "24",
+              "-c:a", "aac", "-b:a", "128k",
+              "-shortest", "-movflags", "+faststart",
+              mp4Path,
+            ]
+          : [
+              "-y",
+              "-loop", "1", "-framerate", "30", "-t", String(totalDur), "-i", pngPath,
+              "-f", "lavfi", "-t", String(totalDur), "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
+              "-vf", vf,
+              "-c:v", "libx264", "-preset", "medium", "-crf", "24",
+              "-c:a", "aac", "-b:a", "96k",
+              "-shortest", "-movflags", "+faststart",
+              mp4Path,
+            ];
 
       execFileSync("ffmpeg", ffmpegArgs, { stdio: "ignore" });
 
