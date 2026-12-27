@@ -50,9 +50,11 @@ const PRESETS = [
     id: "salawat-counter",
     eyebrowAr: "عَدَّادُ الذِّكْرِ",
     titleAr: "الصَّلَاةُ عَلَى النَّبِيِّ ﷺ",
-    subtitleAr: "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ ﷺ\nوَآلِهِ وَصَحْبِهِ أَجْمَعِينَ",
+    subtitleAr: "",
     repeatCount: 33,
     visualType: "rosette",
+    karaokeWords: ["اللَّهُمَّ", "صَلِّ", "وَسَلِّمْ", "عَلَى", "نَبِيِّنَا", "مُحَمَّدٍ"],
+    karaokeCols: 3,
     bgFile: "madinah-night.webp",
     scrimCss:
       "linear-gradient(180deg, rgba(4,24,17,0.82) 0%, rgba(4,24,17,0.72) 48%, rgba(4,24,17,0.52) 72%, rgba(3,16,11,0.86) 100%)",
@@ -73,6 +75,9 @@ const PRESETS = [
     verseFontPx: 42,
     sourceAr: "سورة الأحزاب — الآية 56",
     audioUrl: "https://everyayah.com/data/Alafasy_128kbps/033056.mp3",
+    introLocalFile: "data/azkar-audio/salawat-intro.mp3",
+    spokenDhikrFile: "data/azkar-audio/salawat-once.mp3",
+    spokenGapSec: 0.22,
   },
   {
     id: "tasbih-counter",
@@ -132,7 +137,7 @@ const PRESETS = [
     sourceAr: "سورة الفاتحة — الآية 2",
     audioUrl: "https://everyayah.com/data/Alafasy_128kbps/001002.mp3",
     spokenDhikrFile: "data/azkar-audio/hamd-once.mp3",
-    spokenGapSec: 0.18,
+    spokenGapSec: 0.22,
   },
   {
     id: "takbir-counter",
