@@ -146,6 +146,7 @@ function buildReelPayload(reel: AzkarReelItem, dayIndex: number): PublishPayload
 
 function buildVersePayload(item: ProphetVerseCandidate, dayIndex: number): PublishPayload {
   const siteUrl = getSiteUrl();
+  const cdnBase = getReelsCdnUrl();
   const pageUrl = `${siteUrl}/ar/prophets/${item.prophetSlug}#${item.id}`;
   const prophetTag = `#نبي_الله_${item.prophetNameAr.replace(/\s+/g, "_")}`;
   const hashtags = `#الأنبياء_في_القرآن ${prophetTag} #قرآن #تدبر`;
@@ -166,9 +167,22 @@ function buildVersePayload(item: ProphetVerseCandidate, dayIndex: number): Publi
     shortText,
     pageUrl,
     videoUrl: null,
-    posterUrl: null,
+    posterUrl: cdnBase ? `${cdnBase}/verse-cards/${item.prophetSlug}/${item.id}.jpg` : null,
     dayIndex,
   };
+}
+
+async function urlExists(url: string | null): Promise<boolean> {
+  if (!url) return false;
+  try {
+    const res = await fetch(url, {
+      method: "HEAD",
+      signal: AbortSignal.timeout(2500),
+    });
+    return res.ok;
+  } catch {
+    return false;
+  }
 }
 
 /**
@@ -265,10 +279,15 @@ async function publishToFacebook(
     };
   }
   if (dryRun) {
+    const hasPoster = payload.videoUrl ? false : await urlExists(payload.posterUrl);
     return {
       platform: "facebook",
       status: "dry_run",
-      reason: payload.videoUrl ? "Would publish Facebook Video/Reel" : "Would publish Facebook Page post",
+      reason: payload.videoUrl
+        ? "Would publish Facebook Video/Reel"
+        : hasPoster
+          ? "Would publish Facebook 1080×1080 Verse Card Photo"
+          : "Would publish Facebook Page text+link post (no card uploaded yet)",
     };
   }
 
@@ -297,6 +316,36 @@ async function publishToFacebook(
         };
       }
       return { platform: "facebook", status: "published", postId: json.id };
+    }
+
+    // For Prophet Verse posts: publish 1080×1080 Quran Verse Card if available on CDN
+    if (payload.posterUrl && (await urlExists(payload.posterUrl))) {
+      const form = new URLSearchParams({
+        url: payload.posterUrl,
+        caption: payload.caption,
+        access_token: accessToken,
+      });
+      const res = await fetch(
+        `https://graph.facebook.com/${META_GRAPH_VERSION}/${encodeURIComponent(pageId)}/photos`,
+        {
+          method: "POST",
+          body: form,
+          signal: AbortSignal.timeout(20000),
+        }
+      );
+      const json = (await res.json()) as {
+        id?: string;
+        post_id?: string;
+        error?: { message?: string };
+      };
+      if (res.ok && (json.post_id || json.id)) {
+        return {
+          platform: "facebook",
+          status: "published",
+          postId: json.post_id || json.id,
+          reason: "Published with 1080×1080 Quran Verse Card",
+        };
+      }
     }
 
     const form = new URLSearchParams({
@@ -344,29 +393,38 @@ async function publishToInstagram(
       reason: "META_IG_USER_ID or META_PAGE_ACCESS_TOKEN not configured",
     };
   }
-  if (!payload.videoUrl) {
+  const hasImagePost = !payload.videoUrl && payload.posterUrl && (await urlExists(payload.posterUrl));
+  if (!payload.videoUrl && !hasImagePost) {
     return {
       platform: "instagram",
       status: "skipped",
-      reason: "Instagram requires video/image media (skipped for text-only verse post)",
+      reason: "Instagram requires video/image media (no verse card uploaded yet)",
     };
   }
   if (dryRun) {
     return {
       platform: "instagram",
       status: "dry_run",
-      reason: "Would publish Instagram Reel from videoUrl",
+      reason: payload.videoUrl
+        ? "Would publish Instagram Reel from videoUrl"
+        : "Would publish Instagram 1080×1080 Verse Card image",
     };
   }
 
   try {
-    const createParams = new URLSearchParams({
-      media_type: "REELS",
-      video_url: payload.videoUrl,
-      caption: payload.caption,
-      share_to_feed: "true",
-      access_token: accessToken,
-    });
+    const createParams = payload.videoUrl
+      ? new URLSearchParams({
+          media_type: "REELS",
+          video_url: payload.videoUrl,
+          caption: payload.caption,
+          share_to_feed: "true",
+          access_token: accessToken,
+        })
+      : new URLSearchParams({
+          image_url: payload.posterUrl!,
+          caption: payload.caption,
+          access_token: accessToken,
+        });
     const createRes = await fetch(
       `https://graph.facebook.com/${META_GRAPH_VERSION}/${encodeURIComponent(igUserId)}/media`,
       {
@@ -492,7 +550,7 @@ async function publishToTelegram(
           postId: String(videoJson.result?.message_id ?? ""),
         };
       }
-      if (payload.posterUrl) {
+      if (payload.posterUrl && (await urlExists(payload.posterUrl))) {
         const photoRes = await fetch(`https://api.telegram.org/bot${botToken}/sendPhoto`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -516,6 +574,30 @@ async function publishToTelegram(
             reason: "Published as poster photo (video exceeded Telegram URL size limit)",
           };
         }
+      }
+    } else if (payload.posterUrl && (await urlExists(payload.posterUrl))) {
+      const photoRes = await fetch(`https://api.telegram.org/bot${botToken}/sendPhoto`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          chat_id: chatId,
+          photo: payload.posterUrl,
+          caption: payload.caption,
+        }),
+        signal: AbortSignal.timeout(15000),
+      });
+      const photoJson = (await photoRes.json()) as {
+        ok?: boolean;
+        result?: { message_id?: number };
+        description?: string;
+      };
+      if (photoRes.ok && photoJson.ok) {
+        return {
+          platform: "telegram",
+          status: "published",
+          postId: String(photoJson.result?.message_id ?? ""),
+          reason: "Published with 1080×1080 Quran Verse Card",
+        };
       }
     }
 
