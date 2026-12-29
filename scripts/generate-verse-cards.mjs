@@ -37,6 +37,7 @@ const ONLY = getArg("only");
 const PROPHET = getArg("prophet");
 const LIMIT = getArg("limit") ? Number.parseInt(getArg("limit"), 10) : null;
 const ALL = args.includes("--all");
+const THEME_MODE = getArg("theme") || "alternate"; // "alternate" | "paper" | "emerald"
 const OUT_DIR = path.resolve(ROOT, getArg("out") || "out/verse-cards");
 const SITE_LABEL = "anbiya-quran.vercel.app";
 
@@ -46,11 +47,19 @@ const UTHMANIC_B64 = fs.existsSync(UTHMANIC_FONT_PATH)
 const KUFI_B64 = fs.existsSync(KUFI_FONT_PATH)
   ? fs.readFileSync(KUFI_FONT_PATH).toString("base64")
   : "";
-const WORDMARK_SVG = fs.existsSync(WORDMARK_PATH)
+const WORDMARK_GOLD_SVG = fs.existsSync(WORDMARK_PATH)
   ? fs.readFileSync(WORDMARK_PATH, "utf8")
   : "";
+const WORDMARK_EMERALD_PATH = path.join(ROOT, "public", "brand", "wordmark-emerald.svg");
+const WORDMARK_EMERALD_SVG = fs.existsSync(WORDMARK_EMERALD_PATH)
+  ? fs.readFileSync(WORDMARK_EMERALD_PATH, "utf8")
+  : WORDMARK_GOLD_SVG;
 const BG_DATA_URI = fs.existsSync(BG_PATH)
   ? `data:image/webp;base64,${fs.readFileSync(BG_PATH).toString("base64")}`
+  : "";
+const PAPER_BG_PATH = path.join(ROOT, "public", "reels-bg", "islamic-paper.webp");
+const PAPER_BG_DATA_URI = fs.existsSync(PAPER_BG_PATH)
+  ? `data:image/webp;base64,${fs.readFileSync(PAPER_BG_PATH).toString("base64")}`
   : "";
 
 const qcfFontCache = new Map();
@@ -206,11 +215,47 @@ function chooseFontSize(charCount, isQcf) {
   return isQcf ? 35 : 31;
 }
 
-function buildCardHtml(item) {
+function buildCardHtml(item, variant = "emerald") {
+  const isPaper = variant === "paper";
   const { fontCss, markup, isQcf } = buildVerseHtmlAndFonts(item.verses);
   const charCount = item.verses.map((v) => v.textUthmani).join(" ").length;
   const fontSize = chooseFontSize(charCount, isQcf);
   const lineHeight = isQcf ? 1.95 : 1.9;
+  const wordmarkSvg = isPaper ? WORDMARK_EMERALD_SVG : WORDMARK_GOLD_SVG;
+
+  const pageBg = isPaper ? "#f6f2eb" : "#062118";
+  const canvasGrad = isPaper
+    ? "radial-gradient(circle at 50% 42%, #fcfaf6 0%, #f6f2eb 58%, #ebe3d3 100%)"
+    : "radial-gradient(circle at 50% 42%, rgba(20, 92, 66, 0.72) 0%, rgba(7, 37, 27, 0.94) 65%, #041811 100%)";
+  const bgUri = isPaper ? PAPER_BG_DATA_URI : BG_DATA_URI;
+  const bgOpacity = isPaper ? "0.18" : "0.14";
+  const bgBlend = isPaper ? "multiply" : "luminosity";
+  const vignetteGrad = isPaper
+    ? "radial-gradient(circle at 50% 50%, transparent 45%, rgba(169, 129, 66, 0.14) 100%)"
+    : "radial-gradient(circle at 50% 50%, transparent 40%, rgba(3, 16, 11, 0.75) 100%)";
+  const outerBorder = isPaper ? "rgba(15, 81, 50, 0.34)" : "rgba(217, 168, 76, 0.42)";
+  const innerBorder = isPaper ? "rgba(169, 129, 66, 0.32)" : "rgba(217, 168, 76, 0.18)";
+  const diamondColor = isPaper ? "#0f5132" : "#F5D487";
+  const badgeBg = isPaper ? "#0f5132" : "rgba(11, 51, 38, 0.72)";
+  const badgeBorder = isPaper ? "#0f5132" : "rgba(245, 212, 135, 0.45)";
+  const badgeColor = isPaper ? "#f6f2eb" : "#F5D487";
+  const badgeDot = isPaper ? "#f5d487" : "#F5D487";
+  const stageColor = isPaper ? "#556059" : "rgba(247, 243, 232, 0.85)";
+  const verseBoxBg = isPaper ? "rgba(255, 255, 255, 0.82)" : "rgba(5, 27, 20, 0.56)";
+  const verseBoxBorder = isPaper ? "rgba(15, 81, 50, 0.16)" : "rgba(245, 212, 135, 0.22)";
+  const verseBoxShadow = isPaper
+    ? "0 12px 32px rgba(31, 36, 33, 0.06)"
+    : "inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 16px 40px rgba(0, 0, 0, 0.3)";
+  const verseColor = isPaper ? "#1f2421" : "#FAF6EC";
+  const verseShadow = isPaper ? "none" : "0 2px 12px rgba(0, 0, 0, 0.45)";
+  const ayahColor = isPaper ? "#0f5132" : "#F5D487";
+  const sourceBg = isPaper ? "#e6f0eb" : "rgba(8, 38, 28, 0.78)";
+  const sourceBorder = isPaper ? "rgba(15, 81, 50, 0.28)" : "rgba(245, 212, 135, 0.35)";
+  const sourceColor = isPaper ? "#0f5132" : "#F5D487";
+  const dividerGrad = isPaper
+    ? "linear-gradient(90deg, transparent, rgba(169, 129, 66, 0.65), transparent)"
+    : "linear-gradient(90deg, transparent, rgba(245, 212, 135, 0.65), transparent)";
+  const siteUrlColor = isPaper ? "#0f5132" : "rgba(245, 212, 135, 0.92)";
 
   return `<!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -243,7 +288,7 @@ function buildCardHtml(item) {
     width: 1080px;
     height: 1080px;
     overflow: hidden;
-    background: #062118;
+    background: ${pageBg};
     font-family: 'DGKufi', 'Segoe UI', Tahoma, Arial, sans-serif;
   }
   .canvas {
@@ -255,40 +300,39 @@ function buildCardHtml(item) {
     align-items: center;
     justify-content: space-between;
     padding: 86px 86px 76px;
-    background:
-      radial-gradient(circle at 50% 42%, rgba(20, 92, 66, 0.72) 0%, rgba(7, 37, 27, 0.94) 65%, #041811 100%);
+    background: ${canvasGrad};
   }
   .bg-texture {
     position: absolute;
     inset: 0;
-    background-image: url('${BG_DATA_URI}');
+    ${bgUri ? `background-image: url('${bgUri}');` : ""}
     background-size: cover;
     background-position: center;
-    opacity: 0.14;
-    mix-blend-mode: luminosity;
+    opacity: ${bgOpacity};
+    mix-blend-mode: ${bgBlend};
   }
   .vignette {
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at 50% 50%, transparent 40%, rgba(3, 16, 11, 0.75) 100%);
+    background: ${vignetteGrad};
   }
   .outer-frame {
     position: absolute;
     inset: 34px;
-    border: 2px solid rgba(217, 168, 76, 0.42);
+    border: 2px solid ${outerBorder};
     border-radius: 36px;
   }
   .inner-frame {
     position: absolute;
     inset: 48px;
-    border: 1px solid rgba(217, 168, 76, 0.18);
+    border: 1px solid ${innerBorder};
     border-radius: 26px;
   }
   .corner-diamond {
     position: absolute;
     width: 12px;
     height: 12px;
-    background: #F5D487;
+    background: ${diamondColor};
     transform: rotate(45deg);
     opacity: 0.85;
   }
@@ -312,22 +356,22 @@ function buildCardHtml(item) {
     gap: 10px;
     padding: 9px 26px;
     border-radius: 999px;
-    border: 1px solid rgba(245, 212, 135, 0.45);
-    background: rgba(11, 51, 38, 0.72);
-    color: #F5D487;
+    border: 1px solid ${badgeBorder};
+    background: ${badgeBg};
+    color: ${badgeColor};
     font-size: 22px;
     font-weight: 700;
   }
   .dot {
     width: 7px;
     height: 7px;
-    background: #F5D487;
+    background: ${badgeDot};
     transform: rotate(45deg);
   }
   .stage {
-    color: rgba(247, 243, 232, 0.85);
+    color: ${stageColor};
     font-size: 23px;
-    font-weight: 500;
+    font-weight: 600;
     max-width: 820px;
     line-height: 1.45;
   }
@@ -347,9 +391,9 @@ function buildCardHtml(item) {
     max-width: 880px;
     padding: 40px 38px;
     border-radius: 28px;
-    border: 1px solid rgba(245, 212, 135, 0.22);
-    background: rgba(5, 27, 20, 0.56);
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 16px 40px rgba(0, 0, 0, 0.3);
+    border: 1px solid ${verseBoxBorder};
+    background: ${verseBoxBg};
+    box-shadow: ${verseBoxShadow};
     text-align: center;
   }
   .verse-text {
@@ -358,8 +402,8 @@ function buildCardHtml(item) {
     font-family: 'UthmanicHafs', serif;
     font-size: ${fontSize}px;
     line-height: ${lineHeight};
-    color: #FAF6EC;
-    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+    color: ${verseColor};
+    text-shadow: ${verseShadow};
     word-spacing: ${isQcf ? "-0.14em" : "0.06em"};
     overflow-wrap: break-word;
   }
@@ -367,12 +411,12 @@ function buildCardHtml(item) {
     display: inline-block;
   }
   .ayah-end {
-    color: #F5D487;
+    color: ${ayahColor};
     margin: 0 4px;
   }
   .ayah-num {
     font-family: 'UthmanicHafs', serif;
-    color: #F5D487;
+    color: ${ayahColor};
     font-size: 0.82em;
     margin: 0 4px;
   }
@@ -389,16 +433,16 @@ function buildCardHtml(item) {
   .source-pill {
     padding: 8px 28px;
     border-radius: 999px;
-    border: 1px solid rgba(245, 212, 135, 0.35);
-    background: rgba(8, 38, 28, 0.78);
-    color: #F5D487;
+    border: 1px solid ${sourceBorder};
+    background: ${sourceBg};
+    color: ${sourceColor};
     font-size: 22px;
-    font-weight: 600;
+    font-weight: 700;
   }
   .divider {
     width: 300px;
     height: 1.5px;
-    background: linear-gradient(90deg, transparent, rgba(245, 212, 135, 0.65), transparent);
+    background: ${dividerGrad};
   }
   .footer-bar {
     width: 100%;
@@ -422,7 +466,7 @@ function buildCardHtml(item) {
     font-family: 'Segoe UI', system-ui, sans-serif;
     font-size: 21px;
     font-weight: 700;
-    color: rgba(245, 212, 135, 0.92);
+    color: ${siteUrlColor};
     letter-spacing: 0.3px;
   }
 </style>
@@ -459,7 +503,7 @@ function buildCardHtml(item) {
   )}</div>
       <div class="divider"></div>
       <div class="footer-bar">
-        <div class="brand-mini">${WORDMARK_SVG}</div>
+        <div class="brand-mini">${wordmarkSvg}</div>
         <div class="site-url">${SITE_LABEL}</div>
       </div>
     </div>
@@ -505,7 +549,15 @@ async function main() {
       fs.mkdirSync(targetDir, { recursive: true });
       const outFile = path.join(targetDir, `${item.passageId}.jpg`);
 
-      const html = buildCardHtml(item);
+      const variant =
+        THEME_MODE === "paper"
+          ? "paper"
+          : THEME_MODE === "emerald"
+            ? "emerald"
+            : done % 2 === 0
+              ? "paper"
+              : "emerald";
+      const html = buildCardHtml(item, variant);
       await page.setContent(html, { waitUntil: "domcontentloaded" });
       await page.evaluate(() => document.fonts.ready);
       await page.screenshot({
