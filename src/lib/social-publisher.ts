@@ -247,16 +247,18 @@ export function selectContentForPublish(options?: {
     return buildVersePayload(pool[idx], idx);
   }
 
-  // Default "auto" mode: alternate daily (even day = Reel, odd day = Prophet Verse)
-  const isEvenDay = utcDayNumber % 2 === 0;
-  if (isEvenDay && reels.length > 0) {
-    const idx = Math.floor(utcDayNumber / 2) % reels.length;
+  // Default "auto" mode optimized for reach (2x daily with ZERO duplicates):
+  // - Morning (< 12:00 UTC, ~8:00 AM Cairo): 1080×1080 Prophet Story Verse Card
+  // - Evening (>= 12:00 UTC, ~7:30 PM Cairo peak): 9:16 Video Reel
+  const isEvening = now.getUTCHours() >= 12;
+  if (isEvening && reels.length > 0) {
+    const idx = utcDayNumber % reels.length;
     return buildReelPayload(reels[idx], idx);
   }
 
   const pool = getProphetVersePool();
   if (pool.length > 0) {
-    const idx = Math.floor(utcDayNumber / 2) % pool.length;
+    const idx = utcDayNumber % pool.length;
     return buildVersePayload(pool[idx], idx);
   }
 
