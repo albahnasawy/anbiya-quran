@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import {
   publishToSocialPlatforms,
+  type PublishContentType,
   type SocialPlatform,
 } from "@/lib/social-publisher";
 
@@ -16,7 +17,10 @@ const VALID_PLATFORMS: readonly SocialPlatform[] = [
 ];
 
 const postBodySchema = z.object({
+  type: z.enum(["auto", "reel", "verse"]).optional(),
   reelId: z.string().min(1).max(80).optional(),
+  prophetSlug: z.string().min(1).max(40).optional(),
+  passageId: z.string().min(1).max(120).optional(),
   index: z.number().int().min(0).optional(),
   dryRun: z.boolean().optional(),
   platforms: z
@@ -38,20 +42,28 @@ export async function GET(req: NextRequest) {
 
   const { searchParams } = new URL(req.url);
   const dryRun = searchParams.get("dryRun") === "1" || searchParams.get("dryRun") === "true";
+  const rawType = searchParams.get("type");
+  const type: PublishContentType | undefined =
+    rawType === "auto" || rawType === "reel" || rawType === "verse" ? rawType : undefined;
   const reelId = searchParams.get("reelId") || undefined;
+  const prophetSlug = searchParams.get("prophetSlug") || undefined;
+  const passageId = searchParams.get("passageId") || undefined;
   const platformsParam = searchParams.get("platforms");
   const platforms = platformsParam
-    ? (platformsParam
+    ? platformsParam
         .split(",")
         .map((s) => s.trim())
         .filter((s): s is SocialPlatform =>
           (VALID_PLATFORMS as readonly string[]).includes(s)
-        ))
+        )
     : undefined;
 
   try {
     const report = await publishToSocialPlatforms({
+      type,
       reelId,
+      prophetSlug,
+      passageId,
       platforms,
       dryRun,
     });

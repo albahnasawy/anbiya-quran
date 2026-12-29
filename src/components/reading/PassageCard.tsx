@@ -10,6 +10,7 @@ import {
   Languages,
   Loader2,
   Pause,
+  Share2,
   Volume2,
 } from "lucide-react";
 import { useApp } from "@/components/providers/AppProvider";
@@ -36,6 +37,7 @@ export function PassageCard({
 }) {
   const { audioSession, playPassage, toggleAudioPlay, openTafsir, isOnline } = useApp();
   const [copied, setCopied] = useState(false);
+  const [shareMenuOpen, setShareMenuOpen] = useState(false);
   const [translationOpen, setTranslationOpen] = useState(false);
   const [translationLoading, setTranslationLoading] = useState(false);
   const [translations, setTranslations] = useState<Record<string, string>>({});
@@ -51,11 +53,22 @@ export function PassageCard({
       ? audioSession.verses[audioSession.currentIndex].verseKey
       : null;
 
-  async function handleCopy() {
+  function getFormattedPassageText() {
     const verseText = passage.verses
       .map((v) => `${v.textUthmani} ﴿${toArabicIndicDigits(v.ayahNumber)}﴾`)
       .join(" ");
-    const full = `${verseText}\n[سورة ${passage.surahName} — ${passage.ayahRangeLabel}]`;
+    return `﴿ ${verseText} ﴾\n[سورة ${passage.surahName} — ${passage.ayahRangeLabel}]`;
+  }
+
+  function getPassageShareUrl() {
+    if (typeof window !== "undefined" && window.location.origin) {
+      return `${window.location.origin}${window.location.pathname}#${passage.id}`;
+    }
+    return `https://anbiya-quran.vercel.app/${locale}#${passage.id}`;
+  }
+
+  async function handleCopy() {
+    const full = getFormattedPassageText();
     try {
       await navigator.clipboard.writeText(full);
       setCopied(true);
@@ -63,6 +76,22 @@ export function PassageCard({
     } catch {
       // Ignore clipboard failures
     }
+  }
+
+  async function handleSharePassage() {
+    const text = getFormattedPassageText();
+    const url = getPassageShareUrl();
+    const title = `سورة ${passage.surahName} — ${passage.ayahRangeLabel}`;
+
+    if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
+      try {
+        await navigator.share({ title, text, url });
+        return;
+      } catch (err) {
+        if (err instanceof DOMException && err.name === "AbortError") return;
+      }
+    }
+    setShareMenuOpen((prev) => !prev);
   }
 
   function handleListen() {
@@ -199,6 +228,20 @@ export function PassageCard({
 
           <button
             type="button"
+            onClick={handleSharePassage}
+            aria-expanded={shareMenuOpen}
+            className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors sm:min-h-0 sm:px-2.5 sm:py-1 ${
+              shareMenuOpen
+                ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
+                : "border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
+            }`}
+          >
+            <Share2 className="h-3.5 w-3.5" />
+            <span>{messages.azkar.shareReel}</span>
+          </button>
+
+          <button
+            type="button"
             onClick={onToggleBookmark}
             aria-pressed={bookmarked}
             className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition-colors sm:min-h-0 sm:px-2.5 sm:py-1 ${
@@ -222,6 +265,52 @@ export function PassageCard({
           </a>
         </div>
       </div>
+
+      {/* Quick platform share strip (zero-hang direct links) */}
+      {shareMenuOpen &&
+        (() => {
+          const text = getFormattedPassageText();
+          const url = getPassageShareUrl();
+          const encUrl = encodeURIComponent(url);
+          const encText = encodeURIComponent(`${text}\n\n${url}`);
+          const encShort = encodeURIComponent(text);
+          return (
+            <div className="no-print mb-3 flex flex-wrap items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg)] p-2.5">
+              <a
+                href={`https://wa.me/?text=${encText}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[32px] items-center rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-semibold text-[var(--ink-muted)] hover:border-[#25D366] hover:text-[#25D366]"
+              >
+                WhatsApp
+              </a>
+              <a
+                href={`https://www.facebook.com/sharer/sharer.php?u=${encUrl}&quote=${encShort}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[32px] items-center rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-semibold text-[var(--ink-muted)] hover:border-[#1877F2] hover:text-[#1877F2]"
+              >
+                Facebook
+              </a>
+              <a
+                href={`https://twitter.com/intent/tweet?text=${encShort}&url=${encUrl}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[32px] items-center rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-semibold text-[var(--ink-muted)] hover:border-[var(--ink)] hover:text-[var(--ink)]"
+              >
+                X
+              </a>
+              <a
+                href={`https://t.me/share/url?url=${encUrl}&text=${encShort}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[32px] items-center rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-semibold text-[var(--ink-muted)] hover:border-[#26A5E4] hover:text-[#26A5E4]"
+              >
+                Telegram
+              </a>
+            </div>
+          );
+        })()}
 
       {/* Copy confirmation toast */}
       {copied && (
