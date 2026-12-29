@@ -1,7 +1,7 @@
 {
   "titleAr": "ريلز الأذكار وأدعية الأنبياء",
   "titleEn": "Azkar & Prophets' Duas Reels",
-  "totalReels": 26,
+  "totalReels": 29,
   "reels": [
     {
       "id": "dua-yunus",
@@ -163,8 +163,9 @@
       "captionAr": "أعظم آية في كتاب الله — آية الكرسي من أذكار الصباح والمساء والنوم (سورة البقرة: 255).",
       "captionEn": "Ayat al-Kursi — Surah Al-Baqarah (2:255). Recited morning, evening, and before sleep.",
       "hashtags": ["#آية_الكرسي", "#أذكار_الصباح", "#أذكار_المساء", "#قرآن", "#reels"],
-      "durationSec": 42,
-      "theme": "emerald",
+      "durationSec": 54,
+      "theme": "obsidian-mushaf",
+      "fontSizePx": 43,
       "mediaKey": "ayat-al-kursi",
       "verseKeys": ["2:255"],
       "audioUrls": ["https://everyayah.com/data/Alafasy_128kbps/002255.mp3"],
@@ -498,6 +499,87 @@
       "mediaKey": "ali-imran-173-hasbuna",
       "verseKeys": ["3:173"],
       "audioUrls": ["https://everyayah.com/data/Alafasy_128kbps/003173.mp3"]
+    },
+    {
+      "id": "surah-al-fatihah",
+      "category": "morning",
+      "titleAr": "سورة الفاتحة",
+      "titleEn": "Surah Al-Fatihah",
+      "textAr": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ ۝١ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ ۝٢ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ ۝٣ مَـٰلِكِ يَوْمِ ٱلدِّينِ ۝٤ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۝٥ ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ ۝٦ صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ ۝٧",
+      "sourceAr": "سورة الفاتحة — الآيات 1–7",
+      "sourceEn": "Surah Al-Fatihah — 1:1–7",
+      "captionAr": "أمّ الكتاب والسبع المثاني — سورة الفاتحة كاملةً. شاركها صدقةً جارية.",
+      "captionEn": "Surah Al-Fatihah (1:1–7) — The Opening of the Quran.",
+      "hashtags": ["#سورة_الفاتحة", "#أم_الكتاب", "#قرآن", "#تلاوة", "#reels"],
+      "durationSec": 48,
+      "theme": "blue-quran",
+      "fontSizePx": 48,
+      "mediaKey": "surah-al-fatihah",
+      "verseKeys": ["1:1", "1:2", "1:3", "1:4", "1:5", "1:6", "1:7"],
+      "audioUrls": [
+        "https://everyayah.com/data/Alafasy_128kbps/001001.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/001002.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/001003.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/001004.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/001005.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/001006.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/001007.mp3"
+      ],
+      "repeatNoteAr": "تُقرأ في كل ركعة من الصلاة",
+      "repeatNoteEn": "Recited in every unit of prayer"
+    },
+    {
+      "id": "surah-al-falaq",
+      "category": "sleep",
+      "titleAr": "سورة الفلق",
+      "titleEn": "Surah Al-Falaq",
+      "textAr": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ ۝١ مِن شَرِّ مَا خَلَقَ ۝٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝٣ وَمِن شَرِّ ٱلنَّفَّـٰثَـٰتِ فِى ٱلْعُقَدِ ۝٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ۝٥",
+      "sourceAr": "سورة الفلق — الآيات 1–5",
+      "sourceEn": "Surah Al-Falaq — 113:1–5",
+      "captionAr": "سورة الفلق — تُقرأ ثلاث مرات في أذكار الصباح والمساء وعند النوم للحفظ والتحصين.",
+      "captionEn": "Surah Al-Falaq (113:1–5) — recited three times morning, evening, and before sleep for protection.",
+      "hashtags": ["#سورة_الفلق", "#المعوذات", "#أذكار_النوم", "#قرآن", "#reels"],
+      "durationSec": 26,
+      "theme": "fajr-sakina",
+      "fontSizePx": 54,
+      "mediaKey": "surah-al-falaq",
+      "verseKeys": ["113:1", "113:2", "113:3", "113:4", "113:5"],
+      "audioUrls": [
+        "https://everyayah.com/data/Alafasy_128kbps/113001.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/113002.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/113003.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/113004.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/113005.mp3"
+      ],
+      "repeatNoteAr": "ثلاث مرات صباحاً ومساءً وعند النوم",
+      "repeatNoteEn": "3 times morning, evening, and before sleep"
+    },
+    {
+      "id": "surah-an-nas",
+      "category": "sleep",
+      "titleAr": "سورة الناس",
+      "titleEn": "Surah An-Nas",
+      "textAr": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ ۝١ مَلِكِ ٱلنَّاسِ ۝٢ إِلَـٰهِ ٱلنَّاسِ ۝٣ مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ ۝٤ ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ ۝٥ مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ ۝٦",
+      "sourceAr": "سورة الناس — الآيات 1–6",
+      "sourceEn": "Surah An-Nas — 114:1–6",
+      "captionAr": "سورة الناس — تُقرأ ثلاث مرات في أذكار الصباح والمساء وعند النوم للاستعاذة والحفظ.",
+      "captionEn": "Surah An-Nas (114:1–6) — recited three times morning, evening, and before sleep.",
+      "hashtags": ["#سورة_الناس", "#المعوذات", "#أذكار_النوم", "#قرآن", "#reels"],
+      "durationSec": 43,
+      "theme": "night",
+      "fontSizePx": 54,
+      "mediaKey": "surah-an-nas",
+      "verseKeys": ["114:1", "114:2", "114:3", "114:4", "114:5", "114:6"],
+      "audioUrls": [
+        "https://everyayah.com/data/Alafasy_128kbps/114001.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/114002.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/114003.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/114004.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/114005.mp3",
+        "https://everyayah.com/data/Alafasy_128kbps/114006.mp3"
+      ],
+      "repeatNoteAr": "ثلاث مرات صباحاً ومساءً وعند النوم",
+      "repeatNoteEn": "3 times morning, evening, and before sleep"
     }
   ]
 }
