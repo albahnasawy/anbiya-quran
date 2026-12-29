@@ -53,11 +53,15 @@ export function AzkarReelsClient({
   const [selectedReel, setSelectedReel] = useState<AzkarReelItem | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [sharingId, setSharingId] = useState<string | null>(null);
+  const [shareFeedback, setShareFeedback] = useState<string | null>(null);
   const [downloadingId, setDownloadingId] = useState<string | null>(null);
   const [selectedReciter, setSelectedReciter] = useState<ReelReciterKey>("alafasy");
   const [isPlayingAudio, setIsPlayingAudio] = useState(false);
   const [audioTrackIdx, setAudioTrackIdx] = useState(0);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const activeFetchAbortRef = useRef<AbortController | null>(null);
+  const fileCacheRef = useRef<Map<string, File>>(new Map());
+  const feedbackTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const isRtl = locale === "ar" || locale === "ur";
   const ForwardArrow = isRtl ? ArrowLeft : ArrowRight;
@@ -89,15 +93,33 @@ export function AzkarReelsClient({
     [data.reels, category]
   );
 
-  // Clean up audio when modal closes, switches reel, or switches reciter
+  // Clean up audio & abort any in-flight share/download when modal closes or switches
   useEffect(() => {
     setIsPlayingAudio(false);
     setAudioTrackIdx(0);
+    setShareFeedback(null);
+    if (activeFetchAbortRef.current) {
+      activeFetchAbortRef.current.abort();
+      activeFetchAbortRef.current = null;
+    }
+    setSharingId(null);
+    setDownloadingId(null);
     if (audioRef.current) {
       audioRef.current.pause();
       audioRef.current.currentTime = 0;
     }
   }, [selectedReel, selectedReciter]);
+
+  useEffect(() => {
+    return () => {
+      if (activeFetchAbortRef.current) {
+        activeFetchAbortRef.current.abort();
+      }
+      if (feedbackTimerRef.current) {
+        clearTimeout(feedbackTimerRef.current);
+      }
+    };
+  }, []);
 
   useEffect(() => {
     if (!selectedReel) return;
@@ -142,13 +164,78 @@ export function AzkarReelsClient({
     return url.replace("Alafasy_128kbps", folder);
   }
 
-  async function fetchReelFile(reel: AzkarReelItem): Promise<File> {
-    const res = await fetch(getReelVideoUrl(reel, selectedReciter));
-    if (!res.ok) {
-      throw new Error(`Failed to fetch reel video (${res.status})`);
+  function showFeedback(msg: string) {
+    setShareFeedback(msg);
+    if (feedbackTimerRef.current) clearTimeout(feedbackTimerRef.current);
+    feedbackTimerRef.current = setTimeout(() => setShareFeedback(null), 3500);
+  }
+
+  function getReelPageUrl(reel: AzkarReelItem) {
+    const origin =
+      typeof window !== "undefined" && window.location.origin
+        ? window.location.origin
+        : "https://anbiya-quran.vercel.app";
+    return `${origin}/${locale}/azkar#${reel.id}`;
+  }
+
+  function supportsNativeVideoShare(): boolean {
+    if (typeof navigator === "undefined" || typeof navigator.canShare !== "function") {
+      return false;
     }
-    const blob = await res.blob();
-    return new File([blob], getReelFilename(reel, selectedReciter), { type: "video/mp4" });
+    try {
+      const probe = new File([""], "reel.mp4", { type: "video/mp4" });
+      return navigator.canShare({ files: [probe] });
+    } catch {
+      return false;
+    }
+  }
+
+  async function fetchReelFile(
+    reel: AzkarReelItem,
+    timeoutMs = 12000
+  ): Promise<File> {
+    const cacheKey = `${reel.id}:${selectedReciter}`;
+    const cached = fileCacheRef.current.get(cacheKey);
+    if (cached) return cached;
+
+    if (activeFetchAbortRef.current) {
+      activeFetchAbortRef.current.abort();
+    }
+    const controller = new AbortController();
+    activeFetchAbortRef.current = controller;
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+
+    try {
+      const primaryUrl = getReelVideoUrl(reel, selectedReciter);
+      let res = await fetch(primaryUrl, { signal: controller.signal });
+
+      // Fallback to default Alafasy video if alternate reciter file isn't uploaded yet
+      if (!res.ok && selectedReciter !== "alafasy") {
+        res = await fetch(getReelVideoUrl(reel, "alafasy"), {
+          signal: controller.signal,
+        });
+      }
+      if (!res.ok) {
+        throw new Error(`Failed to fetch reel video (${res.status})`);
+      }
+      const blob = await res.blob();
+      const file = new File([blob], getReelFilename(reel, selectedReciter), {
+        type: "video/mp4",
+      });
+
+      // Keep cache tiny (max 2 files) so memory stays fast & light
+      if (fileCacheRef.current.size >= 2) {
+        const oldestKey = fileCacheRef.current.keys().next().value;
+        if (oldestKey) fileCacheRef.current.delete(oldestKey);
+      }
+      fileCacheRef.current.set(cacheKey, file);
+      return file;
+    } finally {
+      clearTimeout(timer);
+      if (activeFetchAbortRef.current === controller) {
+        activeFetchAbortRef.current = null;
+      }
+    }
   }
 
   function triggerBlobDownload(blob: Blob, filename: string) {
@@ -162,56 +249,138 @@ export function AzkarReelsClient({
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
+  async function copyTextReliable(text: string): Promise<boolean> {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch {
+      // Fall through to legacy textarea copy
+    }
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      const ok = document.execCommand("copy");
+      ta.remove();
+      return ok;
+    } catch {
+      return false;
+    }
+  }
+
   async function handleDownload(reel: AzkarReelItem) {
     if (!cdnBaseUrl || downloadingId === reel.id) return;
     setDownloadingId(reel.id);
     try {
-      const file = await fetchReelFile(reel);
+      const file = await fetchReelFile(reel, 15000);
       triggerBlobDownload(file, getReelFilename(reel, selectedReciter));
-    } catch {
-      window.open(getReelVideoUrl(reel, selectedReciter), "_blank", "noopener,noreferrer");
+    } catch (err) {
+      if (err instanceof DOMException && err.name === "AbortError") {
+        // User switched/closed or timed out — open direct link as fast fallback
+        window.open(getReelVideoUrl(reel, selectedReciter), "_blank", "noopener,noreferrer");
+      } else {
+        window.open(getReelVideoUrl(reel, selectedReciter), "_blank", "noopener,noreferrer");
+      }
     } finally {
       setDownloadingId(null);
     }
   }
 
   async function handleCopyCaption(reel: AzkarReelItem) {
-    try {
-      await navigator.clipboard.writeText(getCaption(reel));
+    const ok = await copyTextReliable(getCaption(reel));
+    if (ok) {
       setCopiedId(reel.id);
-      setTimeout(() => setCopiedId(null), 2000);
-    } catch {
-      // Ignore clipboard failures
+      setTimeout(() => setCopiedId((prev) => (prev === reel.id ? null : prev)), 2000);
     }
   }
 
   async function handleShare(reel: AzkarReelItem) {
-    if (!cdnBaseUrl) {
-      await handleCopyCaption(reel);
+    if (sharingId === reel.id) return;
+
+    const pageUrl = getReelPageUrl(reel);
+    const caption = getCaption(reel);
+    const title = getTitle(reel);
+
+    // 1. If device doesn't support video file sharing (e.g. desktop / some browsers),
+    //    never waste time downloading the MP4 — share text+URL natively or copy immediately.
+    if (!cdnBaseUrl || !supportsNativeVideoShare()) {
+      if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
+        try {
+          await navigator.share({ title, text: caption, url: pageUrl });
+          return;
+        } catch (err) {
+          if (err instanceof DOMException && err.name === "AbortError") return;
+        }
+      }
+      await copyTextReliable(`${caption}\n${pageUrl}`);
+      setCopiedId(reel.id);
+      setTimeout(() => setCopiedId((prev) => (prev === reel.id ? null : prev)), 2000);
+      showFeedback(
+        isRtl
+          ? "تم نسخ الوصف والرابط — الصقه في فيسبوك أو X أو واتساب"
+          : "Caption & link copied — paste it into Facebook, X, or WhatsApp"
+      );
       return;
     }
-    if (sharingId === reel.id) return;
+
+    // 2. Mobile device with native file share support:
+    //    Use cached file immediately (0ms) or fetch with strict 10s timeout.
     setSharingId(reel.id);
     try {
-      const file = await fetchReelFile(reel);
-      if (
-        typeof navigator.canShare === "function" &&
-        navigator.canShare({ files: [file] })
-      ) {
-        await navigator.share({
-          files: [file],
-        });
-        return;
-      }
-      triggerBlobDownload(file, getReelFilename(reel, selectedReciter));
+      const file = await fetchReelFile(reel, 10000);
+      await navigator.share({
+        title,
+        text: caption,
+        files: [file],
+      });
     } catch (err) {
       if (err instanceof DOMException && err.name === "AbortError") {
         return;
       }
-      await handleCopyCaption(reel);
+      // If user-gesture expired during download (NotAllowedError) or fetch failed:
+      // Fallback cleanly so the button NEVER hangs or leaves the user stuck.
+      if (err instanceof DOMException && err.name === "NotAllowedError") {
+        showFeedback(
+          isRtl
+            ? "تم تجهيز الفيديو! اضغط «مشاركة» مرة أخرى لإرساله فوراً"
+            : "Video ready! Tap Share once more to send it immediately"
+        );
+        return;
+      }
+      // Fallback to text+link share or copy
+      try {
+        await navigator.share({ title, text: caption, url: pageUrl });
+      } catch {
+        await copyTextReliable(`${caption}\n${pageUrl}`);
+        showFeedback(
+          isRtl
+            ? "تم نسخ الوصف والرابط للمشاركة السريعة"
+            : "Caption & link copied for quick sharing"
+        );
+      }
     } finally {
       setSharingId(null);
     }
+  }
+
+  function getDirectShareUrls(reel: AzkarReelItem) {
+    const pageUrl = getReelPageUrl(reel);
+    const caption = getCaption(reel);
+    const encodedUrl = encodeURIComponent(pageUrl);
+    const encodedText = encodeURIComponent(`${caption}\n\n${pageUrl}`);
+    const encodedShort = encodeURIComponent(caption);
+    return {
+      whatsapp: `https://wa.me/?text=${encodedText}`,
+      facebook: `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}&quote=${encodedShort}`,
+      x: `https://twitter.com/intent/tweet?text=${encodedShort}&url=${encodedUrl}`,
+      telegram: `https://t.me/share/url?url=${encodedUrl}&text=${encodedShort}`,
+    };
   }
 
   function toggleAudioPreview(reel: AzkarReelItem) {
@@ -544,6 +713,56 @@ export function AzkarReelsClient({
                     <span>{az.shareReel}</span>
                   </button>
                 </div>
+
+                {/* Instant zero-hang direct platform share links */}
+                {(() => {
+                  const urls = getDirectShareUrls(selectedReel);
+                  return (
+                    <div className="grid grid-cols-4 gap-1.5">
+                      <a
+                        href={urls.whatsapp}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[#25D366] hover:text-[#25D366]"
+                      >
+                        WhatsApp
+                      </a>
+                      <a
+                        href={urls.facebook}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[#1877F2] hover:text-[#1877F2]"
+                      >
+                        Facebook
+                      </a>
+                      <a
+                        href={urls.x}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[var(--ink)] hover:text-[var(--ink)]"
+                      >
+                        X
+                      </a>
+                      <a
+                        href={urls.telegram}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[#26A5E4] hover:text-[#26A5E4]"
+                      >
+                        Telegram
+                      </a>
+                    </div>
+                  );
+                })()}
+
+                {shareFeedback && (
+                  <p
+                    role="status"
+                    className="rounded-xl border border-[var(--accent)]/30 bg-[var(--accent-soft)] px-3 py-2 text-center text-xs font-semibold text-[var(--accent)]"
+                  >
+                    {shareFeedback}
+                  </p>
+                )}
 
                 <div className="flex flex-wrap gap-2">
                   <button
