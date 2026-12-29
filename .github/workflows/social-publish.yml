@@ -1,0 +1,22 @@
+name: Evening Peak Social Auto-Publish
+
+on:
+  schedule:
+    - cron: "30 17 * * *"
+  workflow_dispatch:
+
+jobs:
+  publish-evening-reel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger evening reel publish
+        run: |
+          if [ -z "${{ secrets.CRON_SECRET }}" ]; then
+            echo "CRON_SECRET secret is not set in GitHub Actions yet. Skipping."
+            exit 0
+          fi
+          curl --fail --silent --show-error \
+            -X POST "https://anbiya-quran.vercel.app/api/social/publish" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" \
+            -H "Content-Type: application/json" \
+            -d '{"type":"reel"}'
