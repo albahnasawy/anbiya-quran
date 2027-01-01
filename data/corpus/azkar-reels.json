@@ -1,7 +1,7 @@
 {
   "titleAr": "ريلز الأذكار وأدعية الأنبياء",
   "titleEn": "Azkar & Prophets' Duas Reels",
-  "totalReels": 29,
+  "totalReels": 30,
   "reels": [
     {
       "id": "dua-yunus",
@@ -580,6 +580,24 @@
       ],
       "repeatNoteAr": "ثلاث مرات صباحاً ومساءً وعند النوم",
       "repeatNoteEn": "3 times morning, evening, and before sleep"
+    },
+    {
+      "id": "anam-44-istidraj",
+      "category": "patience",
+      "titleAr": "آية الاستدراج والمحاسبة",
+      "titleEn": "A Warning Against Heedlessness",
+      "textAr": "فَلَمَّا نَسُوا۟ مَا ذُكِّرُوا۟ بِهِۦ فَتَحْنَا عَلَيْهِمْ أَبْوَٰبَ كُلِّ شَىْءٍ حَتَّىٰٓ إِذَا فَرِحُوا۟ بِمَآ أُوتُوٓا۟ أَخَذْنَـٰهُم بَغْتَةً فَإِذَا هُم مُّبْلِسُونَ",
+      "sourceAr": "سورة الأنعام — الآية 44",
+      "sourceEn": "Surah Al-An'am — 6:44",
+      "captionAr": "آية توقظ القلب الغافل: ﴿فَلَمَّا نَسُوا۟ مَا ذُكِّرُوا۟ بِهِۦ فَتَحْنَا عَلَيْهِمْ أَبْوَٰبَ كُلِّ شَىْءٍ حَتَّىٰٓ إِذَا فَرِحُوا۟ بِمَآ أُوتُوٓا۟ أَخَذْنَـٰهُم بَغْتَةً فَإِذَا هُم مُّبْلِسُونَ﴾ — سورة الأنعام (44). اللهم لا تجعلنا من الغافلين.",
+      "captionEn": "So when they forgot that by which they had been reminded, We opened to them the doors of every thing until, when they rejoiced in that which they were given, We seized them suddenly, and they were in despair — Surah Al-An'am (6:44).",
+      "hashtags": ["#سورة_الأنعام", "#الاستدراج", "#تدبر", "#قرآن", "#reels"],
+      "durationSec": 34,
+      "theme": "waqar-charcoal",
+      "fontSizePx": 56,
+      "mediaKey": "anam-44-istidraj",
+      "verseKeys": ["6:44"],
+      "audioUrls": ["https://everyayah.com/data/Alafasy_128kbps/006044.mp3"]
     }
   ]
 }
