@@ -40,6 +40,7 @@ interface AzkarReelsClientProps {
   messages: Messages;
   data: AzkarReelsData;
   cdnBaseUrl: string;
+  initialReelId?: string;
 }
 
 export function AzkarReelsClient({
@@ -47,10 +48,13 @@ export function AzkarReelsClient({
   messages,
   data,
   cdnBaseUrl,
+  initialReelId,
 }: AzkarReelsClientProps) {
   const { hydrated, isBookmarked, toggleBookmark } = useApp();
   const [category, setCategory] = useState<"all" | AzkarReelCategory>("all");
-  const [selectedReel, setSelectedReel] = useState<AzkarReelItem | null>(null);
+  const [selectedReel, setSelectedReel] = useState<AzkarReelItem | null>(() =>
+    initialReelId ? data.reels.find((r) => r.id === initialReelId) ?? null : null
+  );
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [sharingId, setSharingId] = useState<string | null>(null);
   const [shareFeedback, setShareFeedback] = useState<string | null>(null);
@@ -175,7 +179,7 @@ export function AzkarReelsClient({
       typeof window !== "undefined" && window.location.origin
         ? window.location.origin
         : "https://anbiya-quran.vercel.app";
-    return `${origin}/${locale}/azkar#${reel.id}`;
+    return `${origin}/${locale}/azkar/${reel.id}`;
   }
 
   function supportsNativeVideoShare(): boolean {
@@ -192,7 +196,7 @@ export function AzkarReelsClient({
 
   async function fetchReelFile(
     reel: AzkarReelItem,
-    timeoutMs = 12000
+    timeoutMs = 10000
   ): Promise<File> {
     const cacheKey = `${reel.id}:${selectedReciter}`;
     const cached = fileCacheRef.current.get(cacheKey);
@@ -203,7 +207,11 @@ export function AzkarReelsClient({
     }
     const controller = new AbortController();
     activeFetchAbortRef.current = controller;
-    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    let timedOut = false;
+    const timer = setTimeout(() => {
+      timedOut = true;
+      controller.abort();
+    }, timeoutMs);
 
     try {
       const primaryUrl = getReelVideoUrl(reel, selectedReciter);
@@ -230,6 +238,11 @@ export function AzkarReelsClient({
       }
       fileCacheRef.current.set(cacheKey, file);
       return file;
+    } catch (err) {
+      if (timedOut) {
+        throw new Error("FETCH_TIMEOUT");
+      }
+      throw err;
     } finally {
       clearTimeout(timer);
       if (activeFetchAbortRef.current === controller) {
@@ -330,10 +343,10 @@ export function AzkarReelsClient({
     }
 
     // 2. Mobile device with native file share support:
-    //    Use cached file immediately (0ms) or fetch with strict 10s timeout.
+    //    Use cached file immediately (0ms) or fetch with strict 8s timeout.
     setSharingId(reel.id);
     try {
-      const file = await fetchReelFile(reel, 10000);
+      const file = await fetchReelFile(reel, 8000);
       await navigator.share({
         title,
         text: caption,
@@ -343,13 +356,22 @@ export function AzkarReelsClient({
       if (err instanceof DOMException && err.name === "AbortError") {
         return;
       }
-      // If user-gesture expired during download (NotAllowedError) or fetch failed:
-      // Fallback cleanly so the button NEVER hangs or leaves the user stuck.
+      if (err instanceof Error && err.message === "FETCH_TIMEOUT") {
+        await copyTextReliable(`${caption}\n${pageUrl}`);
+        showFeedback(
+          isRtl
+            ? "حجم الفيديو كبير أو الاتصال بطيء — تم نسخ الوصف والرابط. استخدم «تحميل MP4» لرفعه كريل"
+            : "Video is large or connection is slow — caption & link copied. Use Download MP4 to post as a Reel"
+        );
+        return;
+      }
+      // If user-gesture expired during download (NotAllowedError):
+      // File is now cached, so the very next tap opens native share in 0ms!
       if (err instanceof DOMException && err.name === "NotAllowedError") {
         showFeedback(
           isRtl
-            ? "تم تجهيز الفيديو! اضغط «مشاركة» مرة أخرى لإرساله فوراً"
-            : "Video ready! Tap Share once more to send it immediately"
+            ? "تم تجهيز الفيديو! اضغط «مشاركة» مرة أخرى لإرسال الفيديو فوراً"
+            : "Video ready! Tap Share once more to send the video immediately"
         );
         return;
       }
@@ -714,43 +736,50 @@ export function AzkarReelsClient({
                   </button>
                 </div>
 
-                {/* Instant zero-hang direct platform share links */}
+                {/* Instant zero-hang direct platform link share buttons */}
                 {(() => {
                   const urls = getDirectShareUrls(selectedReel);
                   return (
-                    <div className="grid grid-cols-4 gap-1.5">
-                      <a
-                        href={urls.whatsapp}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[#25D366] hover:text-[#25D366]"
-                      >
-                        WhatsApp
-                      </a>
-                      <a
-                        href={urls.facebook}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[#1877F2] hover:text-[#1877F2]"
-                      >
-                        Facebook
-                      </a>
-                      <a
-                        href={urls.x}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[var(--ink)] hover:text-[var(--ink)]"
-                      >
-                        X
-                      </a>
-                      <a
-                        href={urls.telegram}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[#26A5E4] hover:text-[#26A5E4]"
-                      >
-                        Telegram
-                      </a>
+                    <div className="space-y-1.5">
+                      <p className="text-[11px] font-medium text-[var(--ink-muted)]">
+                        {isRtl
+                          ? "مشاركة رابط الريل (بصورة الريل والوصف):"
+                          : "Share reel link (with reel poster & caption):"}
+                      </p>
+                      <div className="grid grid-cols-4 gap-1.5">
+                        <a
+                          href={urls.whatsapp}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[#25D366] hover:text-[#25D366]"
+                        >
+                          WhatsApp
+                        </a>
+                        <a
+                          href={urls.facebook}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[#1877F2] hover:text-[#1877F2]"
+                        >
+                          Facebook
+                        </a>
+                        <a
+                          href={urls.x}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[var(--ink)] hover:text-[var(--ink)]"
+                        >
+                          X
+                        </a>
+                        <a
+                          href={urls.telegram}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex min-h-[34px] items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg)] px-2 text-[11px] font-semibold text-[var(--ink-muted)] transition-colors hover:border-[#26A5E4] hover:text-[#26A5E4]"
+                        >
+                          Telegram
+                        </a>
+                      </div>
                     </div>
                   );
                 })()}

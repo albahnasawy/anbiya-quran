@@ -122,7 +122,7 @@ export function getProphetPassagesSummary(prophetSlug: string): ProphetVerseCand
 function buildReelPayload(reel: AzkarReelItem, dayIndex: number): PublishPayload {
   const siteUrl = getSiteUrl();
   const cdnBase = getReelsCdnUrl();
-  const pageUrl = `${siteUrl}/ar/azkar#${reel.id}`;
+  const pageUrl = `${siteUrl}/ar/azkar/${reel.id}`;
   const hashtags = reel.hashtags.join(" ");
   const caption = `${reel.captionAr}\n\n📖 ${reel.sourceAr}\n🔗 ${pageUrl}\n\n${hashtags}`;
   const shortText = `${reel.captionAr}\n${pageUrl}\n${reel.hashtags.slice(0, 3).join(" ")}`.slice(
