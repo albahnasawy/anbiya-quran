@@ -343,15 +343,20 @@ export function AzkarReelsClient({
     }
 
     // 2. Mobile device with native file share support:
-    //    Use cached file immediately (0ms) or fetch with strict 8s timeout.
+    //    Pass files: [file] ONLY (no text/title) so TikTok, Instagram Reels, and YouTube Shorts
+    //    appear reliably in Android/iOS Share Sheets, while copying caption to clipboard.
     setSharingId(reel.id);
     try {
       const file = await fetchReelFile(reel, 8000);
+      void copyTextReliable(caption);
       await navigator.share({
-        title,
-        text: caption,
         files: [file],
       });
+      showFeedback(
+        isRtl
+          ? "تم نسخ الوصف والهاشتاجات — الصقهم داخل التطبيق بعد اختياره"
+          : "Caption & hashtags copied — paste them inside the app"
+      );
     } catch (err) {
       if (err instanceof DOMException && err.name === "AbortError") {
         return;
